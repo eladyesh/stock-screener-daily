@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-11-27T19:46:07.051912+00:00",
-  "github_run_id": "46047606992",
+  "generated_at": "2026-11-28T18:28:24.693017+00:00",
+  "github_run_id": "46167610536",
   "github_run_attempt": "1",
-  "report_sha256": "bb7aff055e85105d990af194de9f256dd693e94984d243c3edcde9255ebbd10b",
-  "universe": 5547,
+  "report_sha256": "6c0452b01ac26f121aa6fd9d22ded7ddaa685fc925bad3c17afdd44a6d70b31d",
+  "universe": 5545,
   "analyzed": 2680,
   "error_rate": 0.0,
-  "buy_signals": 36,
-  "sell_signals": 803,
+  "buy_signals": 33,
+  "sell_signals": 739,
   "price_dates": [
-    "2026-11-20",
-    "2026-11-25"
+    "2026-11-27"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-11-27T18:12:39.093627+00:00",
+    "fetched_at": "2026-11-28T16:54:42.901518+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
@@ -24,15 +23,15 @@
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7703
+        "rows": 7701
       }
     },
     "complete": true,
-    "included": 5547,
+    "included": 5545,
     "excluded": 7763,
     "reason_counts": {
       "exchange_traded_fund": 5830,
-      "common_equity": 5507,
+      "common_equity": 5505,
       "unit": 311,
       "warrant": 454,
       "right": 140,
@@ -51,39 +50,39 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 23,
-      "cache_hits": 65,
+      "calls": 0,
+      "cache_hits": 88,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5547,
+    "scan_requested_count": 5545,
     "test_mode": false
   },
   "research_enriched": 40,
   "research_rankings": {
     "weeks_to_months": [
-      "KNSA",
+      "REGN",
+      "JAKK",
       "PLMR",
+      "ESQ",
       "EXPO",
       "HNGE",
-      "EXLS",
-      "HAS",
-      "PDLB",
       "RGA",
-      "SWK",
-      "SONY"
+      "HAS",
+      "DIS",
+      "DGX"
     ],
     "months_to_18m": [
-      "PDLB",
+      "SBC",
       "PLMR",
+      "REGN",
       "APA",
-      "KNSA",
-      "EOG",
+      "JAKK",
       "KINS",
       "CORT",
       "DCTH",
-      "HAS",
-      "HNGE"
+      "ESQ",
+      "HAS"
     ]
   },
   "strategy_version": "multifactor-v3"

@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "ticker": "HNI",
+  "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+  "metrics": {
+    "revenue_yoy_change": 132.94823047674757,
+    "revenue_qoq_change": 8.183917413746267,
+    "eps_yoy_change": 39.77272727272727,
+    "eps_qoq_change": 75.71428571428574,
+    "latest_eps": 1.23,
+    "gross_margin": 42.59526649507188,
+    "operating_margin": 9.096616234540775,
+    "net_margin": 5.650072195366941,
+    "inventory_yoy_change": 160.9254498714653,
+    "inventory_qoq_change": 1.744186046511631,
+    "shares_yoy_change": 55.24625267665952,
+    "free_cash_flow_ttm": 132700000.0,
+    "operating_cash_flow_ttm": 240700000.0,
+    "revenue_ttm": 5301200000.0,
+    "net_income_ttm": 53100000.0,
+    "ebitda_ttm": 413400000.0,
+    "total_debt": 1657700000.0,
+    "cash": 114000000.0,
+    "total_assets": 4985500000.0,
+    "margin_change": -1.3601803943603343,
+    "operating_margin_yoy_change": -1.6813890301565042,
+    "inventory_to_sales_ratio": 0.3186012932387469,
+    "fcf_margin": 2.50320682109711,
+    "net_debt": 1543700000.0,
+    "net_debt_to_ebitda": 3.7341557813255926,
+    "debt_to_assets": 33.25042623608464,
+    "market_cap": 3694611968.0,
+    "enterprise_value": 5244712448.0,
+    "forward_pe": 10.964075,
+    "trailing_pe": 170.4,
+    "ev_ebitda": 9.279,
+    "fcf_yield": 3.5917168338474887,
+    "eps_fy0": 4.265,
+    "revenue_fy0": 5954049250.0,
+    "analysts_fy0": 4.0,
+    "eps_fy1": 4.6625,
+    "revenue_fy1": 6135084750.0,
+    "analysts_fy1": 4.0,
+    "forward_eps_growth": 9.320046893317713,
+    "forward_revenue_growth": 3.040544214510832,
+    "eps_revision_30d": -2.4071166928309795,
+    "eps_revision_90d": -3.5677352637021764,
+    "eps_surprise_pct": 16.546762589928065
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/financials/",
+      "retrieved_at": "2026-11-28T18:27:54.741504+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/key-statistics/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HNI/analysis/",
+      "retrieved_at": "2026-11-28T18:27:11.712311+00:00",
+      "period": "2026-09-30 00:00:00"
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "HNI Corp's Dividend Analysis",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hni-corps-dividend-analysis-100835950.html",
+      "published_at": "2026-11-23T10:08:35+00:00",
+      "categories": []
+    },
+    {
+      "title": "HNI (HNI) Stock Looks Expensive Following Its 36% Three Year Run",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hni-hni-stock-looks-expensive-101233969.html",
+      "published_at": "2026-11-19T10:12:33+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-03",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/HNI/0000048287-26-000145_48287"
+    }
+  ],
+  "warnings": [],
+  "sector": "Consumer Cyclical",
+  "industry": "Furnishings, Fixtures & Appliances",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-11-28T18:27:54.741504+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 132.94823047674757,
+    "revenue_qoq_change": 8.183917413746267,
+    "eps_yoy_change": 39.77272727272727,
+    "eps_qoq_change": 75.71428571428574,
+    "latest_eps": 1.23,
+    "gross_margin": 42.59526649507188,
+    "operating_margin": 9.096616234540775,
+    "net_margin": 5.650072195366941,
+    "inventory_yoy_change": 160.9254498714653,
+    "inventory_qoq_change": 1.744186046511631,
+    "shares_yoy_change": 55.24625267665952,
+    "free_cash_flow_ttm": 132700000.0,
+    "operating_cash_flow_ttm": 240700000.0,
+    "revenue_ttm": 5301200000.0,
+    "net_income_ttm": 53100000.0,
+    "ebitda_ttm": 413400000.0,
+    "total_debt": 1657700000.0,
+    "cash": 114000000.0,
+    "total_assets": 4985500000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 683800000.0,
+      "2025-12-31": 888400000.0,
+      "2026-03-31": 1347500000.0,
+      "2026-06-30": 1472400000.0,
+      "2026-09-30": 1592900000.0
+    },
+    "quarterly_eps": {
+      "2025-09-30": 0.88,
+      "2025-12-31": -0.94,
+      "2026-03-31": -0.55,
+      "2026-06-30": 0.7,
+      "2026-09-30": 1.23
+    },
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 194500000.0,
+      "2025-12-31": 475300000.0,
+      "2026-03-31": 490500000.0,
+      "2026-06-30": 498800000.0,
+      "2026-09-30": 507500000.0
+    },
+    "margin_change": -1.3601803943603343,
+    "operating_margin_yoy_change": -1.6813890301565042,
+    "inventory_to_sales_ratio": 0.3186012932387469,
+    "fcf_margin": 2.50320682109711,
+    "net_debt": 1543700000.0,
+    "net_debt_to_ebitda": 3.7341557813255926,
+    "debt_to_assets": 33.25042623608464
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/HNI/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

@@ -1,0 +1,2876 @@
+================================================================================
+OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
+Scan Date: 2026-11-28
+Signal policy: observed-risk-v2
+Generated: 2026-11-28 18:28:24
+================================================================================
+
+SCANNING STATISTICS
+--------------------------------------------------------------------------------
+Total Universe: 5,545 stocks
+Analyzed: 2,680 stocks
+Processing Time: 92.4 minutes
+Actual TPS: 1.00
+Latest price-bar dates across analyzed stocks: 2026-11-27 to 2026-11-27
+Coverage: successfully analyzed stocks after the upstream universe and liquidity filters.
+🟢 Error Rate: 0.00%
+Universe selection: exchange_directories
+Directory selection: 5,545 included, 7,763 excluded; policy common-equity-v3
+Type confirmation: 40 added via company profiles; 23 unresolved security types
+Universe audit: latest_universe_audit.json
+🟢 Buy Signals: 33
+🔴 Sell Signals: 739
+
+
+============================================================
+BENCHMARK SUMMARY
+============================================================
+
+🟡 SPY Trend Classification:
+  Phase: 1 - Base Building
+  Trend: Consolidating
+  Current Price: $728.32
+  🔴 50 SMA: $757.20 (slope: -0.0657)
+  🟢 200 SMA: $730.98 (slope: 0.0365)
+  🟢 Confidence: 85%
+
+Market Breadth (n=2680):
+  🟡 Phase 1 (Base Building): 1233 stocks (46.0%)
+  🟢 Phase 2 (Uptrend): 656 stocks (24.5%)
+  🟡 Phase 3 (Distribution): 14 stocks (0.5%)
+  🔴 Phase 4 (Downtrend): 777 stocks (29.0%)
+  🔴 Breadth Quality: Fair
+
+🟡 Market Regime: TRANSITIONAL / Uncertain
+
+Interpretation:
+  🟡 Mixed/transitional market - be selective
+  → Focus on highest quality setups only
+============================================================
+
+
+MULTI-FACTOR RESEARCH — TWO HOLDING HORIZONS
+Liquidity/drawdown-filtered Stage 1/2 shortlist; not an unbiased whole-market rank
+Heuristic research evidence, not probability or expected return; not backtested
+Enriched: 40 | FMP calls: 0
+News/insider transactions are review context, not automatic buy points.
+
+weeks_to_months: REGN, JAKK, PLMR, ESQ, EXPO, HNGE, RGA, HAS, DIS, DGX
+
+months_to_18m: SBC, PLMR, REGN, APA, JAKK, KINS, CORT, DCTH, ESQ, HAS
+
+CKX | $13.38 | price date 2026-11-27 | phase 2
+  weeks_to_months: 46.3/100 | data coverage 60% | insufficient_data
+  months_to_18m: 40.5/100 | data coverage 63% | insufficient_data
+  Components: technical 90/100 (100% covered); growth 50/100 (50% covered); quality 48/100 (75% covered); valuation 0/100 (67% covered); revisions 0/100 (0% covered); catalysts 0/100 (0% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 35.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:12.879828+00:00
+  eps_yoy_change: 175.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:12.879828+00:00
+  fcf_margin: -0.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:12.879828+00:00
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: 0.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:12.879828+00:00
+  forward_pe: N/A
+  fcf_yield: -0.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: N/A
+  eps_revision_30d: N/A
+  eps_revision_90d: N/A
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/CKX/analysis/
+  Source: https://finance.yahoo.com/quote/CKX/financials/
+  Source: https://finance.yahoo.com/quote/CKX/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=missing, revenue_estimates=ok, revisions=missing, earnings_history=missing, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok, fmp_estimates=not_configured
+  ev_ebitda history: 7 prior daily observations (20 required)
+  Filing: PRE 14A | 2026-11-25 | https://finance.yahoo.com/sec-filing/CKX/0001104659-26-132159_352955
+  Filing: 10-Q | 2026-11-13 | https://finance.yahoo.com/sec-filing/CKX/0001437749-26-036929_352955
+  Filing: 8-K | 2026-11-10 | https://finance.yahoo.com/sec-filing/CKX/0001437749-26-035972_352955
+
+ADI | $346.00 | price date 2026-11-27 | phase 1
+  weeks_to_months: 59.6/100 | data coverage 100% | watchlist
+  months_to_18m: 71.5/100 | data coverage 100% | candidate
+  Components: technical 31/100 (100% covered); growth 75/100 (100% covered); quality 92/100 (100% covered); valuation 69/100 (100% covered); revisions 66/100 (100% covered); catalysts 73/100 (100% covered)
+  revenue_yoy_change: 39.63 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:14.809916+00:00
+  eps_yoy_change: 163.46 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:14.809916+00:00
+  fcf_margin: 35.57 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:14.809916+00:00
+  net_debt_to_ebitda: 0.97 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:14.809916+00:00
+  shares_yoy_change: -1.59 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:14.809916+00:00
+  forward_pe: 17.43 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 2.96 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 17.33 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 1.42 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 3.55 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/ADI/analysis/
+  Source: https://finance.yahoo.com/quote/ADI/calendar/
+  Source: https://finance.yahoo.com/quote/ADI/financials/
+  Source: https://finance.yahoo.com/quote/ADI/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 43 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  News (2026-11-28T13:10:48+00:00): Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists | https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-ai-131048143.html
+  News (2026-11-27T19:10:25+00:00): Analog Devices (ADI) Could Be 25% Undervalued Following Record Earnings And New Dividend | https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-could-25-191025451.html
+  News (2026-11-27T18:08:31+00:00): Analog Devices (ADI) Stock May Look Fully Valued Despite Soft Q1 Outlook | https://finance.yahoo.com/markets/stocks/articles/analog-devices-adi-stock-may-180831120.html
+  Filing: 10-K | 2026-11-24 | https://finance.yahoo.com/sec-filing/ADI/0000006281-26-000089_6281
+  Filing: 8-K | 2026-09-17 | https://finance.yahoo.com/sec-filing/ADI/0001193125-26-394361_6281
+  Filing: 8-K | 2026-09-09 | https://finance.yahoo.com/sec-filing/ADI/0001193125-26-385938_6281
+
+DCTH | $19.46 | price date 2026-11-27 | phase 2
+  weeks_to_months: 81.4/100 | data coverage 95% | watchlist
+  months_to_18m: 75.0/100 | data coverage 100% | candidate
+  Components: technical 96/100 (100% covered); growth 95/100 (100% covered); quality 80/100 (100% covered); valuation 14/100 (100% covered); revisions 100/100 (100% covered); catalysts 0/100 (0% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 70.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:16.411101+00:00
+  eps_yoy_change: 750.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:16.411101+00:00
+  fcf_margin: 18.29 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:16.411101+00:00
+  net_debt_to_ebitda: -16.18 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:16.411101+00:00
+  shares_yoy_change: 2.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:16.411101+00:00
+  forward_pe: 71.41 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 2.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 51.39 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 505.56 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 505.56 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/DCTH/analysis/
+  Source: https://finance.yahoo.com/quote/DCTH/financials/
+  Source: https://finance.yahoo.com/quote/DCTH/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 11 prior daily observations (20 required)
+  ev_ebitda history: 11 prior daily observations (20 required)
+  News (2026-11-27T16:57:00+00:00): Here's Why You Should Retain WAT Stock in Your Portfolio for Now | https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-wat-stock-165700210.html
+  News (2026-11-25T16:51:00+00:00): Here's Why You Should Add Revvity Stock to Your Portfolio Now | https://finance.yahoo.com/healthcare/articles/heres-why-add-revvity-stock-165100211.html
+  News (2026-11-24T16:41:00+00:00): Here's Why You Should Add Glaukos Stock to Your Portfolio Now | https://finance.yahoo.com/markets/stocks/articles/heres-why-add-glaukos-stock-164100284.html
+  Filing: 10-Q | 2026-11-09 | https://finance.yahoo.com/sec-filing/DCTH/0001628280-26-071915_872912
+
+APA | $46.10 | price date 2026-11-27 | phase 1
+  weeks_to_months: 80.7/100 | data coverage 100% | watchlist
+  months_to_18m: 80.0/100 | data coverage 100% | candidate
+  Components: technical 71/100 (100% covered); growth 50/100 (100% covered); quality 93/100 (100% covered); valuation 95/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 30.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:18.223548+00:00
+  eps_yoy_change: 250.88 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:18.223548+00:00
+  fcf_margin: 22.03 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:18.223548+00:00
+  net_debt_to_ebitda: 0.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:18.223548+00:00
+  shares_yoy_change: -2.23 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:18.223548+00:00
+  forward_pe: 7.87 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 13.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -17.34 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 12.64 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 40.40 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/APA/analysis/
+  Source: https://finance.yahoo.com/quote/APA/financials/
+  Source: https://finance.yahoo.com/quote/APA/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 16 prior daily observations (20 required)
+  ev_ebitda history: 16 prior daily observations (20 required)
+  News (2026-11-27T16:00:02+00:00): All You Need to Know About APA (APA) Rating Upgrade to Strong Buy | https://finance.yahoo.com/markets/stocks/articles/know-apa-apa-rating-upgrade-160002154.html
+  News (2026-11-27T14:00:00+00:00): Best Momentum Stocks to Buy for November 27th | https://finance.yahoo.com/markets/stocks/articles/best-momentum-stocks-buy-november-140000138.html
+  News (2026-11-27T13:40:03+00:00): Are Investors Undervaluing APA (APA) Right Now? | https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-apa-apa-now-134003987.html
+  Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/APA/0001841666-26-000071_1841666
+  Filing: 8-K | 2026-11-04 | https://finance.yahoo.com/sec-filing/APA/0001841666-26-000063_1841666
+  Filing: 8-K | 2026-10-07 | https://finance.yahoo.com/sec-filing/APA/0001841666-26-000058_1841666
+
+SBC | $5.86 | price date 2026-11-27 | phase 2
+  weeks_to_months: 93.7/100 | data coverage 100% | watchlist
+  months_to_18m: 89.9/100 | data coverage 100% | candidate
+  Components: technical 98/100 (100% covered); growth 67/100 (100% covered); quality 94/100 (100% covered); valuation 100/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 35.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:19.926809+00:00
+  eps_yoy_change: 25.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:19.926809+00:00
+  fcf_margin: 51.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:19.926809+00:00
+  net_debt_to_ebitda: -1.81 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:19.926809+00:00
+  shares_yoy_change: -0.06 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:19.926809+00:00
+  forward_pe: 10.19 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 16.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 20.71 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 10.65 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 10.65 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/SBC/analysis/
+  Source: https://finance.yahoo.com/quote/SBC/financials/
+  Source: https://finance.yahoo.com/quote/SBC/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
+  News (2026-11-25T11:09:00+00:00): SBC: Takeaways From Recent Virtual Meeting With Management, Including on Cybersecurity Incident | https://finance.yahoo.com/healthcare/articles/sbc-takeaways-recent-virtual-meeting-110900812.html
+  News (2026-11-23T19:00:27+00:00): SBC Medical Group (SBC) Stock Is Up 12.6% Today Without Company News | https://finance.yahoo.com/markets/stocks/articles/sbc-medical-group-sbc-stock-190027261.html
+  News (2026-11-23T18:20:00+00:00): Emerging Growth Research Releases Q3:26 Quarterly Update on SBC Medical Group | https://finance.yahoo.com/healthcare/articles/emerging-growth-research-releases-q3-182000418.html
+  Filing: 8-K | 2026-11-19 | https://finance.yahoo.com/sec-filing/SBC/0001493152-26-053135_1930313
+  Filing: 8-K | 2026-11-13 | https://finance.yahoo.com/sec-filing/SBC/0001193125-26-459242_1930313
+
+ASML | $1325.82 | price date 2026-11-27 | phase 1
+  weeks_to_months: 61.6/100 | data coverage 97% | watchlist
+  months_to_18m: 71.0/100 | data coverage 93% | candidate
+  Components: technical 13/100 (100% covered); growth 100/100 (100% covered); quality 96/100 (100% covered); valuation 26/100 (67% covered); revisions 100/100 (100% covered); catalysts 99/100 (100% covered)
+  Review: FCF yield omitted: quote/statement currency match unverified
+  revenue_yoy_change: 55.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:21.624260+00:00
+  eps_yoy_change: 135.95 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:21.624260+00:00
+  fcf_margin: 53.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:21.624260+00:00
+  net_debt_to_ebitda: -0.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:21.624260+00:00
+  shares_yoy_change: -1.06 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:21.624260+00:00
+  forward_pe: 20.91 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: N/A
+  forward_eps_growth: 37.61 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 10.08 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 11.47 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/ASML/analysis/
+  Source: https://finance.yahoo.com/quote/ASML/calendar/
+  Source: https://finance.yahoo.com/quote/ASML/financials/
+  Source: https://finance.yahoo.com/quote/ASML/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=missing, filings=ok
+  forward_pe history: 17 prior daily observations (20 required)
+  ev_ebitda history: 17 prior daily observations (20 required)
+  News (2026-11-28T09:10:41+00:00): 3 AI Chip Equipment Stocks To Watch Beyond ASML | https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-091041808.html
+  News (2026-11-27T23:24:58+00:00): Dutch Trade Minister: “The US Is Not the Boss of Veldhoven.” That’s Good News for ASML’s China Sales | https://finance.yahoo.com/markets/stocks/articles/dutch-trade-minister-us-not-232458412.html
+  News (2026-11-27T23:13:36+00:00): Is ASML Holding (ENXTAM:ASML) Undervalued As Dutch Lawmakers Push Back On US Chip Curbs? | https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-undervalued-231336088.html
+  Filing: S-8 POS | 2026-10-15 | https://finance.yahoo.com/sec-filing/ASML/0001628280-26-065952_937966
+  Filing: 6-K | 2026-10-14 | https://finance.yahoo.com/sec-filing/ASML/0001628280-26-065813_937966
+
+JAKK | $33.14 | price date 2026-11-27 | phase 2
+  weeks_to_months: 88.2/100 | data coverage 100% | candidate
+  months_to_18m: 78.5/100 | data coverage 100% | candidate
+  Components: technical 99/100 (100% covered); growth 69/100 (100% covered); quality 57/100 (100% covered); valuation 97/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 20.36 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:23.516996+00:00
+  eps_yoy_change: 42.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:23.516996+00:00
+  fcf_margin: 5.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:23.516996+00:00
+  net_debt_to_ebitda: -0.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:23.516996+00:00
+  shares_yoy_change: 5.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:23.516996+00:00
+  forward_pe: 8.78 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 9.36 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 58.95 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 15.62 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 15.62 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/JAKK/analysis/
+  Source: https://finance.yahoo.com/quote/JAKK/calendar/
+  Source: https://finance.yahoo.com/quote/JAKK/financials/
+  Source: https://finance.yahoo.com/quote/JAKK/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 4 prior daily observations (20 required)
+  ev_ebitda history: 4 prior daily observations (20 required)
+  News (2026-11-27T13:40:04+00:00): Should Value Investors Buy JAKKS Pacific (JAKK) Stock? | https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-jakks-pacific-134004479.html
+  News (2026-11-27T10:18:38+00:00): Jakks Pacific Inc's Dividend Analysis | https://finance.yahoo.com/markets/stocks/articles/jakks-pacific-incs-dividend-analysis-101838364.html
+  News (2026-11-25T21:00:17+00:00): Jakks Pacific (JAKK) Stock Is Down 5.6% Today Without Company News | https://finance.yahoo.com/markets/stocks/articles/jakks-pacific-jakk-stock-down-210017009.html
+  Filing: 10-Q | 2026-10-27 | https://finance.yahoo.com/sec-filing/JAKK/0001437749-26-033558_1009829
+  Filing: 8-K | 2026-10-23 | https://finance.yahoo.com/sec-filing/JAKK/0001437749-26-033328_1009829
+
+AYA | $22.84 | price date 2026-11-27 | phase 1
+  weeks_to_months: 49.1/100 | data coverage 71% | watchlist
+  months_to_18m: 65.2/100 | data coverage 84% | candidate
+  Components: technical 54/100 (100% covered); growth 61/100 (75% covered); quality 86/100 (100% covered); valuation 80/100 (100% covered); revisions 0/100 (0% covered); catalysts 0/100 (0% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 90.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:25.219887+00:00
+  eps_yoy_change: 144.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:25.219887+00:00
+  fcf_margin: 35.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:25.219887+00:00
+  net_debt_to_ebitda: -0.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:25.219887+00:00
+  shares_yoy_change: 4.11 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:25.219887+00:00
+  forward_pe: 9.93 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 4.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: N/A
+  eps_revision_30d: N/A
+  eps_revision_90d: N/A
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/AYA/analysis/
+  Source: https://finance.yahoo.com/quote/AYA/financials/
+  Source: https://finance.yahoo.com/quote/AYA/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=missing, revenue_estimates=ok, revisions=missing, earnings_history=missing, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok, fmp_estimates=not_configured
+  forward_pe history: 17 prior daily observations (20 required)
+  ev_ebitda history: 17 prior daily observations (20 required)
+  News (2026-11-25T02:10:24+00:00): Is Aya Gold & Silver (TSX:AYA) Above Fair Value After A 176% Run? | https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-021024761.html
+  News (2026-11-25T01:11:17+00:00): Aya Gold & Silver (TSX:AYA) Lifted 2026 Guidance, Is It A Bargain? | https://finance.yahoo.com/markets/stocks/articles/aya-gold-silver-tsx-aya-011117615.html
+  News (2026-11-23T17:08:01+00:00): A $3.5 Billion Fund Dumps These 3 Stocks | https://finance.yahoo.com/markets/stocks/articles/3-5-billion-fund-dumps-170801034.html
+  Filing: 6-K/A | 2026-11-17 | https://finance.yahoo.com/sec-filing/AYA/0001628280-26-074329_1826836
+  Filing: 6-K | 2026-11-12 | https://finance.yahoo.com/sec-filing/AYA/0001628280-26-073143_1826836
+  Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/AYA/0001628280-26-070808_1826836
+
+REGN | $992.14 | price date 2026-11-27 | phase 2
+  weeks_to_months: 89.2/100 | data coverage 100% | candidate
+  months_to_18m: 80.9/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 50/100 (100% covered); quality 94/100 (100% covered); valuation 76/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 36.27 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:27.238712+00:00
+  eps_yoy_change: 35.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:27.238712+00:00
+  fcf_margin: 21.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:27.238712+00:00
+  net_debt_to_ebitda: -1.06 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:27.238712+00:00
+  shares_yoy_change: -1.49 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:27.238712+00:00
+  forward_pe: 13.74 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -10.02 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 19.27 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 23.27 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 61.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/REGN/analysis/
+  Source: https://finance.yahoo.com/quote/REGN/calendar/
+  Source: https://finance.yahoo.com/quote/REGN/financials/
+  Source: https://finance.yahoo.com/quote/REGN/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 6 prior daily observations (20 required)
+  ev_ebitda history: 6 prior daily observations (20 required)
+  News (2026-11-27T15:15:16+00:00): Tevogen (TVGN) Stock Is Down 15.8% Today Without Company News | https://finance.yahoo.com/markets/stocks/articles/tevogen-tvgn-stock-down-15-151516196.html
+  News (2026-11-27T14:48:03+00:00): Regeneron Pharmaceuticals Receives UK Regulator's Approval for Linvoseltamab in Multiple Myeloma | https://finance.yahoo.com/healthcare/articles/regeneron-pharmaceuticals-receives-uk-regulator-144803048.html
+  News (2026-11-27T12:06:00+00:00): SNY Up Almost 29% in a Month: Should You Buy, Hold or Sell the Stock? | https://finance.yahoo.com/markets/stocks/articles/sny-almost-29-month-buy-120600409.html
+  Filing: S-8 | 2026-11-19 | https://finance.yahoo.com/sec-filing/REGN/0001104659-26-130135_872589
+  Filing: 10-Q | 2026-10-30 | https://finance.yahoo.com/sec-filing/REGN/0000872589-26-000034_872589
+  Filing: 8-K | 2026-10-06 | https://finance.yahoo.com/sec-filing/REGN/0001104659-26-113895_872589
+
+BP | $43.25 | price date 2026-11-27 | phase 1
+  weeks_to_months: 64.3/100 | data coverage 100% | watchlist
+  months_to_18m: 64.0/100 | data coverage 100% | candidate
+  Components: technical 48/100 (100% covered); growth 50/100 (100% covered); quality 64/100 (100% covered); valuation 83/100 (100% covered); revisions 85/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 41.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:28.818469+00:00
+  eps_yoy_change: 305.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:28.818469+00:00
+  fcf_margin: 9.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:28.818469+00:00
+  net_debt_to_ebitda: 0.59 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:28.818469+00:00
+  shares_yoy_change: -0.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:28.818469+00:00
+  forward_pe: 7.38 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 21.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -34.17 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 2.01 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 32.12 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/BP/analysis/
+  Source: https://finance.yahoo.com/quote/BP/calendar/
+  Source: https://finance.yahoo.com/quote/BP/financials/
+  Source: https://finance.yahoo.com/quote/BP/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 43 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  News (2026-11-27T17:16:00+00:00): XOM Boosts Angola Prospects With Kizomba Redevelopment & New Discovery | https://finance.yahoo.com/energy/articles/xom-boosts-angola-prospects-kizomba-171600732.html
+  News (2026-11-27T16:14:00+00:00): TTE Expands US Gas Output Through Continental Resources Partnership | https://finance.yahoo.com/energy/articles/tte-expands-us-gas-output-161400083.html
+  News (2026-11-27T13:43:00+00:00): Oil Prices Remain High: Boon for BP's Energy Operations? | https://finance.yahoo.com/energy/articles/oil-prices-remain-high-boon-134300933.html
+  Filing: 6-K | 2026-11-25 | https://finance.yahoo.com/sec-filing/BP/0001193125-26-477390_313807
+  Filing: 6-K | 2026-11-17 | https://finance.yahoo.com/sec-filing/BP/0001654954-26-009884_313807
+  Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/BP/0001654954-26-009536_313807
+
+HAS | $109.09 | price date 2026-11-27 | phase 2
+  weeks_to_months: 76.5/100 | data coverage 100% | candidate
+  months_to_18m: 73.9/100 | data coverage 100% | candidate
+  Components: technical 78/100 (100% covered); growth 45/100 (100% covered); quality 84/100 (100% covered); valuation 90/100 (100% covered); revisions 79/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 14.98 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:30.703576+00:00
+  eps_yoy_change: 68.90 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:30.703576+00:00
+  fcf_margin: 21.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:30.703576+00:00
+  net_debt_to_ebitda: 1.38 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:30.703576+00:00
+  shares_yoy_change: 0.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:30.703576+00:00
+  forward_pe: 15.61 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 7.29 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -1.81 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 2.20 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 7.11 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/HAS/analysis/
+  Source: https://finance.yahoo.com/quote/HAS/calendar/
+  Source: https://finance.yahoo.com/quote/HAS/financials/
+  Source: https://finance.yahoo.com/quote/HAS/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 7 prior daily observations (20 required)
+  ev_ebitda history: 7 prior daily observations (20 required)
+  Filing: 10-Q | 2026-10-29 | https://finance.yahoo.com/sec-filing/HAS/0000046080-26-000065_46080
+  Filing: 8-K | 2026-10-27 | https://finance.yahoo.com/sec-filing/HAS/0000046080-26-000062_46080
+  Filing: 8-K | 2026-10-20 | https://finance.yahoo.com/sec-filing/HAS/0000046080-26-000058_46080
+
+CDNA | $77.16 | price date 2026-11-27 | phase 2
+  weeks_to_months: 80.3/100 | data coverage 100% | watchlist
+  months_to_18m: 62.6/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 59/100 (100% covered); quality 70/100 (100% covered); valuation 10/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 39.29 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:32.691067+00:00
+  eps_yoy_change: 1066.67 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:32.691067+00:00
+  fcf_margin: 12.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:32.691067+00:00
+  net_debt_to_ebitda: -7.96 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:32.691067+00:00
+  shares_yoy_change: 2.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:32.691067+00:00
+  forward_pe: 49.33 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 1.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -12.05 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 21.26 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 15.45 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/CDNA/analysis/
+  Source: https://finance.yahoo.com/quote/CDNA/financials/
+  Source: https://finance.yahoo.com/quote/CDNA/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 17 prior daily observations (20 required)
+  ev_ebitda history: 17 prior daily observations (20 required)
+  News (2026-11-28T14:13:00+00:00): Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill | https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html
+  News (2026-11-27T13:06:54+00:00): Dow Jones Futures Rise; Look For This Bullish Market Signal On Black Friday | https://finance.yahoo.com/m/158e82fc-b889-34b6-8704-99a49e9a83ae/dow-jones-futures-rise%3B-look.html
+  News (2026-11-25T21:39:28+00:00): Diagnostics Stocks Are Under Pressure; Can This Stock Of The Day Shake Off The AI Gloom? | https://finance.yahoo.com/m/f4b31d66-03eb-39b7-a33a-546c982bd150/diagnostics-stocks-are-under.html
+  Filing: 10-Q | 2026-10-29 | https://finance.yahoo.com/sec-filing/CDNA/0001217234-26-000061_1217234
+  Filing: 8-K/A | 2026-09-16 | https://finance.yahoo.com/sec-filing/CDNA/0001217234-26-000052_1217234
+
+DIS | $127.24 | price date 2026-11-27 | phase 2
+  weeks_to_months: 75.7/100 | data coverage 100% | candidate
+  months_to_18m: 69.7/100 | data coverage 100% | candidate
+  Components: technical 92/100 (100% covered); growth 53/100 (100% covered); quality 66/100 (100% covered); valuation 80/100 (100% covered); revisions 68/100 (100% covered); catalysts 77/100 (100% covered)
+  revenue_yoy_change: 15.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:34.485125+00:00
+  eps_yoy_change: 106.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:34.485125+00:00
+  fcf_margin: 10.33 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:34.485125+00:00
+  net_debt_to_ebitda: 1.87 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:34.485125+00:00
+  shares_yoy_change: -4.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:34.485125+00:00
+  forward_pe: 14.88 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 4.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 12.57 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 1.96 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 3.35 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 65.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/DIS/analysis/
+  Source: https://finance.yahoo.com/quote/DIS/calendar/
+  Source: https://finance.yahoo.com/quote/DIS/financials/
+  Source: https://finance.yahoo.com/quote/DIS/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
+  News (2026-11-28T18:20:02+00:00): Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding | https://finance.yahoo.com/markets/stocks/articles/disney-beat-expectations-home-depots-182002286.html
+  News (2026-11-28T16:43:30+00:00): Disney’s $200 Million “Hexed” Is Missing Its Thanksgiving Box Office Targets | https://finance.yahoo.com/media-advertising/articles/disney-200-million-hexed-missing-164330605.html
+  News (2026-11-27T17:18:18+00:00): Should One Cash Number Scare Walt Disney Holders? | https://finance.yahoo.com/markets/stocks/articles/one-cash-number-scare-walt-171818293.html
+  Filing: 8-K | 2026-11-23 | https://finance.yahoo.com/sec-filing/DIS/0001744489-26-000069_1744489
+  Filing: 8-K | 2026-11-17 | https://finance.yahoo.com/sec-filing/DIS/0001744489-26-000067_1744489
+
+CNQ | $46.17 | price date 2026-11-27 | phase 1
+  weeks_to_months: 58.0/100 | data coverage 97% | watchlist
+  months_to_18m: 62.2/100 | data coverage 93% | candidate
+  Components: technical 40/100 (100% covered); growth 50/100 (100% covered); quality 88/100 (100% covered); valuation 54/100 (67% covered); revisions 65/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: FCF yield omitted: quote/statement currency match unverified
+  Review: Next earnings date unknown
+  revenue_yoy_change: 41.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:36.269294+00:00
+  eps_yoy_change: 400.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:36.269294+00:00
+  fcf_margin: 23.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:36.269294+00:00
+  net_debt_to_ebitda: 0.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:36.269294+00:00
+  shares_yoy_change: -1.05 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:36.269294+00:00
+  forward_pe: 10.93 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: N/A
+  forward_eps_growth: -13.51 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -1.91 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 11.37 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/CNQ/analysis/
+  Source: https://finance.yahoo.com/quote/CNQ/financials/
+  Source: https://finance.yahoo.com/quote/CNQ/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 43 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  News (2026-11-27T17:18:00+00:00): How Cenovus' Low-Cost Assets and Integrated Model Support Resilience | https://finance.yahoo.com/energy/articles/cenovus-low-cost-assets-integrated-171800825.html
+  News (2026-11-27T12:30:00+00:00): LetkoBrosseau Intends to Vote AGAINST the Proposed Acquisition of Advantage Energy by Canadian Natural Resources for $13.55/share | https://finance.yahoo.com/markets/stocks/articles/letkobrosseau-intends-vote-against-proposed-123000745.html
+  News (2026-11-27T12:19:00+00:00): TC Energy Expands Indigenous Ownership in Coastal GasLink Pipeline | https://finance.yahoo.com/energy/articles/tc-energy-expands-indigenous-ownership-121900365.html
+  Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/CNQ/0001017413-26-000052_1017413
+
+RGA | $279.48 | price date 2026-11-27 | phase 2
+  weeks_to_months: 77.4/100 | data coverage 100% | candidate
+  months_to_18m: 69.8/100 | data coverage 100% | candidate
+  Components: technical 93/100 (100% covered); growth 42/100 (100% covered); quality 60/100 (100% covered); valuation 100/100 (100% covered); revisions 72/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 19.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:38.166454+00:00
+  eps_yoy_change: 81.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:38.166454+00:00
+  fcf_margin: 20.56 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:38.166454+00:00
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: -0.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:38.166454+00:00
+  forward_pe: 9.11 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 30.61 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -2.89 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 2.55 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 3.81 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 75.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/RGA/analysis/
+  Source: https://finance.yahoo.com/quote/RGA/calendar/
+  Source: https://finance.yahoo.com/quote/RGA/financials/
+  Source: https://finance.yahoo.com/quote/RGA/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 18 prior daily observations (20 required)
+  ev_ebitda history: 18 prior daily observations (20 required)
+  News (2026-11-26T13:15:01+00:00): Reinsurance Group of America, Incorporated (RGA) Hits Fresh High: Is There Still Room to Run? | https://finance.yahoo.com/markets/stocks/articles/reinsurance-group-america-incorporated-rga-131501942.html
+  News (2026-11-25T16:16:00+00:00): Zacks.com featured highlights include Dollar General, Powell Industries and Reinsurance Group of America | https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-dollar-161600407.html
+  News (2026-11-24T12:09:00+00:00): 3 Stocks With Broker Rating Upgrades to Ride Out Market Turbulence | https://finance.yahoo.com/markets/stocks/articles/3-stocks-broker-rating-upgrades-120900547.html
+  Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/RGA/0000898174-26-000040_898174
+  Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/RGA/0000898174-26-000038_898174
+
+CORT | $66.38 | price date 2026-11-27 | phase 1
+  weeks_to_months: 67.0/100 | data coverage 100% | watchlist
+  months_to_18m: 75.0/100 | data coverage 100% | candidate
+  Components: technical 25/100 (100% covered); growth 100/100 (100% covered); quality 84/100 (100% covered); valuation 55/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 63.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:39.948073+00:00
+  eps_yoy_change: 531.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:39.948073+00:00
+  fcf_margin: 20.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:39.948073+00:00
+  net_debt_to_ebitda: -3.18 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:39.948073+00:00
+  shares_yoy_change: 3.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:39.948073+00:00
+  forward_pe: 13.32 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 2.68 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 116.98 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 13.19 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 10.33 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/CORT/analysis/
+  Source: https://finance.yahoo.com/quote/CORT/financials/
+  Source: https://finance.yahoo.com/quote/CORT/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 18 prior daily observations (20 required)
+  ev_ebitda history: 18 prior daily observations (20 required)
+  News (2026-11-20T01:14:45+00:00): Corcept Therapeutics (CORT) Stock May Look Fully Valued Despite Cancer Case Report | https://finance.yahoo.com/markets/stocks/articles/corcept-therapeutics-cort-stock-may-011445439.html
+  News (2026-11-18T11:29:20+00:00): What Is Driving The Move In Corcept Therapeutics Stock? | https://finance.yahoo.com/markets/stocks/articles/driving-move-corcept-therapeutics-stock-112920431.html
+  News (2026-11-16T13:00:00+00:00): ESMO Rare Cancers Publishes Case Report Detailing Eight-Year Response to Relacorilant Plus Nab-Paclitaxel in Metastatic Vulvar Cancer | https://finance.yahoo.com/healthcare/articles/esmo-rare-cancers-publishes-case-130000576.html
+  Filing: 8-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/CORT/0001628280-26-069494_1088856
+  Filing: 8-K | 2026-09-23 | https://finance.yahoo.com/sec-filing/CORT/0001193125-26-398561_1088856
+
+KINS | $21.13 | price date 2026-11-27 | phase 2
+  weeks_to_months: 72.4/100 | data coverage 100% | watchlist
+  months_to_18m: 76.1/100 | data coverage 100% | candidate
+  Components: technical 88/100 (100% covered); growth 59/100 (100% covered); quality 85/100 (100% covered); valuation 100/100 (100% covered); revisions 24/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 21.38 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:41.880496+00:00
+  eps_yoy_change: 60.81 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:41.880496+00:00
+  fcf_margin: 31.55 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:41.880496+00:00
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: 0.79 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:41.880496+00:00
+  forward_pe: 7.68 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 25.74 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -4.11 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -3.45 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -3.45 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/KINS/analysis/
+  Source: https://finance.yahoo.com/quote/KINS/financials/
+  Source: https://finance.yahoo.com/quote/KINS/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 4 prior daily observations (20 required)
+  ev_ebitda history: 4 prior daily observations (20 required)
+  News (2026-11-17T16:59:00+00:00): How Reinsurance Strengthens Heritage Insurance's Financial Resilience | https://finance.yahoo.com/markets/stocks/articles/reinsurance-strengthens-heritage-insurances-financial-165900801.html
+  Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/KINS/0000033992-26-000044_33992
+  Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/KINS/0000033992-26-000041_33992
+  Filing: 8-K | 2026-10-23 | https://finance.yahoo.com/sec-filing/KINS/0001021771-26-000118_33992
+
+CVX | $212.45 | price date 2026-11-27 | phase 1
+  weeks_to_months: 75.0/100 | data coverage 100% | watchlist
+  months_to_18m: 70.9/100 | data coverage 100% | candidate
+  Components: technical 68/100 (100% covered); growth 50/100 (100% covered); quality 75/100 (100% covered); valuation 79/100 (100% covered); revisions 99/100 (100% covered); catalysts 92/100 (100% covered)
+  revenue_yoy_change: 35.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:43.896015+00:00
+  eps_yoy_change: 178.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:43.896015+00:00
+  fcf_margin: 15.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:43.896015+00:00
+  net_debt_to_ebitda: 0.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:43.896015+00:00
+  shares_yoy_change: 0.87 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:43.896015+00:00
+  forward_pe: 12.88 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 8.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -9.90 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 4.82 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 24.41 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 62.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/CVX/analysis/
+  Source: https://finance.yahoo.com/quote/CVX/calendar/
+  Source: https://finance.yahoo.com/quote/CVX/financials/
+  Source: https://finance.yahoo.com/quote/CVX/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 37 prior daily observations (20 required)
+  ev_ebitda history: 36 prior daily observations (20 required)
+  News (2026-11-28T16:29:13+00:00): Billionaire Rob Citrone’s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million | https://finance.yahoo.com/markets/stocks/articles/billionaire-rob-citrone-discovery-capital-162913760.html
+  News (2026-11-28T16:07:33+00:00): Exxon Stock Is on Pace for Its Worst Month Since March 2020 | https://finance.yahoo.com/markets/stocks/articles/exxon-stock-pace-worst-month-160733538.html
+  News (2026-11-27T18:33:00+00:00): Sheetz cuts gas prices as Shell, 7-Eleven offer savings for holidays | https://finance.yahoo.com/energy/articles/sheetz-cuts-gas-prices-shell-183300361.html
+  Filing: N-PX | 2026-11-13 | https://finance.yahoo.com/sec-filing/CVX/0000950142-26-003028_93410
+  Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/CVX/0000093410-26-000200_93410
+  Filing: 8-K | 2026-10-30 | https://finance.yahoo.com/sec-filing/CVX/0000093410-26-000196_93410
+
+PLMR | $167.57 | price date 2026-11-27 | phase 2
+  weeks_to_months: 87.1/100 | data coverage 100% | candidate
+  months_to_18m: 83.4/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 73/100 (100% covered); quality 81/100 (100% covered); valuation 91/100 (100% covered); revisions 74/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 58.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:45.447336+00:00
+  eps_yoy_change: 29.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:45.447336+00:00
+  fcf_margin: 35.87 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:45.447336+00:00
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: -1.64 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:45.447336+00:00
+  forward_pe: 14.34 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 10.06 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 12.23 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 3.42 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 2.79 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 75.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/PLMR/analysis/
+  Source: https://finance.yahoo.com/quote/PLMR/calendar/
+  Source: https://finance.yahoo.com/quote/PLMR/financials/
+  Source: https://finance.yahoo.com/quote/PLMR/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 7 prior daily observations (20 required)
+  ev_ebitda history: 7 prior daily observations (20 required)
+  News (2026-11-23T22:08:37+00:00): 3 U.S. Financial Stocks That Could Benefit If Interest Rates Stay Higher | https://finance.yahoo.com/markets/stocks/articles/3-u-financial-stocks-could-220837857.html
+  News (2026-11-20T18:59:03+00:00): Insurer Tops Alternative Buy Point As Investors Play Defense | https://finance.yahoo.com/m/21f027a9-f6d5-392c-94e8-0099d15acb81/insurer-tops-alternative-buy.html
+  News (2026-11-19T21:15:00+00:00): Palomar Holdings, Inc. Announces 2027 Investor Day | https://finance.yahoo.com/markets/stocks/articles/palomar-holdings-inc-announces-2027-211500610.html
+  Insider cash purchase label: BRADLEY DARYL | 2026-09-02 | value 135 | Yahoo transaction label; Form 4 not independently verified | https://finance.yahoo.com/quote/PLMR/insider-transactions/
+  Filing: 8-K | 2026-11-12 | https://finance.yahoo.com/sec-filing/PLMR/0001193125-26-457164_1761312
+  Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/PLMR/0001193125-26-450504_1761312
+  Filing: 8-K | 2026-11-04 | https://finance.yahoo.com/sec-filing/PLMR/0001193125-26-447298_1761312
+
+VCEL | $61.37 | price date 2026-11-27 | phase 2
+  weeks_to_months: 85.8/100 | data coverage 100% | watchlist
+  months_to_18m: 72.3/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 84/100 (100% covered); quality 77/100 (100% covered); valuation 15/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 26.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:47.579860+00:00
+  eps_yoy_change: 170.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:47.579860+00:00
+  fcf_margin: 17.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:47.579860+00:00
+  net_debt_to_ebitda: -1.64 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:47.579860+00:00
+  shares_yoy_change: 2.03 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:47.579860+00:00
+  forward_pe: 65.15 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 1.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 26.27 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 11.35 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 11.35 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/VCEL/analysis/
+  Source: https://finance.yahoo.com/quote/VCEL/financials/
+  Source: https://finance.yahoo.com/quote/VCEL/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
+  News (2026-11-26T17:06:00+00:00): Bristol Myers' Sotyktu Delivers Mixed Phase III Lupus Study Results | https://finance.yahoo.com/healthcare/articles/bristol-myers-sotyktu-delivers-mixed-170600243.html
+  News (2026-11-25T14:15:00+00:00): TGTX Rises as FDA Accepts sBLA for Simplified Briumvi Dosing Schedule | https://finance.yahoo.com/healthcare/articles/tgtx-rises-fda-accepts-sbla-141500049.html
+  News (2026-11-25T12:34:00+00:00): 5 Stocks With Recent Price Strength Despite a Capricious Wall Street | https://finance.yahoo.com/markets/stocks/articles/5-stocks-recent-price-strength-123400116.html
+  Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/VCEL/0001628280-26-070657_887359
+
+DHT | $21.83 | price date 2026-11-27 | phase 2
+  weeks_to_months: 80.1/100 | data coverage 100% | watchlist
+  months_to_18m: 72.6/100 | data coverage 100% | watchlist
+  Components: technical 82/100 (100% covered); growth 50/100 (100% covered); quality 78/100 (100% covered); valuation 71/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Recent financing headline requires human verification
+  revenue_yoy_change: 209.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:49.404251+00:00
+  eps_yoy_change: 500.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:49.404251+00:00
+  fcf_margin: 9.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:49.404251+00:00
+  net_debt_to_ebitda: 0.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:49.404251+00:00
+  shares_yoy_change: 0.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:49.404251+00:00
+  forward_pe: 6.52 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 2.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -50.35 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 33.72 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 78.05 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 67.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/DHT/analysis/
+  Source: https://finance.yahoo.com/quote/DHT/calendar/
+  Source: https://finance.yahoo.com/quote/DHT/financials/
+  Source: https://finance.yahoo.com/quote/DHT/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 43 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  News (2026-11-26T11:05:00+00:00): Shipping ETFs to Watch as Climate Chaos Reshapes Global Trade Routes | https://finance.yahoo.com/markets/stocks/articles/shipping-etfs-watch-climate-chaos-110500999.html
+  News (2026-11-23T10:07:49+00:00): DHT Holdings Inc's Dividend Analysis | https://finance.yahoo.com/markets/stocks/articles/dht-holdings-incs-dividend-analysis-100749854.html
+  News (2026-11-21T19:49:44+00:00): Oil Is Taking the Long Way Around, and $90,000 Across These 3 Tanker Stocks Pays More Than $10,000 a Year | https://finance.yahoo.com/markets/stocks/articles/oil-taking-long-way-around-194944634.html
+  Filing: 6-K | 2026-11-09 | https://finance.yahoo.com/sec-filing/DHT/0001140361-26-042813_1331284
+  Filing: 6-K | 2026-10-13 | https://finance.yahoo.com/sec-filing/DHT/0000950157-26-001092_1331284
+
+OMC | $92.23 | price date 2026-11-27 | phase 2
+  weeks_to_months: 57.1/100 | data coverage 100% | watchlist
+  months_to_18m: 56.7/100 | data coverage 100% | watchlist
+  Components: technical 80/100 (100% covered); growth 50/100 (100% covered); quality 35/100 (100% covered); valuation 100/100 (100% covered); revisions 16/100 (100% covered); catalysts 61/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 59.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:51.204549+00:00
+  eps_yoy_change: 36.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:51.204549+00:00
+  fcf_margin: 11.57 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:51.204549+00:00
+  net_debt_to_ebitda: 3.27 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:51.204549+00:00
+  shares_yoy_change: 41.30 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:51.204549+00:00
+  forward_pe: 8.35 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 11.38 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 9.36 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -2.63 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -8.24 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/OMC/analysis/
+  Source: https://finance.yahoo.com/quote/OMC/calendar/
+  Source: https://finance.yahoo.com/quote/OMC/financials/
+  Source: https://finance.yahoo.com/quote/OMC/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 2 prior daily observations (20 required)
+  ev_ebitda history: 2 prior daily observations (20 required)
+  News (2026-11-27T17:11:44+00:00): Harley-Davidson Near Buy Point As Sales Rev Up | https://finance.yahoo.com/m/efc53298-2cf2-3ed4-aecb-1e3bdd18cbdd/harley-davidson-near-buy.html
+  News (2026-11-26T06:14:23+00:00): 3 Great Dividend Stocks To Own In November 2026 | https://finance.yahoo.com/markets/stocks/articles/3-great-dividend-stocks-own-061423736.html
+  News (2026-11-25T21:51:14+00:00): Stock Market Today: Dow Swings Into A Win; Anthropic Almost Retakes Its IPO Price | https://finance.yahoo.com/m/90407e46-3b17-34e8-8c82-527bf00b63e4/stock-market-today%3A-dow.html
+  Filing: 10-Q | 2026-10-23 | https://finance.yahoo.com/sec-filing/OMC/0000029989-26-000026_29989
+  Filing: 8-K | 2026-10-22 | https://finance.yahoo.com/sec-filing/OMC/0000029989-26-000024_29989
+  Filing: 8-K | 2026-10-06 | https://finance.yahoo.com/sec-filing/OMC/0001213900-26-107282_29989
+
+DINO | $86.87 | price date 2026-11-27 | phase 1
+  weeks_to_months: 60.8/100 | data coverage 89% | watchlist
+  months_to_18m: 54.7/100 | data coverage 78% | watchlist
+  Components: technical 44/100 (100% covered); growth 50/100 (100% covered); quality 45/100 (50% covered); valuation 61/100 (67% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 49.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:52.827863+00:00
+  eps_yoy_change: 429.30 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:52.827863+00:00
+  fcf_margin: N/A
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: -5.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:52.827863+00:00
+  forward_pe: 5.10 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: N/A
+  forward_eps_growth: -31.06 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 11.16 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 79.55 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/DINO/analysis/
+  Source: https://finance.yahoo.com/quote/DINO/calendar/
+  Source: https://finance.yahoo.com/quote/DINO/financials/
+  Source: https://finance.yahoo.com/quote/DINO/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 22 prior daily observations (20 required)
+  ev_ebitda history: 22 prior daily observations (20 required)
+  News (2026-11-27T15:30:24+00:00): HF Sinclair (DINO) Down 23.4% Since Last Earnings Report: Can It Rebound? | https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-down-23-153024641.html
+  News (2026-11-27T13:35:02+00:00): Down 23.4% in 4 Weeks, Here's Why HF Sinclair (DINO) Looks Ripe for a Turnaround | https://finance.yahoo.com/markets/stocks/articles/down-23-4-4-weeks-133502871.html
+  News (2026-11-27T12:48:00+00:00): Uncover Hidden Value With These 5 Low Price-to-Sales Stocks | https://finance.yahoo.com/markets/stocks/articles/uncover-hidden-value-5-low-124800350.html
+  Insider cash purchase label: MYERS FRANKLIN | 2026-10-29 | value 1,108,000 | Yahoo transaction label; Form 4 not independently verified | https://finance.yahoo.com/quote/DINO/insider-transactions/
+  Filing: 8-K | 2026-11-19 | https://finance.yahoo.com/sec-filing/DINO/0001628280-26-074947_1915657
+  Filing: 8-K/A | 2026-11-16 | https://finance.yahoo.com/sec-filing/DINO/0001628280-26-074280_1915657
+  Filing: 8-K | 2026-11-12 | https://finance.yahoo.com/sec-filing/DINO/0001628280-26-073498_1915657
+
+HNI | $51.12 | price date 2026-11-27 | phase 2
+  weeks_to_months: 60.8/100 | data coverage 100% | watchlist
+  months_to_18m: 52.0/100 | data coverage 100% | watchlist
+  Components: technical 87/100 (100% covered); growth 54/100 (100% covered); quality 21/100 (100% covered); valuation 80/100 (100% covered); revisions 29/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 132.95 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:54.741504+00:00
+  eps_yoy_change: 39.77 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:54.741504+00:00
+  fcf_margin: 2.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:54.741504+00:00
+  net_debt_to_ebitda: 3.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:54.741504+00:00
+  shares_yoy_change: 55.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:54.741504+00:00
+  forward_pe: 10.96 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.59 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 9.32 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -2.41 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -3.57 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/HNI/analysis/
+  Source: https://finance.yahoo.com/quote/HNI/financials/
+  Source: https://finance.yahoo.com/quote/HNI/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 0 prior daily observations (20 required)
+  ev_ebitda history: 0 prior daily observations (20 required)
+  News (2026-11-23T10:08:35+00:00): HNI Corp's Dividend Analysis | https://finance.yahoo.com/markets/stocks/articles/hni-corps-dividend-analysis-100835950.html
+  News (2026-11-19T10:12:33+00:00): HNI (HNI) Stock Looks Expensive Following Its 36% Three Year Run | https://finance.yahoo.com/markets/stocks/articles/hni-hni-stock-looks-expensive-101233969.html
+  Filing: 8-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/HNI/0000048287-26-000145_48287
+
+DK | $53.44 | price date 2026-11-27 | phase 1
+  weeks_to_months: 65.3/100 | data coverage 100% | watchlist
+  months_to_18m: 69.2/100 | data coverage 100% | candidate
+  Components: technical 34/100 (100% covered); growth 50/100 (100% covered); quality 72/100 (100% covered); valuation 100/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 52.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:56.572656+00:00
+  eps_yoy_change: 521.84 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:56.572656+00:00
+  fcf_margin: 8.74 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:56.572656+00:00
+  net_debt_to_ebitda: 0.91 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:56.572656+00:00
+  shares_yoy_change: 2.10 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:56.572656+00:00
+  forward_pe: 4.48 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 36.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -49.22 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 27.03 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 157.17 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/DK/analysis/
+  Source: https://finance.yahoo.com/quote/DK/financials/
+  Source: https://finance.yahoo.com/quote/DK/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 16 prior daily observations (20 required)
+  ev_ebitda history: 16 prior daily observations (20 required)
+  News (2026-11-27T12:19:00+00:00): TC Energy Expands Indigenous Ownership in Coastal GasLink Pipeline | https://finance.yahoo.com/energy/articles/tc-energy-expands-indigenous-ownership-121900365.html
+  News (2026-11-25T17:51:00+00:00): Petrobras Eyes Corn Ethanol Expansion: Can It Unlock New Value? | https://finance.yahoo.com/energy/articles/petrobras-eyes-corn-ethanol-expansion-175100168.html
+  News (2026-11-25T15:45:17+00:00): Icahn Enterprises (IEP) Stock Is Down 7.5% Today Amid Broad Market Selloff | https://finance.yahoo.com/markets/stocks/articles/icahn-enterprises-iep-stock-down-154517723.html
+  Filing: 8-K | 2026-11-16 | https://finance.yahoo.com/sec-filing/DK/0001628280-26-074279_1694426
+  Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/DK/0001628280-26-071515_1694426
+  Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/DK/0001628280-26-068279_1694426
+
+VSXY | $94.23 | price date 2026-11-27 | phase 2
+  weeks_to_months: 72.7/100 | data coverage 100% | watchlist
+  months_to_18m: 65.9/100 | data coverage 100% | candidate
+  Components: technical 77/100 (100% covered); growth 56/100 (100% covered); quality 49/100 (100% covered); valuation 88/100 (100% covered); revisions 81/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Earnings within 5 days (provider estimate; verify date)
+  revenue_yoy_change: 10.42 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:58.422760+00:00
+  eps_yoy_change: 1001.88 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:58.422760+00:00
+  fcf_margin: 8.02 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:58.422760+00:00
+  net_debt_to_ebitda: 3.08 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:58.422760+00:00
+  shares_yoy_change: 2.37 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:58.422760+00:00
+  forward_pe: 16.06 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 7.37 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 20.46 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 3.90 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 4.74 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 5.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/VSXY/analysis/
+  Source: https://finance.yahoo.com/quote/VSXY/calendar/
+  Source: https://finance.yahoo.com/quote/VSXY/financials/
+  Source: https://finance.yahoo.com/quote/VSXY/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 5 prior daily observations (20 required)
+  ev_ebitda history: 5 prior daily observations (20 required)
+  News (2026-11-26T14:00:07+00:00): Victoria's Secret (VSXY) Earnings Expected to Grow: What to Know Ahead of Next Week's Release | https://finance.yahoo.com/markets/stocks/articles/victorias-secret-vsxy-earnings-expected-140007613.html
+  News (2026-11-25T11:41:00+00:00): Abercrombie Rallies 19.7% on Q3 Earnings Beat, Raised Sales View | https://finance.yahoo.com/markets/stocks/articles/abercrombie-rallies-19-7-q3-114100601.html
+  News (2026-11-24T20:05:13+00:00): Victoria’s Secret chair Donna James to step down, Rod Little to succeed | https://finance.yahoo.com/markets/stocks/articles/victoria-secret-chair-donna-james-200513517.html
+  Filing: 8-K | 2026-11-24 | https://finance.yahoo.com/sec-filing/VSXY/0001856437-26-000026_1856437
+  Filing: 8-K | 2026-10-09 | https://finance.yahoo.com/sec-filing/VSXY/0001856437-26-000023_1856437
+  Filing: 10-Q | 2026-09-04 | https://finance.yahoo.com/sec-filing/VSXY/0001856437-26-000021_1856437
+
+ECO | $81.12 | price date 2026-11-27 | phase 2
+  weeks_to_months: 78.1/100 | data coverage 100% | watchlist
+  months_to_18m: 71.0/100 | data coverage 100% | candidate
+  Components: technical 78/100 (100% covered); growth 50/100 (100% covered); quality 63/100 (100% covered); valuation 89/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 453.52 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:00.070385+00:00
+  eps_yoy_change: 922.67 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:00.070385+00:00
+  fcf_margin: 15.49 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:00.070385+00:00
+  net_debt_to_ebitda: 0.78 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:00.070385+00:00
+  shares_yoy_change: 21.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:00.070385+00:00
+  forward_pe: 6.47 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 5.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -55.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 111.47 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 111.47 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/ECO/analysis/
+  Source: https://finance.yahoo.com/quote/ECO/calendar/
+  Source: https://finance.yahoo.com/quote/ECO/financials/
+  Source: https://finance.yahoo.com/quote/ECO/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=missing, filings=ok
+  forward_pe history: 43 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  Filing: 6-K | 2026-11-20 | https://finance.yahoo.com/sec-filing/ECO/0001104659-26-130324_1964954
+  Filing: 6-K | 2026-11-12 | https://finance.yahoo.com/sec-filing/ECO/0001104659-26-125570_1964954
+  Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/ECO/0001104659-26-123365_1964954
+
+COKE | $219.99 | price date 2026-11-27 | phase 2
+  weeks_to_months: 51.0/100 | data coverage 68% | insufficient_data
+  months_to_18m: 53.7/100 | data coverage 78% | watchlist
+  Components: technical 85/100 (100% covered); growth 29/100 (50% covered); quality 61/100 (100% covered); valuation 77/100 (100% covered); revisions 0/100 (0% covered); catalysts 0/100 (0% covered)
+  revenue_yoy_change: 5.36 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:01.695889+00:00
+  eps_yoy_change: 60.98 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:01.695889+00:00
+  fcf_margin: 7.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:01.695889+00:00
+  net_debt_to_ebitda: 2.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:01.695889+00:00
+  shares_yoy_change: -23.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:01.695889+00:00
+  forward_pe: 5.65 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.77 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: N/A
+  eps_revision_30d: N/A
+  eps_revision_90d: N/A
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/COKE/analysis/
+  Source: https://finance.yahoo.com/quote/COKE/calendar/
+  Source: https://finance.yahoo.com/quote/COKE/financials/
+  Source: https://finance.yahoo.com/quote/COKE/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=missing, revenue_estimates=ok, revisions=missing, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok, fmp_estimates=not_configured
+  forward_pe history: 0 prior daily observations (20 required)
+  ev_ebitda history: 0 prior daily observations (20 required)
+  News (2026-11-25T16:30:18+00:00): Coca-Cola Consolidated (COKE) Stock Is Up 5.9% Today Without Company News | https://finance.yahoo.com/markets/stocks/articles/coca-cola-consolidated-coke-stock-163018025.html
+  News (2026-11-19T09:08:44+00:00): Coca Cola Consolidated (COKE) Stock Looks Expensive As Its 269% Five Year Run Continues | https://finance.yahoo.com/markets/stocks/articles/coca-cola-consolidated-coke-stock-090844698.html
+  Filing: 10-Q | 2026-11-04 | https://finance.yahoo.com/sec-filing/COKE/0001628280-26-070175_317540
+
+ELF | $112.98 | price date 2026-11-27 | phase 2
+  weeks_to_months: 79.1/100 | data coverage 100% | watchlist
+  months_to_18m: 68.9/100 | data coverage 100% | candidate
+  Components: technical 84/100 (100% covered); growth 65/100 (100% covered); quality 57/100 (100% covered); valuation 64/100 (100% covered); revisions 99/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 51.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:03.578590+00:00
+  eps_yoy_change: 900.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:03.578590+00:00
+  fcf_margin: 14.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:03.578590+00:00
+  net_debt_to_ebitda: 2.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:03.578590+00:00
+  shares_yoy_change: 0.83 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:03.578590+00:00
+  forward_pe: 26.94 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 4.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 7.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 6.95 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 9.62 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 67.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/ELF/analysis/
+  Source: https://finance.yahoo.com/quote/ELF/calendar/
+  Source: https://finance.yahoo.com/quote/ELF/financials/
+  Source: https://finance.yahoo.com/quote/ELF/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 42 prior daily observations (20 required)
+  ev_ebitda history: 42 prior daily observations (20 required)
+  News (2026-11-28T14:13:00+00:00): Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill | https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html
+  News (2026-11-27T23:58:53+00:00): e.l.f. Beauty vs. Wendy's: Which Consumer Goods Stock Is a Better Buy for 2027? | https://finance.yahoo.com/markets/stocks/articles/e-l-f-beauty-vs-235853335.html
+  News (2026-11-25T13:44:02+00:00): e.l.f. Beauty's 2027 Outlook: Can This Beauty Disruptor Double in Five Years? | https://finance.yahoo.com/markets/stocks/articles/e-l-f-beautys-2027-134402428.html
+  Filing: 8-K | 2026-11-16 | https://finance.yahoo.com/sec-filing/ELF/0001600033-26-000052_1600033
+  Filing: 8-K | 2026-11-04 | https://finance.yahoo.com/sec-filing/ELF/0001600033-26-000048_1600033
+
+ESQ | $134.52 | price date 2026-11-27 | phase 2
+  weeks_to_months: 83.3/100 | data coverage 100% | candidate
+  months_to_18m: 74.3/100 | data coverage 100% | candidate
+  Components: technical 93/100 (100% covered); growth 72/100 (100% covered); quality 50/100 (100% covered); valuation 90/100 (100% covered); revisions 92/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 63.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:05.396070+00:00
+  eps_yoy_change: -3.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:05.396070+00:00
+  fcf_margin: 33.56 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:05.396070+00:00
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: 28.23 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:05.396070+00:00
+  forward_pe: 14.88 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 20.47 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 6.77 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 6.77 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 54.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/ESQ/analysis/
+  Source: https://finance.yahoo.com/quote/ESQ/calendar/
+  Source: https://finance.yahoo.com/quote/ESQ/financials/
+  Source: https://finance.yahoo.com/quote/ESQ/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 0 prior daily observations (20 required)
+  News (2026-11-27T20:10:24+00:00): Esquire Financial Holdings And 2 Top Growth Stocks | https://finance.yahoo.com/markets/stocks/articles/esquire-financial-holdings-2-top-201024675.html
+  News (2026-11-19T13:00:00+00:00): Payzli Climbs 101 Spots to No. 246 on the 2026 Deloitte Technology Fast 500™ | https://finance.yahoo.com/technology/articles/payzli-climbs-101-spots-no-130000523.html
+  News (2026-11-16T16:00:02+00:00): Are You Looking for a Top Momentum Pick? Why Esquire Financial Holdings, Inc. (ESQ) is a Great Choice | https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160002288.html
+  Filing: 10-Q | 2026-11-09 | https://finance.yahoo.com/sec-filing/ESQ/0001104659-26-124463_1531031
+  Filing: 8-K | 2026-10-30 | https://finance.yahoo.com/sec-filing/ESQ/0001104659-26-120304_1531031
+  Filing: 8-K | 2026-10-27 | https://finance.yahoo.com/sec-filing/ESQ/0001104659-26-118993_1531031
+
+EOG | $148.70 | price date 2026-11-27 | phase 1
+  weeks_to_months: 66.5/100 | data coverage 89% | watchlist
+  months_to_18m: 57.3/100 | data coverage 78% | watchlist
+  Components: technical 61/100 (100% covered); growth 50/100 (100% covered); quality 50/100 (50% covered); valuation 54/100 (67% covered); revisions 100/100 (100% covered); catalysts 97/100 (100% covered)
+  revenue_yoy_change: 42.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:07.468610+00:00
+  eps_yoy_change: 97.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:07.468610+00:00
+  fcf_margin: N/A
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: -4.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:07.468610+00:00
+  forward_pe: 8.74 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: N/A
+  forward_eps_growth: -9.56 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 6.65 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 17.43 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 87.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/EOG/analysis/
+  Source: https://finance.yahoo.com/quote/EOG/calendar/
+  Source: https://finance.yahoo.com/quote/EOG/financials/
+  Source: https://finance.yahoo.com/quote/EOG/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 29 prior daily observations (20 required)
+  ev_ebitda history: 29 prior daily observations (20 required)
+  News (2026-11-26T14:48:00+00:00): Saipem's $650M Aramco Deal Strengthens Offshore Growth Prospects | https://finance.yahoo.com/energy/articles/saipems-650m-aramco-deal-strengthens-144800123.html
+  News (2026-11-26T06:14:45+00:00): 3 Oil Stocks With Direct Exposure To Higher Crude Prices | https://finance.yahoo.com/energy/articles/3-oil-stocks-direct-exposure-061445059.html
+  News (2026-11-25T11:35:00+00:00): Favorable Crude Oil Outlook: What Lies Ahead for COP, EOG & FANG? | https://finance.yahoo.com/energy/articles/favorable-crude-oil-outlook-lies-113500340.html
+  Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/EOG/0000821189-26-000226_821189
+  Filing: 8-K | 2026-10-08 | https://finance.yahoo.com/sec-filing/EOG/0000821189-26-000202_821189
+  Filing: SD | 2026-09-28 | https://finance.yahoo.com/sec-filing/EOG/0000821189-26-000187_821189
+
+HNGE | $111.17 | price date 2026-11-27 | phase 2
+  weeks_to_months: 79.2/100 | data coverage 96% | candidate
+  months_to_18m: 70.5/100 | data coverage 94% | candidate
+  Components: technical 88/100 (100% covered); growth 72/100 (75% covered); quality 75/100 (100% covered); valuation 40/100 (100% covered); revisions 86/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 52.37 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:09.137542+00:00
+  eps_yoy_change: N/A
+  fcf_margin: 39.37 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:09.137542+00:00
+  net_debt_to_ebitda: -1.67 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:09.137542+00:00
+  shares_yoy_change: 9.72 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:09.137542+00:00
+  forward_pe: 33.98 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.49 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 26.82 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 7.00 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 4.53 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/HNGE/analysis/
+  Source: https://finance.yahoo.com/quote/HNGE/calendar/
+  Source: https://finance.yahoo.com/quote/HNGE/financials/
+  Source: https://finance.yahoo.com/quote/HNGE/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 10 prior daily observations (20 required)
+  ev_ebitda history: 10 prior daily observations (20 required)
+  News (2026-11-28T06:10:42+00:00): Is Hinge Health (HNGE) Fully Valued After Its 144% Run This Year? | https://finance.yahoo.com/markets/stocks/articles/hinge-health-hnge-fully-valued-061042690.html
+  News (2026-11-28T05:15:28+00:00): Hinge Health (HNGE) Stock Trades Above Fair Value On Earnings | https://finance.yahoo.com/markets/stocks/articles/hinge-health-hnge-stock-trades-051528661.html
+  News (2026-11-27T22:16:22+00:00): Swinging On A Hinge: How We Traded Hinge Health In Market Weakness | https://finance.yahoo.com/m/ce621596-831e-3a3f-b6c7-7fcd21f522d5/swinging-on-a-hinge%3A-how-we.html
+  Filing: 10-Q | 2026-11-09 | https://finance.yahoo.com/sec-filing/HNGE/0001628280-26-072251_1673743
+  Filing: 8-K | 2026-11-02 | https://finance.yahoo.com/sec-filing/HNGE/0001628280-26-068872_1673743
+
+ERO | $21.60 | price date 2026-11-27 | phase 1
+  weeks_to_months: 51.7/100 | data coverage 100% | watchlist
+  months_to_18m: 70.0/100 | data coverage 100% | candidate
+  Components: technical 20/100 (100% covered); growth 75/100 (100% covered); quality 84/100 (100% covered); valuation 100/100 (100% covered); revisions 29/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 96.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:10.981960+00:00
+  eps_yoy_change: 214.29 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:10.981960+00:00
+  fcf_margin: 20.87 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:10.981960+00:00
+  net_debt_to_ebitda: 0.56 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:10.981960+00:00
+  shares_yoy_change: 1.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:10.981960+00:00
+  forward_pe: 4.62 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 11.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 17.38 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -4.13 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -0.05 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/ERO/analysis/
+  Source: https://finance.yahoo.com/quote/ERO/financials/
+  Source: https://finance.yahoo.com/quote/ERO/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 17 prior daily observations (20 required)
+  ev_ebitda history: 17 prior daily observations (20 required)
+  News (2026-11-27T16:06:00+00:00): ERO Copper shares fall as Tucumã suspension halts production | https://finance.yahoo.com/markets/commodities/articles/ero-copper-shares-fall-tucum-160600463.html
+  News (2026-11-27T15:24:32+00:00): S&P/TSX Composite Index Higher Mid-Morning as Base Metals, Information Technology Lead Gains | https://finance.yahoo.com/markets/world-indices/articles/p-tsx-composite-index-higher-152432062.html
+  News (2026-11-27T13:35:12+00:00): Ero Copper temporarily suspends mining and processing at Tucumã | https://finance.yahoo.com/news/ero-copper-temporarily-suspends-mining-133512273.html
+  Filing: 6-K | 2026-11-27 | https://finance.yahoo.com/sec-filing/ERO/0001171843-26-007735_1853860
+  Filing: 6-K | 2026-11-02 | https://finance.yahoo.com/sec-filing/ERO/0001628280-26-068971_1853860
+  Filing: 6-K | 2026-10-01 | https://finance.yahoo.com/sec-filing/ERO/0001171843-26-006339_1853860
+
+EXPO | $92.17 | price date 2026-11-27 | phase 2
+  weeks_to_months: 79.7/100 | data coverage 100% | candidate
+  months_to_18m: 71.0/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 47/100 (100% covered); quality 91/100 (100% covered); valuation 44/100 (100% covered); revisions 82/100 (100% covered); catalysts 65/100 (100% covered)
+  revenue_yoy_change: 18.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:12.730308+00:00
+  eps_yoy_change: 16.36 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:12.730308+00:00
+  fcf_margin: 21.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:12.730308+00:00
+  net_debt_to_ebitda: -0.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:12.730308+00:00
+  shares_yoy_change: -5.39 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:12.730308+00:00
+  forward_pe: 31.57 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 3.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 13.75 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 7.31 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 2.77 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 68.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/EXPO/analysis/
+  Source: https://finance.yahoo.com/quote/EXPO/calendar/
+  Source: https://finance.yahoo.com/quote/EXPO/financials/
+  Source: https://finance.yahoo.com/quote/EXPO/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
+  Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/EXPO/0001193125-26-451840_851520
+  Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/EXPO/0001171843-26-006972_851520
+
+FEIM | $58.53 | price date 2026-11-27 | phase 1
+  weeks_to_months: 55.9/100 | data coverage 90% | watchlist
+  months_to_18m: 60.6/100 | data coverage 95% | candidate
+  Components: technical 39/100 (100% covered); growth 100/100 (100% covered); quality 57/100 (100% covered); valuation 38/100 (100% covered); revisions 50/100 (50% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 69.79 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:28:14.410154+00:00
+  eps_yoy_change: 485.71 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:28:14.410154+00:00
+  fcf_margin: -0.25 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:28:14.410154+00:00
+  net_debt_to_ebitda: -29.29 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:28:14.410154+00:00
+  shares_yoy_change: 5.24 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:28:14.410154+00:00
+  forward_pe: 30.48 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: -0.03 | Yahoo Finance | period 2026-07-31 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 56.10 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: N/A
+  eps_revision_90d: 23.08 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 12.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/FEIM/analysis/
+  Source: https://finance.yahoo.com/quote/FEIM/calendar/
+  Source: https://finance.yahoo.com/quote/FEIM/financials/
+  Source: https://finance.yahoo.com/quote/FEIM/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 39 prior daily observations (20 required)
+  ev_ebitda history: 39 prior daily observations (20 required)
+  News (2026-11-19T13:30:00+00:00): Frequency Electronics Marks Voyager 1's Arrival at One Light-Day From Earth | https://finance.yahoo.com/technology/articles/frequency-electronics-marks-voyager-1s-133000295.html
+  Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-005208_39020
+  Filing: 8-K | 2026-10-21 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004889_39020
+  Filing: 8-K | 2026-10-08 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004648_39020
+
+CRVL | $93.47 | price date 2026-11-27 | phase 2
+  weeks_to_months: 49.9/100 | data coverage 57% | insufficient_data
+  months_to_18m: 43.5/100 | data coverage 57% | insufficient_data
+  Components: technical 100/100 (100% covered); growth 23/100 (50% covered); quality 76/100 (100% covered); valuation 0/100 (0% covered); revisions 0/100 (0% covered); catalysts 0/100 (0% covered)
+  revenue_yoy_change: 11.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:16.147505+00:00
+  eps_yoy_change: 24.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:16.147505+00:00
+  fcf_margin: 12.64 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:16.147505+00:00
+  net_debt_to_ebitda: -1.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:16.147505+00:00
+  shares_yoy_change: -2.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:16.147505+00:00
+  forward_pe: N/A
+  fcf_yield: 2.72 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: N/A
+  eps_revision_30d: N/A
+  eps_revision_90d: N/A
+  days_to_earnings: 66.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/CRVL/analysis/
+  Source: https://finance.yahoo.com/quote/CRVL/calendar/
+  Source: https://finance.yahoo.com/quote/CRVL/financials/
+  Source: https://finance.yahoo.com/quote/CRVL/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=missing, revenue_estimates=ok, revisions=missing, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok, fmp_estimates=not_configured
+  ev_ebitda history: 0 prior daily observations (20 required)
+  News (2026-11-26T11:13:56+00:00): CorVel (CRVL) Stock Appears Fairly Valued Despite Its 41% Run | https://finance.yahoo.com/markets/stocks/articles/corvel-crvl-stock-appears-fairly-111356212.html
+  Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/CRVL/0001193125-26-449982_874866
+  Filing: 8-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/CRVL/0001193125-26-444065_874866
+
+HGV | $45.05 | price date 2026-11-27 | phase 1
+  weeks_to_months: 48.8/100 | data coverage 100% | watchlist
+  months_to_18m: 55.8/100 | data coverage 100% | watchlist
+  Components: technical 50/100 (100% covered); growth 50/100 (100% covered); quality 51/100 (100% covered); valuation 99/100 (100% covered); revisions 6/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Next earnings date unknown
+  Review: Net debt exceeds 4x EBITDA
+  revenue_yoy_change: 50.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:17.873262+00:00
+  eps_yoy_change: 1221.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:17.873262+00:00
+  fcf_margin: 6.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:17.873262+00:00
+  net_debt_to_ebitda: 6.42 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:17.873262+00:00
+  shares_yoy_change: -12.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:17.873262+00:00
+  forward_pe: 9.05 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 11.65 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: -21.54 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -3.77 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -10.91 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/HGV/analysis/
+  Source: https://finance.yahoo.com/quote/HGV/financials/
+  Source: https://finance.yahoo.com/quote/HGV/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=missing, insiders=ok, filings=ok
+  forward_pe history: 13 prior daily observations (20 required)
+  ev_ebitda history: 13 prior daily observations (20 required)
+  Insider cash purchase label: POTTER LEONARD A | 2026-11-03 | value 103,875 | Yahoo transaction label; Form 4 not independently verified | https://finance.yahoo.com/quote/HGV/insider-transactions/
+  Insider cash purchase label: WANG MARK D | 2026-11-02 | value 499,224 | Yahoo transaction label; Form 4 not independently verified | https://finance.yahoo.com/quote/HGV/insider-transactions/
+  Filing: 8-K | 2026-10-30 | https://finance.yahoo.com/sec-filing/HGV/0001140361-26-041230_1674168
+  Filing: 10-Q | 2026-10-29 | https://finance.yahoo.com/sec-filing/HGV/0001674168-26-000108_1674168
+
+DGX | $263.29 | price date 2026-11-27 | phase 2
+  weeks_to_months: 66.6/100 | data coverage 100% | candidate
+  months_to_18m: 60.5/100 | data coverage 100% | candidate
+  Components: technical 90/100 (100% covered); growth 33/100 (100% covered); quality 61/100 (100% covered); valuation 79/100 (100% covered); revisions 48/100 (100% covered); catalysts 72/100 (100% covered)
+  revenue_yoy_change: 9.98 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:19.996138+00:00
+  eps_yoy_change: 28.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:19.996138+00:00
+  fcf_margin: 11.61 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:19.996138+00:00
+  net_debt_to_ebitda: 2.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:19.996138+00:00
+  shares_yoy_change: -0.88 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:19.996138+00:00
+  forward_pe: 21.97 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: 4.75 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: 5.86 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: -0.00 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: -0.64 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/DGX/analysis/
+  Source: https://finance.yahoo.com/quote/DGX/calendar/
+  Source: https://finance.yahoo.com/quote/DGX/financials/
+  Source: https://finance.yahoo.com/quote/DGX/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 9 prior daily observations (20 required)
+  ev_ebitda history: 9 prior daily observations (20 required)
+  News (2026-11-26T15:30:08+00:00): Why Is Chemed (CHE) Up 5.6% Since Last Earnings Report? | https://finance.yahoo.com/markets/stocks/articles/why-chemed-che-5-6-153008071.html
+  News (2026-11-25T15:27:02+00:00): The Next Big Healthcare Revolution Is Already Here. This Stock Could Cash In. | https://finance.yahoo.com/healthcare/articles/next-big-healthcare-revolution-already-152702042.html
+  News (2026-11-25T13:27:45+00:00): What Are Wall Street Analysts' Target Price for Quest Diagnostics Stock? | https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-target-price-132745106.html
+  Filing: 10-Q | 2026-10-23 | https://finance.yahoo.com/sec-filing/DGX/0001022079-26-000108_1022079
+  Filing: 8-K | 2026-10-22 | https://finance.yahoo.com/sec-filing/DGX/0000947871-26-000941_1022079
+  Filing: 8-K | 2026-10-06 | https://finance.yahoo.com/sec-filing/DGX/0000947871-26-000922_1022079
+
+HSHP | $15.72 | price date 2026-11-27 | phase 1
+  weeks_to_months: 48.1/100 | data coverage 68% | insufficient_data
+  months_to_18m: 57.0/100 | data coverage 77% | watchlist
+  Components: technical 67/100 (100% covered); growth 50/100 (75% covered); quality 71/100 (100% covered); valuation 66/100 (67% covered); revisions 0/100 (0% covered); catalysts 0/100 (0% covered)
+  Review: Net debt exceeds 4x EBITDA
+  revenue_yoy_change: 65.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:21.751790+00:00
+  eps_yoy_change: 238.10 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:21.751790+00:00
+  fcf_margin: 58.59 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:21.751790+00:00
+  net_debt_to_ebitda: 4.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:21.751790+00:00
+  shares_yoy_change: 1.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:21.751790+00:00
+  forward_pe: N/A
+  fcf_yield: 15.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:27:11.712311+00:00
+  forward_eps_growth: N/A
+  eps_revision_30d: N/A
+  eps_revision_90d: N/A
+  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  Source: https://finance.yahoo.com/quote/HSHP/analysis/
+  Source: https://finance.yahoo.com/quote/HSHP/calendar/
+  Source: https://finance.yahoo.com/quote/HSHP/financials/
+  Source: https://finance.yahoo.com/quote/HSHP/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=missing, revenue_estimates=ok, revisions=missing, earnings_history=missing, calendar=ok, news=unavailable, news_search=ok, insiders=missing, filings=ok, fmp_estimates=not_configured
+  ev_ebitda history: 3 prior daily observations (20 required)
+  News (2026-11-23T10:13:56+00:00): Himalaya Shipping Ltd's Dividend Analysis | https://finance.yahoo.com/markets/stocks/articles/himalaya-shipping-ltds-dividend-analysis-101356640.html
+  Filing: 6-K | 2026-11-23 | https://finance.yahoo.com/sec-filing/HSHP/0001959455-26-000141_1959455
+  Filing: 6-K | 2026-11-10 | https://finance.yahoo.com/sec-filing/HSHP/0001959455-26-000128_1959455
+  Filing: 6-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/HSHP/0001959455-26-000124_1959455
+
+CHE | $563.86 | price date 2026-11-27 | phase 2
+  weeks_to_months: 63.6/100 | data coverage 89% | watchlist
+  months_to_18m: 51.2/100 | data coverage 78% | watchlist
+  Components: technical 89/100 (100% covered); growth 35/100 (100% covered); quality 38/100 (50% covered); valuation 58/100 (67% covered); revisions 59/100 (100% covered); catalysts 74/100 (100% covered)
+  Review: Next earnings date unknown
+  revenue_yoy_change: 10.57 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:23.355907+00:00
+  eps_yoy_change: 22.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:23.355907+00:00
+  fcf_margin: N/A
+  net_debt_to_ebitda: N/A
+  shares_yoy_change: -8.84 | Yahoo Finance | period 2026-09-30 | fetched 2026-11-28T18:28:23.355907+00:00
+  forward_pe: 20.25 | Yahoo Finance | period None | fetched 2026-11-28T18:27:11.712311+00:00
+  fcf_yield: N/A
+  forward_eps_growth: 8.05 | Yahoo Finance | period +1y vs 0y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_30d: 1.21 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  eps_revision_90d: 1.18 | Yahoo Finance | period +1y | fetched 2026-11-28T18:27:11.712311+00:00
+  days_to_earnings: N/A
+  Source: https://finance.yahoo.com/quote/CHE/analysis/
+  Source: https://finance.yahoo.com/quote/CHE/financials/
+  Source: https://finance.yahoo.com/quote/CHE/key-statistics/
+  Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
+  News (2026-11-27T15:30:14+00:00): Encompass Health (EHC) Up 4.7% Since Last Earnings Report: Can It Continue? | https://finance.yahoo.com/healthcare/articles/encompass-health-ehc-4-7-153014673.html
+  News (2026-11-27T15:09:15+00:00): Did Earnings Beat Just Shift Chemed's (CHE) Investment Narrative? | https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-150915307.html
+  News (2026-11-26T15:30:08+00:00): Why Is Chemed (CHE) Up 5.6% Since Last Earnings Report? | https://finance.yahoo.com/markets/stocks/articles/why-chemed-che-5-6-153008071.html
+  Filing: 10-Q | 2026-10-29 | https://finance.yahoo.com/sec-filing/CHE/0000019584-26-000024_19584
+  Filing: 8-K | 2026-10-27 | https://finance.yahoo.com/sec-filing/CHE/0000019584-26-000022_19584
+
+LEGACY TECHNICAL/GROWTH SIGNALS — see research ranks above for horizon-specific candidates
+
+================================================================================
+🟢 TOP BUY SIGNALS (Score >= 60) - 33 Total
+================================================================================
+
+
+################################################################################
+⭐ BUY #1: CKX | Score: 96.0/125
+################################################################################
+Phase: 2
+🔴 Entry Quality: Poor
+Stop Loss: $12.34 (recent_low)
+Risk/Reward: 3.13:1 (Risk $1.04, Reward $3.26)
+Observed resistance: $16.64 on 2026-11-16 (technical reference, not a forecast)
+Stop distance: 7.8%
+🟢 RS: 1.302
+
+Key Reasons:
+  • Strong Stage 2: 14.6% above 50 SMA
+  • SMAs rising strongly (50:0.512, 200:0.138)
+  • revenue_yoy_change: +35.0
+  • eps_yoy_change: +175.0
+  • operating_margin_yoy_change: +51.3
+  • ✓ Volume heavier on up days (0.1M vs 0.0M, ratio 2.20)
+  • ✓ Strong RS: 1.302 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CKX
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +35.0%, QoQ: +86.6%)
+  QoQ Trend (last 4Q): -47.7% → +40.1% → -1.4% → +86.6%
+✓ EPS: STRONG growth (YoY: +175.0%, QoQ: +266.7%)
+  QoQ Trend (last 4Q): N/A → N/A → +100.0% → +266.7%
+• Margins: Stable/slightly up (99.0%, +0.8pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #2: DCTH | Score: 95.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $18.42 (recent_low)
+Risk/Reward: 2.93:1 (Risk $1.04, Reward $3.05)
+Observed resistance: $22.51 on 2026-11-12 (technical reference, not a forecast)
+Stop distance: 5.4%
+🟢 RS: 1.971
+
+Key Reasons:
+  • Strong Stage 2: 18.1% above 50 SMA
+  • SMAs rising strongly (50:0.344, 200:0.356)
+  • revenue_yoy_change: +70.7
+  • eps_yoy_change: +750.0
+  • operating_margin_yoy_change: +22.2
+  • Inventory growth minus revenue growth: -73.0pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.84 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DCTH
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +70.7%, QoQ: +20.5%)
+  QoQ Trend (last 4Q): +0.8% → +20.6% → +16.6% → +20.5%
+✓ EPS: STRONG growth (YoY: +750.0%, QoQ: +142.9%)
+  QoQ Trend (last 4Q): -350.0% → +40.0% → +333.3% → +142.9%
+• Margins: Flat (88.8%, -0.9pp QoQ)
+✓ Inventory: DRAWING (-10.3% QoQ, ratio: 0.30)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #3: SBC | Score: 89.6/125
+################################################################################
+Phase: 2
+🟡 Entry Quality: Extended
+Stop Loss: $5.33 (sma_50)
+Risk/Reward: 2.87:1 (Risk $0.53, Reward $1.53)
+Observed resistance: $7.39 on 2026-11-13 (technical reference, not a forecast)
+Stop distance: 9.1%
+🟢 RS: 1.148
+
+Key Reasons:
+  • Good Stage 2: 8.8% above 50 SMA
+  • SMAs rising strongly (50:0.562, 200:0.158)
+  • revenue_yoy_change: +35.1
+  • eps_yoy_change: +25.0
+  • operating_margin_yoy_change: +8.5
+  • Inventory growth minus revenue growth: +40.7pp YoY
+  • ✓ Volume heavier on up days (0.5M vs 0.3M, ratio 1.61)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SBC
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +35.1%, QoQ: +19.1%)
+  QoQ Trend (last 4Q): -8.7% → +8.8% → +14.2% → +19.1%
+✓ EPS: Growing (YoY: +25.0%, QoQ: +50.0%)
+  QoQ Trend (last 4Q): +16.7% → -21.4% → -9.1% → +50.0%
+✗ Margins: CONTRACTING (72.0%, -1.1pp QoQ)
+• Inventory: Slight draw (-1.0% QoQ, ratio: 0.05)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #4: JAKK | Score: 87.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $31.97 (recent_low)
+Risk/Reward: 3.44:1 (Risk $1.17, Reward $4.02)
+Observed resistance: $37.16 on 2026-11-11 (technical reference, not a forecast)
+Stop distance: 3.5%
+🟢 RS: 0.579
+
+Key Reasons:
+  • Good Stage 2: 10.0% above 50 SMA
+  • SMAs rising strongly (50:0.728, 200:0.361)
+  • revenue_yoy_change: +20.4
+  • eps_yoy_change: +42.5
+  • operating_margin_yoy_change: +0.8
+  • Inventory growth minus revenue growth: -31.2pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.66 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - JAKK
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +20.4%, QoQ: +82.6%)
+  QoQ Trend (last 4Q): -39.8% → -16.1% → +30.5% → +82.6%
+✓ EPS: STRONG growth (YoY: +42.5%, QoQ: +406.1%)
+  QoQ Trend (last 4Q): -127.0% → +21.3% → +232.4% → +406.1%
+• Margins: Flat (32.1%, -0.2pp QoQ)
+• Inventory: Moderate build (+9.4% QoQ, ratio: 0.25)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #5: REGN | Score: 83.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $911.75 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.1%
+🟢 RS: 0.548
+
+Key Reasons:
+  • Strong Stage 2: 17.5% above 50 SMA
+  • SMAs rising strongly (50:0.319, 200:0.125)
+  • revenue_yoy_change: +36.3
+  • eps_yoy_change: +35.5
+  • operating_margin_yoy_change: +10.9
+  • Inventory growth minus revenue growth: -75.0pp YoY
+  • Volume pattern neutral (ratio 0.92)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - REGN
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +36.3%, QoQ: +19.2%)
+  QoQ Trend (last 4Q): +3.5% → -7.2% → +19.0% → +19.2%
+✓ EPS: STRONG growth (YoY: +35.5%, QoQ: +50.9%)
+  QoQ Trend (last 4Q): -42.3% → -14.1% → +81.2% → +50.9%
+✓ Margins: EXPANDING (88.8%, +2.2pp QoQ)
+✓ Inventory: DRAWING (-35.3% QoQ, ratio: 0.39)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #6: HAS | Score: 83.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $105.82 (recent_low_with_minimum_distance_buffer)
+Risk/Reward: 3.43:1 (Risk $3.27, Reward $11.23)
+Observed resistance: $120.32 on 2026-10-28 (technical reference, not a forecast)
+Stop distance: 3.0%
+🔴 RS: -0.067
+
+Key Reasons:
+  • Good Stage 2: 3.5% above 50 SMA
+  • SMAs rising strongly (50:0.520, 200:0.157)
+  • revenue_yoy_change: +15.0
+  • eps_yoy_change: +68.9
+  • operating_margin_yoy_change: +7.8
+  • Inventory growth minus revenue growth: -24.5pp YoY
+  • ✓ Volume heavier on up days (3.5M vs 2.3M, ratio 1.52)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - HAS
+============================================================
+✓ Revenue: Growing well (YoY: +15.0%, QoQ: +40.0%)
+  QoQ Trend (last 4Q): +4.2% → -30.8% → +13.9% → +40.0%
+✓ EPS: STRONG growth (YoY: +68.9%, QoQ: +147.3%)
+  QoQ Trend (last 4Q): -14.0% → -1.4% → -19.4% → +147.3%
+✗ Margins: CONTRACTING (67.0%, -1.2pp QoQ)
+• Inventory: Slight increase (+1.6% QoQ, ratio: 0.22)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #7: DIS | Score: 80.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $115.55 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 9.2%
+🟢 RS: 0.779
+
+Key Reasons:
+  • Strong Stage 2: 13.7% above 50 SMA
+  • SMAs rising strongly (50:0.223, 200:0.051)
+  • revenue_yoy_change: +15.5
+  • eps_yoy_change: +106.8
+  • operating_margin_yoy_change: +4.1
+  • Inventory growth minus revenue growth: -12.9pp YoY
+  • Volume pattern neutral (ratio 0.90)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DIS
+============================================================
+✓ Revenue: Growing well (YoY: +15.5%, QoQ: +2.8%)
+  QoQ Trend (last 4Q): +15.7% → -3.1% → +0.3% → +2.8%
+✓ EPS: STRONG growth (YoY: +106.8%, QoQ: +0.0%)
+  QoQ Trend (last 4Q): +83.6% → -5.2% → +18.9% → +0.0%
+• Margins: Flat (39.3%, -0.9pp QoQ)
+• Inventory: Moderate build (+5.2% QoQ, ratio: 0.08)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #8: RGA | Score: 79.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $262.84 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 6.0%
+Breakout: $271.46
+🟢 RS: 0.567
+🟢 VCP: 3 contractions: 5.2% → 4.8% → 5.2% (quality: 75/100)
+
+Key Reasons:
+  • Good Stage 2: 7.1% above 50 SMA
+  • SMAs rising strongly (50:0.171, 200:0.155)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • revenue_yoy_change: +19.0
+  • eps_yoy_change: +81.6
+  • operating_margin_yoy_change: unavailable (no points)
+  • ⚠ Volume heavier on down days (ratio 0.71 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RGA
+============================================================
+✓ Revenue: Growing well (YoY: +19.0%, QoQ: +12.9%)
+  QoQ Trend (last 4Q): +6.1% → -2.0% → +1.4% → +12.9%
+✓ EPS: STRONG growth (YoY: +81.6%, QoQ: -1.3%)
+  QoQ Trend (last 4Q): +82.9% → -28.6% → +40.8% → -1.3%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #9: KINS | Score: 79.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $20.50 (recent_low_with_minimum_distance_buffer)
+Risk/Reward: 3.72:1 (Risk $0.63, Reward $2.36)
+Observed resistance: $23.49 on 2026-11-16 (technical reference, not a forecast)
+Stop distance: 3.0%
+🟢 RS: 0.678
+
+Key Reasons:
+  • Good Stage 2: 6.5% above 50 SMA
+  • SMAs rising strongly (50:0.207, 200:0.179)
+  • revenue_yoy_change: +21.4
+  • eps_yoy_change: +60.8
+  • operating_margin_yoy_change: unavailable (no points)
+  • ⚠ Volume heavier on down days (ratio 0.71 - distribution)
+  • ✓ Strong RS: 0.678 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - KINS
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +21.4%, QoQ: +2.6%)
+  QoQ Trend (last 4Q): +1.4% → +5.9% → +10.2% → +2.6%
+✓ EPS: STRONG growth (YoY: +60.8%, QoQ: +13.3%)
+  QoQ Trend (last 4Q): +39.2% → -138.8% → +362.5% → +13.3%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #10: PLMR | Score: 78.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $153.84 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.2%
+🟢 RS: 1.133
+
+Key Reasons:
+  • Strong Stage 2: 17.9% above 50 SMA
+  • SMAs rising strongly (50:0.363, 200:0.133)
+  • revenue_yoy_change: +58.0
+  • eps_yoy_change: +29.4
+  • operating_margin_yoy_change: unavailable (no points)
+  • ✓ Volume heavier on up days (0.4M vs 0.1M, ratio 3.93)
+  • ✓ Strong RS: 1.133 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - PLMR
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +58.0%, QoQ: +23.0%)
+  QoQ Trend (last 4Q): +4.5% → +9.1% → +12.7% → +23.0%
+✓ EPS: STRONG growth (YoY: +29.4%, QoQ: +24.7%)
+  QoQ Trend (last 4Q): +10.2% → -23.8% → +23.6% → +24.7%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #11: VCEL | Score: 78.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $56.43 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.1%
+🟢 RS: 2.113
+
+Key Reasons:
+  • Strong Stage 2: 32.4% above 50 SMA
+  • SMAs rising strongly (50:0.768, 200:0.253)
+  • ⚠ Over-extended: 32.4% above 50 SMA
+  • revenue_yoy_change: +26.5
+  • eps_yoy_change: +170.0
+  • operating_margin_yoy_change: +9.2
+  • Inventory growth minus revenue growth: -32.5pp YoY
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VCEL
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +26.5%, QoQ: +10.2%)
+  QoQ Trend (last 4Q): +37.7% → -26.4% → +13.2% → +10.2%
+✓ EPS: STRONG growth (YoY: +170.0%, QoQ: +575.0%)
+  QoQ Trend (last 4Q): +350.0% → -126.7% → +133.3% → +575.0%
+• Margins: Stable/slightly up (73.3%, +0.5pp QoQ)
+✓ Inventory: DRAWING (-7.2% QoQ, ratio: 0.20)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #12: OMC | Score: 76.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $84.05 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.9%
+🟢 RS: 0.647
+
+Key Reasons:
+  • Strong Stage 2: 13.4% above 50 SMA
+  • SMAs rising strongly (50:0.122, 200:0.093)
+  • revenue_yoy_change: +59.1
+  • eps_yoy_change: +36.0
+  • operating_margin_yoy_change: +2.3
+  • Inventory growth minus revenue growth: +30.0pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.86 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - OMC
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +59.1%, QoQ: -2.1%)
+  QoQ Trend (last 4Q): +36.9% → +12.9% → +5.1% → -2.1%
+✓ EPS: STRONG growth (YoY: +36.0%, QoQ: +14.4%)
+  QoQ Trend (last 4Q): -329.7% → +133.6% → +54.1% → +14.4%
+✓ Margins: EXPANDING (21.2%, +1.4pp QoQ)
+• Inventory: Slight increase (+4.5% QoQ, ratio: 0.60)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #13: HNI | Score: 75.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $46.87 (sma_50)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.3%
+Breakout: $48.13
+🟡 RS: 0.456
+🟢 VCP: 4 contractions: 9.9% → 7.3% → 7.1% → 7.4% (quality: 73/100)
+
+Key Reasons:
+  • Good Stage 2: 8.0% above 50 SMA
+  • SMAs rising moderately
+  • 🟡 VCP Breakout (4 contractions) (low volume)
+  • revenue_yoy_change: +132.9
+  • eps_yoy_change: +39.8
+  • operating_margin_yoy_change: -1.7
+  • Inventory growth minus revenue growth: +28.0pp YoY
+
+============================================================
+FUNDAMENTAL SNAPSHOT - HNI
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +132.9%, QoQ: +8.2%)
+  QoQ Trend (last 4Q): +29.9% → +51.7% → +9.3% → +8.2%
+✓ EPS: STRONG growth (YoY: +39.8%, QoQ: +75.7%)
+  QoQ Trend (last 4Q): -206.8% → +41.5% → +227.3% → +75.7%
+✗ Margins: CONTRACTING (42.6%, -1.4pp QoQ)
+• Inventory: Slight increase (+1.7% QoQ, ratio: 0.32)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #14: VSXY | Score: 75.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $91.40 (sma_50_with_minimum_distance_buffer)
+Risk/Reward: 2.91:1 (Risk $2.83, Reward $8.23)
+Observed resistance: $102.46 on 2026-08-10 (technical reference, not a forecast)
+Stop distance: 3.0%
+Breakout: $93.43
+🔴 RS: -0.325
+
+Key Reasons:
+  • Weak Stage 2: 0.9% above 50 SMA
+  • SMAs rising strongly (50:0.502, 200:0.306)
+  • 🟡 50 SMA Breakout (low volume)
+  • revenue_yoy_change: +10.4
+  • eps_yoy_change: +1001.9
+  • operating_margin_yoy_change: +13.1
+  • Inventory growth minus revenue growth: -2.1pp YoY
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VSXY
+============================================================
+✓ Revenue: Growing well (YoY: +10.4%, QoQ: +3.3%)
+  QoQ Trend (last 4Q): +0.9% → +54.1% → -31.2% → +3.3%
+✓ EPS: STRONG growth (YoY: +1001.9%, QoQ: +288.4%)
+  QoQ Trend (last 4Q): -334.6% → +561.8% → -73.8% → +288.4%
+✓ Margins: EXPANDING (47.1%, +9.6pp QoQ)
+• Inventory: Slight increase (+4.4% QoQ, ratio: 0.71)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #15: COKE | Score: 74.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $200.47 (sma_50)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.9%
+🟡 RS: 0.373
+
+Key Reasons:
+  • Good Stage 2: 8.6% above 50 SMA
+  • SMAs rising strongly (50:0.148, 200:0.150)
+  • revenue_yoy_change: +5.4
+  • eps_yoy_change: +61.0
+  • operating_margin_yoy_change: +0.6
+  • Inventory growth minus revenue growth: +2.9pp YoY
+  • ✓ Volume heavier on up days (0.5M vs 0.3M, ratio 1.74)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - COKE
+============================================================
+• Revenue: Modest growth (YoY: +5.4%, QoQ: -3.1%)
+  QoQ Trend (last 4Q): +0.8% → -3.0% → +11.1% → -3.1%
+✓ EPS: STRONG growth (YoY: +61.0%, QoQ: +10.9%)
+  QoQ Trend (last 4Q): +12.2% → -9.2% → +42.5% → +10.9%
+• Margins: Stable/slightly up (38.8%, +0.9pp QoQ)
+• Inventory: Slight increase (+3.5% QoQ, ratio: 0.19)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #16: ESQ | Score: 70.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $124.26 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 7.6%
+Breakout: $132.93
+🟢 RS: 0.515
+🟢 VCP: 3 contractions: 10.0% → 4.8% → 7.8% (quality: 62/100)
+
+Key Reasons:
+  • Good Stage 2: 8.6% above 50 SMA
+  • SMAs rising strongly (50:0.218, 200:0.087)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • revenue_yoy_change: +63.4
+  • eps_yoy_change: -3.1
+  • operating_margin_yoy_change: unavailable (no points)
+  • ⚠ Volume heavier on down days (ratio 0.45 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ESQ
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +63.4%, QoQ: +45.7%)
+  QoQ Trend (last 4Q): +4.9% → +2.7% → +4.1% → +45.7%
+✗ EPS: DECLINING (YoY: -3.1%, QoQ: +5.4%)
+  QoQ Trend (last 4Q): -4.3% → -9.7% → +6.4% → +5.4%
+
+Overall Assessment:
+⚠ Some concerns: EPS declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+🟢 BUY #17: HNGE | Score: 70.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $106.29 (sma_50)
+Risk/Reward: 2.82:1 (Risk $4.88, Reward $13.77)
+Observed resistance: $124.94 on 2026-11-04 (technical reference, not a forecast)
+Stop distance: 4.4%
+🔴 RS: -0.139
+
+Key Reasons:
+  • Good Stage 2: 3.5% above 50 SMA
+  • SMAs rising strongly (50:0.484, 200:0.558)
+  • revenue_yoy_change: +52.4
+  • eps_yoy_change: unavailable (no points)
+  • operating_margin_yoy_change: +25.4
+  • Inventory growth minus revenue growth: -13.5pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.60 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - HNGE
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +52.4%, QoQ: +10.4%)
+  QoQ Trend (last 4Q): +10.7% → +6.8% → +16.7% → +10.4%
+• EPS: Data not available
+  QoQ Trend (last 4Q): +1950.0% → +10.8% → +26.8% → +26.9%
+• Margins: Stable/slightly up (87.0%, +0.5pp QoQ)
+⚠ Inventory: BUILDING (+14.4% QoQ, ratio: 0.08)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+• Insufficient revenue/EPS data to assess breakout support
+
+
+################################################################################
+🟡 BUY #18: EXPO | Score: 69.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $85.45 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 7.3%
+🟢 RS: 0.798
+
+Key Reasons:
+  • Strong Stage 2: 19.3% above 50 SMA
+  • SMAs rising strongly (50:0.501, 200:0.112)
+  • revenue_yoy_change: +18.1
+  • eps_yoy_change: +16.4
+  • operating_margin_yoy_change: +4.4
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.798 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - EXPO
+============================================================
+✓ Revenue: Growing well (YoY: +18.1%, QoQ: +1.2%)
+  QoQ Trend (last 4Q): +0.2% → +12.8% → +3.2% → +1.2%
+✓ EPS: Growing (YoY: +16.4%, QoQ: +6.7%)
+  QoQ Trend (last 4Q): -10.9% → +20.4% → +1.7% → +6.7%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #19: CRVL | Score: 67.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $85.22 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.8%
+🟢 RS: 0.831
+
+Key Reasons:
+  • Strong Stage 2: 15.2% above 50 SMA
+  • SMAs rising strongly (50:0.437, 200:0.184)
+  • revenue_yoy_change: +11.5
+  • eps_yoy_change: +24.1
+  • operating_margin_yoy_change: +2.2
+  • Volume pattern neutral (ratio 0.99)
+  • ✓ Strong RS: 0.831 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CRVL
+============================================================
+✓ Revenue: Growing well (YoY: +11.5%, QoQ: +2.8%)
+  QoQ Trend (last 4Q): -1.7% → +5.5% → +4.6% → +2.8%
+✓ EPS: Growing (YoY: +24.1%, QoQ: +6.3%)
+  QoQ Trend (last 4Q): -13.0% → +29.8% → +3.3% → +6.3%
+• Margins: Stable/slightly up (27.1%, +1.0pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #20: DGX | Score: 67.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $251.88 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 4.3%
+🟢 RS: 0.595
+
+Key Reasons:
+  • Good Stage 2: 7.4% above 50 SMA
+  • SMAs rising strongly (50:0.168, 200:0.174)
+  • revenue_yoy_change: +10.0
+  • eps_yoy_change: +28.7
+  • operating_margin_yoy_change: +1.8
+  • Inventory growth minus revenue growth: +7.2pp YoY
+  • Volume pattern neutral (ratio 1.05)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DGX
+============================================================
+• Revenue: Modest growth (YoY: +10.0%, QoQ: +1.8%)
+  QoQ Trend (last 4Q): -0.4% → +3.2% → +5.1% → +1.8%
+✓ EPS: STRONG growth (YoY: +28.7%, QoQ: -2.1%)
+  QoQ Trend (last 4Q): +0.9% → +2.8% → +26.8% → -2.1%
+• Margins: Flat (33.6%, -0.1pp QoQ)
+✓ Inventory: DRAWING (-6.4% QoQ, ratio: 0.07)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #21: CHE | Score: 66.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $533.83 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 5.3%
+🟢 RS: 0.606
+🟢 VCP: 6 contractions (last 4): 9.0% → 4.9% → 4.7% → 7.2% (quality: 72/100)
+
+Key Reasons:
+  • Good Stage 2: 7.6% above 50 SMA
+  • SMAs rising strongly (50:0.100, 200:0.115)
+  • revenue_yoy_change: +10.6
+  • eps_yoy_change: +22.2
+  • operating_margin_yoy_change: +2.0
+  • Inventory growth minus revenue growth: -16.5pp YoY
+  • Volume pattern neutral (ratio 0.98)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CHE
+============================================================
+✓ Revenue: Growing well (YoY: +10.6%, QoQ: N/A)
+  QoQ Trend (last 4Q): +2.3% → +2.8% → N/A → N/A
+✓ EPS: Growing (YoY: +22.2%, QoQ: +6.2%)
+  QoQ Trend (last 4Q): +22.9% → -11.7% → +6.0% → +6.2%
+• Margins: 33.7% (QoQ change not available)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #22: AHR | Score: 66.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $56.80 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 5.8%
+🟢 RS: 0.767
+
+Key Reasons:
+  • Strong Stage 2: 11.2% above 50 SMA
+  • SMAs rising strongly (50:0.123, 200:0.111)
+  • revenue_yoy_change: +29.5
+  • eps_yoy_change: -57.6
+  • operating_margin_yoy_change: -0.4
+  • Inventory growth minus revenue growth: -24.1pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.86 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - AHR
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +29.5%, QoQ: +10.1%)
+  QoQ Trend (last 4Q): +5.4% → +7.7% → +3.6% → +10.1%
+✗ EPS: DECLINING (YoY: -57.6%, QoQ: -12.5%)
+  QoQ Trend (last 4Q): -81.8% → +116.7% → +23.1% → -12.5%
+✓ Margins: EXPANDING (23.9%, +1.7pp QoQ)
+• Inventory: Slight increase (+4.1% QoQ, ratio: 0.03)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: EPS declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+🟡 BUY #23: COST | Score: 65.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $1048.29 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 4.5%
+🟢 RS: 0.815
+
+Key Reasons:
+  • Strong Stage 2: 12.5% above 50 SMA
+  • SMAs rising strongly (50:0.339, 200:0.062)
+  • revenue_yoy_change: +11.1
+  • eps_yoy_change: +15.0
+  • operating_margin_yoy_change: +0.1
+  • Inventory growth minus revenue growth: -4.4pp YoY
+  • Volume pattern neutral (ratio 0.93)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - COST
+============================================================
+✓ Revenue: Growing well (YoY: +11.1%, QoQ: +35.7%)
+  QoQ Trend (last 4Q): -21.9% → +3.4% → +1.3% → +35.7%
+✓ EPS: Growing (YoY: +15.0%, QoQ: +36.9%)
+  QoQ Trend (last 4Q): -23.3% → +1.8% → +7.6% → +36.9%
+• Margins: Flat (12.7%, -0.0pp QoQ)
+• Inventory: Slight draw (-0.5% QoQ, ratio: 0.20)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #24: IPAR | Score: 65.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $129.76 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 9.0%
+🟢 RS: 1.106
+
+Key Reasons:
+  • Strong Stage 2: 17.2% above 50 SMA
+  • SMAs rising strongly (50:0.338, 200:0.184)
+  • revenue_yoy_change: -0.0
+  • eps_yoy_change: -2.4
+  • operating_margin_yoy_change: +2.2
+  • Inventory growth minus revenue growth: -3.1pp YoY
+  • ✓ Volume heavier on up days (0.3M vs 0.2M, ratio 1.39)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - IPAR
+============================================================
+✗ Revenue: DETERIORATING (YoY: -0.0%, QoQ: +25.9%)
+  QoQ Trend (last 4Q): -10.1% → -10.7% → -1.1% → +25.9%
+✗ EPS: DECLINING (YoY: -2.4%, QoQ: +110.5%)
+  QoQ Trend (last 4Q): -57.1% → +53.4% → -29.6% → +110.5%
+✓ Margins: EXPANDING (67.1%, +1.6pp QoQ)
+• Inventory: Slight increase (+0.2% QoQ, ratio: 0.88)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: revenue declining, EPS declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+🟡 BUY #25: WTRG | Score: 64.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $43.78 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 6.1%
+🟢 RS: 0.534
+
+Key Reasons:
+  • Strong Stage 2: 11.1% above 50 SMA
+  • SMAs rising strongly (50:0.195, 200:0.101)
+  • revenue_yoy_change: +6.6
+  • eps_yoy_change: +9.1
+  • operating_margin_yoy_change: +2.3
+  • Inventory growth minus revenue growth: -3.9pp YoY
+  • Volume pattern neutral (ratio 0.99)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - WTRG
+============================================================
+• Revenue: Modest growth (YoY: +6.6%, QoQ: -4.3%)
+  QoQ Trend (last 4Q): +46.6% → +23.3% → -38.4% → -4.3%
+• EPS: Slight growth (YoY: +9.1%, QoQ: -2.7%)
+  QoQ Trend (last 4Q): +42.4% → +68.1% → -53.2% → -2.7%
+✓ Margins: EXPANDING (65.1%, +2.7pp QoQ)
+⚠ Inventory: BUILDING (+32.6% QoQ, ratio: 0.25)
+  → Potential demand weakness or production ramp
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: inventory building rapidly
+
+
+################################################################################
+🟡 BUY #26: XERS | Score: 64.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $16.23 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 9.5%
+🟢 RS: 2.915
+
+Key Reasons:
+  • Strong Stage 2: 48.4% above 50 SMA
+  • SMAs rising strongly (50:1.474, 200:0.552)
+  • ⚠ Over-extended: 48.4% above 50 SMA
+  • revenue_yoy_change: +44.2
+  • eps_yoy_change: unavailable (no points)
+  • operating_margin_yoy_change: +6.7
+  • Inventory growth minus revenue growth: -30.1pp YoY
+
+============================================================
+FUNDAMENTAL SNAPSHOT - XERS
+============================================================
+✓ Revenue: ACCELERATING strongly (YoY: +44.2%, QoQ: +16.4%)
+  QoQ Trend (last 4Q): +15.4% → -3.1% → +10.8% → +16.4%
+• EPS: Data not available
+  QoQ Trend (last 4Q): N/A → -83.3% → -1900.0% → +133.3%
+✓ Margins: EXPANDING (88.4%, +2.0pp QoQ)
+• Inventory: Slight draw (-4.9% QoQ, ratio: 0.72)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+• Insufficient revenue/EPS data to assess breakout support
+
+
+################################################################################
+🟡 BUY #27: IBN | Score: 64.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $33.99 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 6.3%
+🟢 RS: 1.264
+
+Key Reasons:
+  • Strong Stage 2: 18.4% above 50 SMA
+  • SMAs rising strongly (50:0.314, 200:0.081)
+  • revenue_yoy_change: +16.0
+  • eps_yoy_change: +22.1
+  • operating_margin_yoy_change: unavailable (no points)
+  • Volume pattern neutral (ratio 0.92)
+  • ✓ Strong RS: 1.264 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - IBN
+============================================================
+✓ Revenue: Growing well (YoY: +16.0%, QoQ: +4.7%)
+  QoQ Trend (last 4Q): +2.0% → +1.3% → +7.3% → +4.7%
+✓ EPS: Growing (YoY: +22.1%, QoQ: +5.6%)
+  QoQ Trend (last 4Q): -6.1% → +17.8% → +4.6% → +5.6%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #28: IBTA | Score: 63.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $52.35 (recent_low)
+Risk/Reward: 2.75:1 (Risk $2.27, Reward $6.26)
+Observed resistance: $60.88 on 2026-11-12 (technical reference, not a forecast)
+Stop distance: 4.2%
+🟡 RS: 0.137
+
+Key Reasons:
+  • Strong Stage 2: 11.3% above 50 SMA
+  • SMAs rising strongly (50:0.814, 200:0.517)
+  • revenue_yoy_change: +17.5
+  • eps_yoy_change: -400.0
+  • operating_margin_yoy_change: +2.0
+  • ⚠ Volume heavier on down days (ratio 0.78 - distribution)
+  • ✓ Strong RS: 0.137 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - IBTA
+============================================================
+✓ Revenue: Growing well (YoY: +17.5%, QoQ: +10.0%)
+  QoQ Trend (last 4Q): +6.3% → -6.8% → +7.8% → +10.0%
+✗ EPS: DECLINING (YoY: -400.0%, QoQ: N/A)
+  QoQ Trend (last 4Q): -180.0% → -975.0% → +88.4% → -200.0%
+✓ Margins: EXPANDING (79.9%, +1.4pp QoQ)
+
+Overall Assessment:
+⚠ Some concerns: EPS declining
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+🟡 BUY #29: ADP | Score: 62.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $297.13 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 7.0%
+🟢 RS: 0.567
+
+Key Reasons:
+  • Strong Stage 2: 10.9% above 50 SMA
+  • SMAs rising strongly (50:0.211, 200:0.136)
+  • revenue_yoy_change: +6.1
+  • eps_yoy_change: +13.7
+  • operating_margin_yoy_change: +0.9
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.567 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ADP
+============================================================
+• Revenue: Modest growth (YoY: +6.1%, QoQ: +0.3%)
+  QoQ Trend (last 4Q): +3.6% → +10.8% → -7.8% → +0.3%
+✓ EPS: Growing (YoY: +13.7%, QoQ: +15.5%)
+  QoQ Trend (last 4Q): +5.2% → +29.0% → -27.5% → +15.5%
+• Margins: Stable/slightly up (46.0%, +0.1pp QoQ)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟡 BUY #30: TAK | Score: 61.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $21.13 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 8.2%
+🟢 RS: 0.802
+
+Key Reasons:
+  • Strong Stage 2: 14.9% above 50 SMA
+  • SMAs rising strongly (50:0.319, 200:0.123)
+  • revenue_yoy_change: +6.7
+  • eps_yoy_change: unavailable (no points)
+  • operating_margin_yoy_change: +17.8
+  • Inventory growth minus revenue growth: +4.2pp YoY
+  • Volume pattern neutral (ratio 1.00)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - TAK
+============================================================
+• Revenue: Modest growth (YoY: +6.7%, QoQ: -2.7%)
+  QoQ Trend (last 4Q): +7.1% → -8.2% → +11.5% → -2.7%
+• EPS: Data not available
+  QoQ Trend (last 4Q): N/A → N/A → N/A → N/A
+• Margins: Stable/slightly up (67.0%, +0.3pp QoQ)
+• Inventory: Slight draw (-0.4% QoQ, ratio: 1.21)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+• Insufficient revenue/EPS data to assess breakout support
+
+
+################################################################################
+🟡 BUY #31: NATL | Score: 61.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $46.57 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 6.1%
+🟢 RS: 0.598
+🟡 VCP: 10 contractions (last 4): 4.3% → 2.6% → 2.8% → 5.3% (quality: 56/100)
+
+Key Reasons:
+  • Good Stage 2: 6.2% above 50 SMA
+  • SMAs rising strongly (50:0.081, 200:0.110)
+  • revenue_yoy_change: -2.0
+  • eps_yoy_change: +273.5
+  • operating_margin_yoy_change: +6.8
+  • Inventory growth minus revenue growth: -3.5pp YoY
+  • ⚠ Volume heavier on down days (ratio 0.51 - distribution)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - NATL
+============================================================
+✗ Revenue: DETERIORATING (YoY: -2.0%, QoQ: -0.4%)
+  QoQ Trend (last 4Q): +2.8% → -9.5% → +5.8% → -0.4%
+✓ EPS: STRONG growth (YoY: +273.5%, QoQ: +47.7%)
+  QoQ Trend (last 4Q): +220.6% → -73.4% → +196.6% → +47.7%
+✗ Margins: CONTRACTING (25.8%, -2.3pp QoQ)
+• Inventory: Slight increase (+3.1% QoQ, ratio: 0.33)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+⚠ Some concerns: revenue declining, margins contracting
+✗ Fundamentals CONTRADICT technical breakout
+
+
+################################################################################
+🟡 BUY #32: MRSH | Score: 61.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $201.13 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 7.8%
+🟢 RS: 0.546
+
+Key Reasons:
+  • Strong Stage 2: 14.2% above 50 SMA
+  • SMAs rising strongly (50:0.250, 200:0.077)
+  • revenue_yoy_change: +8.1
+  • eps_yoy_change: +11.9
+  • operating_margin_yoy_change: -0.7
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.546 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MRSH
+============================================================
+• Revenue: Modest growth (YoY: +8.1%, QoQ: -7.3%)
+  QoQ Trend (last 4Q): +3.8% → +15.2% → -2.5% → -7.3%
+✓ EPS: Growing (YoY: +11.9%, QoQ: -35.7%)
+  QoQ Trend (last 4Q): +11.3% → +40.5% → +11.4% → -35.7%
+✗ Margins: CONTRACTING (40.6%, -3.5pp QoQ)
+
+Overall Assessment:
+⚠ Some concerns: margins contracting
+
+
+################################################################################
+🟡 BUY #33: AFG | Score: 60.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $154.71 (recent_low)
+Risk/Reward: unavailable — no supported target; 0 R/R points
+Stop distance: 4.0%
+🟢 RS: 0.686
+
+Key Reasons:
+  • Good Stage 2: 10.0% above 50 SMA
+  • SMAs rising strongly (50:0.252, 200:0.128)
+  • revenue_yoy_change: +10.2
+  • eps_yoy_change: +31.8
+  • operating_margin_yoy_change: unavailable (no points)
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.686 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - AFG
+============================================================
+✓ Revenue: Growing well (YoY: +10.2%, QoQ: +27.4%)
+  QoQ Trend (last 4Q): -11.4% → -10.0% → +8.5% → +27.4%
+✓ EPS: STRONG growth (YoY: +31.8%, QoQ: +13.7%)
+  QoQ Trend (last 4Q): +38.8% → -36.0% → +30.6% → +13.7%
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+
+================================================================================
+🔴 TOP SELL SIGNALS (Score >= 60) - 739 Total
+================================================================================
+
+
+################################################################################
+🚨 SELL #1: B | Score: 100/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $39.17
+🔴 RS: -1.099
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.7%
+  • 50 SMA declining (slope: -0.3742)
+  • High volume breakdown: 1.6x
+  • RS declining: -1.10
+FUNDAMENTAL SNAPSHOT - B
+No data available
+
+################################################################################
+🚨 SELL #2: IPX | Score: 100/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $15.15
+🔴 RS: -2.705
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 18.9%
+  • 50 SMA declining (slope: -0.9040)
+  • High volume breakdown: 2.1x
+  • Sharp RS decline: -2.70
+FUNDAMENTAL SNAPSHOT - IPX
+No data available
+
+################################################################################
+🚨 SELL #3: RIG | Score: 100/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $5.53
+🟡 RS: -0.235
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.3%
+  • 50 SMA declining (slope: -0.2301)
+  • High volume breakdown: 1.6x
+  • Weak RS rollover: -0.23
+FUNDAMENTAL SNAPSHOT - RIG
+No data available
+
+################################################################################
+🚨 SELL #4: BCH | Score: 95/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $38.94
+🟡 RS: -0.120
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.7%
+  • 50 SMA declining (slope: -0.1903)
+  • High volume breakdown: 1.9x
+  • Weak RS rollover: -0.12
+FUNDAMENTAL SNAPSHOT - BCH
+No data available
+
+################################################################################
+🚨 SELL #5: WB | Score: 92/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $6.23
+🔴 RS: -1.601
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 18.0%
+  • 50 SMA declining (slope: -0.2655)
+  • Elevated volume: 1.4x
+  • RS declining: -1.60
+FUNDAMENTAL SNAPSHOT - WB
+No data available
+
+################################################################################
+🚨 SELL #6: FUTU | Score: 90/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $102.23
+🔴 RS: -0.589
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 10.0%
+  • 50 SMA declining (slope: -0.4882)
+  • Elevated volume: 1.3x
+  • Weak RS rollover: -0.59
+FUNDAMENTAL SNAPSHOT - FUTU
+No data available
+
+################################################################################
+🚨 SELL #7: IQMX | Score: 90/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $8.88
+🔴 RS: -0.803
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.6%
+  • 50 SMA declining (slope: -0.6970)
+  • High volume breakdown: 3.2x
+  • Weak RS rollover: -0.80
+FUNDAMENTAL SNAPSHOT - IQMX
+No data available
+
+################################################################################
+🚨 SELL #8: AMBA | Score: 85/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $62.10
+🔴 RS: -2.580
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 43.3%
+  • 50 SMA declining (slope: -0.3228)
+  • Moderate volume: 1.2x
+  • Sharp RS decline: -2.58
+FUNDAMENTAL SNAPSHOT - AMBA
+No data available
+
+################################################################################
+🚨 SELL #9: GHRS | Score: 85/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $20.64
+🟢 RS: 0.339
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Just below 50 SMA (0.7%)
+  • 50 SMA declining (slope: -0.8112)
+  • High volume breakdown: 1.9x
+  • RS still positive: 0.34
+FUNDAMENTAL SNAPSHOT - GHRS
+No data available
+
+################################################################################
+🚨 SELL #10: NTES | Score: 82/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $118.56
+🔴 RS: -1.537
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 9.9%
+  • 50 SMA declining (slope: -0.0237)
+  • Moderate volume: 1.2x
+  • RS declining: -1.54
+FUNDAMENTAL SNAPSHOT - NTES
+No data available
+
+################################################################################
+🚨 SELL #11: YPF | Score: 82/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $45.46
+🔴 RS: -1.175
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 29.9%
+  • 50 SMA declining (slope: -0.6755)
+  • Moderate volume: 1.2x
+  • RS declining: -1.18
+FUNDAMENTAL SNAPSHOT - YPF
+No data available
+
+################################################################################
+🚨 SELL #12: ABX | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $8.09
+🔴 RS: -2.623
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.1%
+  • 50 SMA declining (slope: -0.3785)
+  • Low volume breakdown: 0.3x
+  • Sharp RS decline: -2.62
+FUNDAMENTAL SNAPSHOT - ABX
+No data available
+
+################################################################################
+🚨 SELL #13: ADUR | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $10.42
+🔴 RS: -2.152
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.0%
+  • 50 SMA declining (slope: -0.7825)
+  • Low volume breakdown: 0.3x
+  • Sharp RS decline: -2.15
+FUNDAMENTAL SNAPSHOT - ADUR
+No data available
+
+################################################################################
+🚨 SELL #14: AFYA | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $12.15
+🟢 RS: 0.247
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Below 50 SMA by 2.2%
+  • 50 SMA declining (slope: -0.6268)
+  • High volume breakdown: 1.9x
+  • RS still positive: 0.25
+FUNDAMENTAL SNAPSHOT - AFYA
+No data available
+
+################################################################################
+🚨 SELL #15: AG | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $15.55
+🔴 RS: -2.265
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 20.7%
+  • 50 SMA declining (slope: -0.8449)
+  • Low volume breakdown: 1.0x
+  • Sharp RS decline: -2.26
+FUNDAMENTAL SNAPSHOT - AG
+No data available
+
+################################################################################
+🚨 SELL #16: AGLT | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $10.04
+🔴 RS: -3.283
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 33.8%
+  • 50 SMA declining (slope: -0.9731)
+  • Low volume breakdown: 0.8x
+  • Sharp RS decline: -3.28
+FUNDAMENTAL SNAPSHOT - AGLT
+No data available
+
+################################################################################
+🚨 SELL #17: AVAV | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $125.28
+🔴 RS: -2.250
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 23.5%
+  • 50 SMA declining (slope: -0.5783)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -2.25
+FUNDAMENTAL SNAPSHOT - AVAV
+No data available
+
+################################################################################
+🚨 SELL #18: AVBP | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $18.21
+🔴 RS: -0.762
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 30.4%
+  • 50 SMA declining (slope: -1.6346)
+  • Elevated volume: 1.4x
+  • Weak RS rollover: -0.76
+FUNDAMENTAL SNAPSHOT - AVBP
+No data available
+
+################################################################################
+🚨 SELL #19: BV | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $10.37
+🔴 RS: -2.019
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 13.3%
+  • 50 SMA declining (slope: -0.2225)
+  • Low volume breakdown: 0.7x
+  • Sharp RS decline: -2.02
+FUNDAMENTAL SNAPSHOT - BV
+No data available
+
+################################################################################
+🚨 SELL #20: CDE | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $15.32
+🔴 RS: -2.247
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.7%
+  • 50 SMA declining (slope: -0.8739)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -2.25
+FUNDAMENTAL SNAPSHOT - CDE
+No data available
+
+################################################################################
+🚨 SELL #21: CNL | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $11.75
+🔴 RS: -2.643
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 11.7%
+  • 50 SMA declining (slope: -0.5618)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -2.64
+FUNDAMENTAL SNAPSHOT - CNL
+No data available
+
+################################################################################
+🚨 SELL #22: CRCL | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $75.48
+🔴 RS: -2.526
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 34.7%
+  • 50 SMA declining (slope: -0.7895)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -2.53
+FUNDAMENTAL SNAPSHOT - CRCL
+No data available
+
+################################################################################
+🚨 SELL #23: CSIQ | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $9.82
+🔴 RS: -5.425
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 44.0%
+  • 50 SMA declining (slope: -0.8042)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -5.43
+FUNDAMENTAL SNAPSHOT - CSIQ
+No data available
+
+################################################################################
+🚨 SELL #24: CTGO | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $14.79
+🔴 RS: -3.735
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 29.1%
+  • 50 SMA declining (slope: -0.8706)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -3.74
+FUNDAMENTAL SNAPSHOT - CTGO
+No data available
+
+################################################################################
+🚨 SELL #25: CTVA | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $11.53
+🔴 RS: -3.058
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 28.4%
+  • 50 SMA declining (slope: -0.4597)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -3.06
+FUNDAMENTAL SNAPSHOT - CTVA
+No data available
+
+################################################################################
+🚨 SELL #26: EXK | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $7.99
+🔴 RS: -2.107
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 14.0%
+  • 50 SMA declining (slope: -0.8152)
+  • Low volume breakdown: 0.9x
+  • Sharp RS decline: -2.11
+FUNDAMENTAL SNAPSHOT - EXK
+No data available
+
+################################################################################
+🚨 SELL #27: GGAL | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $33.83
+🔴 RS: -0.667
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 17.0%
+  • 50 SMA declining (slope: -0.8226)
+  • Elevated volume: 1.3x
+  • Weak RS rollover: -0.67
+FUNDAMENTAL SNAPSHOT - GGAL
+No data available
+
+################################################################################
+🚨 SELL #28: GILT | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $7.71
+🔴 RS: -2.575
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 35.1%
+  • 50 SMA declining (slope: -0.9780)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -2.58
+FUNDAMENTAL SNAPSHOT - GILT
+No data available
+
+################################################################################
+🚨 SELL #29: HIMS | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $25.45
+🔴 RS: -3.463
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 41.1%
+  • 50 SMA declining (slope: -0.6775)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -3.46
+FUNDAMENTAL SNAPSHOT - HIMS
+No data available
+
+################################################################################
+🚨 SELL #30: HY | Score: 80/100
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $28.18
+🔴 RS: -4.779
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 36.4%
+  • 50 SMA declining (slope: -0.6487)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -4.78
+FUNDAMENTAL SNAPSHOT - HY
+No data available
+
+================================================================================
+ADDITIONAL SELLS (709 more)
+================================================================================
+
+IDR, IONQ, ISOU, JKS, KC, KRMN, LEU, MUX, NPCE, REAX
+RUN, SA, SLSR, SMMT, SNEX, SVM, TGS, TPB, USAU, VAL
+VOYG, WOLF, WW, AEM, AGI, ALB, AMSC, ANDE, ARIS, ASIX
+AU, BABA, BIDU, BILI, BWAY, CC, CDLR, CENX, CLPT, CMCL
+DQ, DRD, EGO, ELE, EQX, EVCM, EZPW, FLO, FLUT, FSLR
+FSM, HL, IMXI, INBX, INR, INTU, JEF, KEP, KGC, KTOS
+LEGN, LITE, LXU, MAMA, MESO, MTRX, MTZ, NG, NOVT, NVDA
+NXE, OFIX, PAAS, PHI, PPHC, PPTA, PRAA, PRIM, PSIX, PWP
+REX, RH, RKLB, SBSW, SKM, SKYD, SOFI, TBN, TRAK, UVV
+VRTS, WBTN, WHR, YETI, ZVRA, AA, ABVX, ADEA, ADNT, AEBI
+AGRO, AGX, ALGM, ALHC, AOMR, AORT, APTV, AROC, ARWR, AVGO
+AVNW, BAR, BCAT, BCC, BCS, BCX, BELFA, BELFB, BIOA, BKV
+BLTE, BRC, BWXT, C, CCB, CCU, CEG, CGEM, CGNT, CGNX
+CLB, CMC, CMI, COF, CORZ, CRC, CRK, CRSP, CTRN, CVS
+CW, CWCO, DIOD, DKNG, DLR, DMC, DVA, EFXT, ENS, ESE
+ESI, ETN, FHB, FIG, FIS, FLNG, FMS, FTI, GASS, GDOT
+GEV, GLNG, GLUE, GNW, GOOD, GS, GSBD, GTES, HE, HLIO
+HOV, HSAI, HUBG, HXL, IBOC, IDCC, IIPR, INMD, INVX, IONS
+IPGP, IRM, IRS, ITRN, KE, KMT, KRUS, KT, KYIV, LBRT
+LE, LEA, LINE, LMAT, LMND, LNN, LOB, LPLA, LSCC, LWAY
+LYB, LYTS, MBUU, MEC, MMI, MPAA, MRBK, MS, MT, MTDR
+NAVI, NE, NEXA, NFLX, NGVT, NLOP, NMRK, NOA, NOV, NREF
+NTGR, NVMI, NXRT, OII, ON, ORA, ORCL, ORN, PEGA, PLAB
+POWI, Q, RFIL, RNGR, ROAD, ROCK, RYAM, SCM, SD, SEG
+SHEN, SII, SPXC, STM, STWD, SXI, TFIN, TKR, TPL, TYG
+UHAL, UHAL-B, UTI, VIST, VITL, VRT, VSH, VST, VTS, WAFD
+WLFC, XPRO, FLY, FTAI, LASR, LOVE, AAOI, ACAD, AD, AEHR
+AGNC, ALMU, APLD, ARE, ASTS, AXON, AZZ, BANC, BCRX, BEAM
+BKD, BKNG, BKR, BOE, BROS, BTU, CACC, CASH, CCS, CDNL
+CIM, CMRE, CNS, CPS, CTNM, CVLG, DOX, DRS, DRVN, ECAT
+ECG, EME, EMN, ENLT, EQIX, FFIN, FHN, FLR, FOR, FRME
+GAIN, GBX, GHM, GIL, GMED, GRBK, HBAN, HOS, HUBS, IE
+IMCR, INVA, IPI, IRTC, KBDC, KBR, KOP, KURA, LOMA, LOPE
+LPTH, MC, MCHP, MCRI, MCY, MELI, MFA, MNRO, MRCY, NATR
+NBIS, NBR, NEWT, NGS, NHI, NLY, NN, NPB, NRDS, NSSC
+NTR, NWPX, NXT, OCC, OFRM, OIS, OTTR, PAHC, PCYO, PH
+PICS, PIPR, PWR, PXED, QUIK, RDW, ROK, SAH, SAIA, SGHC
+SNDX, ST, STRA, SVC, SYF, TBBK, TDS, TG, TIGO, TR
+TRIP, TTAM, UBER, UMAC, UNF, USLM, USNA, UUUU, VCYT, VG
+WAL, WDC, WMS, WYFI, WYY, XPEL, XPEV, XRN, AGMB, ALM
+AXTI, BBAR, CCJ, CLSK, COIN, CRDO, CRWV, EDN, ETOR, GLXY
+GPCR, HBM, IAG, ICHR, INOD, INTT, KLIC, MRAM, NNE, OKLO
+PDFS, PL, SHOE, SIMO, SKE, SQM, SSRM, SSYS, SUPV, TSEM
+TTMI, UCTT, UEC, UPWK, USAR, VALE, VICR, AAL, ACLS, ACMR
+ADAM, ADBE, AEIS, AGCO, AIP, ALK, AMAT, AMBQ, AMKR, AMR
+AMSF, ANIP, AP, ARM, ARR, ASYS, AVO, AX, BA, BBSI
+BCSF, BDC, BG, BHE, BHF, BKU, BLSH, BLX, BMA, BOH
+BOKF, BRSL, BSAC, BXMT, CAAP, CAMT, CAT, CBAN, CDNS, CDP
+CECO, CEPU, CEVA, CFG, CHWY, CIEN, CLFD, CLS, CNR, COHR
+CRESY, CRS, CSTM, CYD, DAR, DBD, DEC, DEI, DHC, DOCN
+DOLE, DTM, DX, DY, EIKN, EVN, FANG, FBRT, FCFS, FLEX
+FN, FNB, FORM, FPS, FRPH, GFI, GFS, GLW, GNL, GNTX
+GOOG, GOOGL, GRC, GSHD, HIMX, HLIT, HNRG, HSBC, HTH, IDYA
+IIIN, IIM, IMKTA, IMMX, IMNM, INGN, INGR, INTC, IX, JBL
+KALU, KEX, KEY, KLAC, KREF, LAND, LFUS, LGIH, LIF, LKQ
+LRCX, MGTX, MGY, MKSI, MLYS, MPLT, MTSI, MTX, MUSA, MYRG
+NBHC, NESR, NFG, NNI, NOAH, NOK, NPKI, NRG, NRIM, NVT
+OCUL, OIA, ONTO, OPRA, ORIC, OXM, PFSI, PHAT, PKX, PLOW
+PLXS, PNC, PSBD, PTCT, PUMP, QURE, RCUS, RDDT, RES, RIO
+RMBS, RRR, RSI, RVLV, RVT, SANM, SCI, SE, SF, SFBS
+SITM, SLB, STRL, SVCO, TDW, TER, TFII, TRMB, VECO, VIAV
+VPG, WBI, WERN, WFRD, WLDN, WMB, WPM, WSC, XPO, XYL
+AAON, AGBK, AKAM, AKTS, ALG, ALNY, ASTE, ATEC, ATS, AXSM
+BAC, BCAX, BFAM, BFS, BIT, BL, BLBD, BURL, BWA, CALX
+CEPV, CMPR, CRMD, CSV, CYTK, DAN, DCI, DEA, ECHO, ENVA
+EPD, EQT, ESOA, EXE, FBK, FINS, FIX, GPOR, GTX, GUT
+HAL, HTLD, IBKR, IESC, IMTX, IQI, KGS, KNX, KODK, LADR
+LGN, LII, LINC, LYG, MLI, MOD, MP, MPWR, MRTN, MTB
+NEXT, NPO, ODFL, ONON, OTF, PAGS, PKE, PLD, PODD, POWL
+PRDO, RAPP, RBC, SFM, SKYW, SLM, SNDR, SOBO, SRE, STNE
+STX, TDAY, TRS, TT, UMH, VC, VMI, VNOM, VTOL
+
+
+================================================================================
+END OF SCAN
+================================================================================
