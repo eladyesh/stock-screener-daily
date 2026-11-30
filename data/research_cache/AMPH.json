@@ -1,0 +1,443 @@
+{
+  "schema_version": 1,
+  "ticker": "AMPH",
+  "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+  "metrics": {
+    "revenue_yoy_change": 8.219349457881563,
+    "revenue_qoq_change": 12.88994741793228,
+    "eps_yoy_change": 135.13513513513513,
+    "eps_qoq_change": 29.850746268656714,
+    "latest_eps": 0.87,
+    "gross_margin": 47.98899849716774,
+    "operating_margin": 24.456186659473623,
+    "net_margin": 18.189568802743633,
+    "inventory_yoy_change": -6.4604263924445515,
+    "inventory_qoq_change": -3.327830490197714,
+    "shares_yoy_change": -9.019023847977014,
+    "free_cash_flow_ttm": 44516000.0,
+    "operating_cash_flow_ttm": 175327000.0,
+    "revenue_ttm": 745787000.0,
+    "net_income_ttm": 98960000.0,
+    "ebitda_ttm": 222857000.0,
+    "total_debt": 691689000.0,
+    "cash": 230634000.0,
+    "total_assets": 1711724000.0,
+    "margin_change": -2.8367085331689026,
+    "operating_margin_yoy_change": 11.257687910516157,
+    "inventory_to_sales_ratio": 0.8377326499942199,
+    "fcf_margin": 5.968996509727308,
+    "net_debt": 461055000.0,
+    "net_debt_to_ebitda": 2.068837864639657,
+    "debt_to_assets": 40.40890938025055,
+    "market_cap": 1294919424.0,
+    "enterprise_value": 1749150080.0,
+    "forward_pe": 9.05582,
+    "trailing_pe": 13.433629,
+    "ev_ebitda": 8.82,
+    "fcf_yield": 3.437742856809599,
+    "eps_fy0": 3.19736,
+    "revenue_fy0": 758488880.0,
+    "analysts_fy0": 7.0,
+    "eps_fy1": 2.69,
+    "revenue_fy1": 792441900.0,
+    "analysts_fy1": 1.0,
+    "forward_eps_growth": -15.868091175219568,
+    "forward_revenue_growth": 4.476403134611551,
+    "eps_revision_30d": 1.8939393939393812,
+    "eps_revision_90d": 1.8939393939393812,
+    "eps_surprise_pct": 32.76345976917789,
+    "days_to_earnings": 87.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/financials/",
+      "retrieved_at": "2026-11-30T23:00:54.311656+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMPH/calendar/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Amphastar Pharmaceuticals to Present at the Piper Sandler 38th Annual Healthcare Conference",
+      "url": "https://finance.yahoo.com/healthcare/articles/amphastar-pharmaceuticals-present-piper-sandler-110000325.html",
+      "published_at": "2026-11-24T11:00:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Amphastar Pharmaceuticals (AMPH) Stock Looks Reasonable As Earnings Stay Central",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amphastar-pharmaceuticals-amph-stock-looks-042531143.html",
+      "published_at": "2026-11-21T04:25:31+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "Amphastar Pharmaceuticals Insider Sold Shares Worth $329,890, According to a Recent SEC Filing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amphastar-pharmaceuticals-insider-sold-shares-212133761.html",
+      "published_at": "2026-11-18T21:21:33+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/AMPH/0001297184-26-000053_1297184"
+    }
+  ],
+  "warnings": [],
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-11-30T23:00:54.311656+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 8.219349457881563,
+    "revenue_qoq_change": 12.88994741793228,
+    "eps_yoy_change": 135.13513513513513,
+    "eps_qoq_change": 29.850746268656714,
+    "latest_eps": 0.87,
+    "gross_margin": 47.98899849716774,
+    "operating_margin": 24.456186659473623,
+    "net_margin": 18.189568802743633,
+    "inventory_yoy_change": -6.4604263924445515,
+    "inventory_qoq_change": -3.327830490197714,
+    "shares_yoy_change": -9.019023847977014,
+    "free_cash_flow_ttm": 44516000.0,
+    "operating_cash_flow_ttm": 175327000.0,
+    "revenue_ttm": 745787000.0,
+    "net_income_ttm": 98960000.0,
+    "ebitda_ttm": 222857000.0,
+    "total_debt": 691689000.0,
+    "cash": 230634000.0,
+    "total_assets": 1711724000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 191840000.0,
+      "2025-12-31": 183105000.0,
+      "2026-03-31": 171171000.0,
+      "2026-06-30": 183903000.0,
+      "2026-09-30": 207608000.0
+    },
+    "quarterly_eps": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 0.37,
+      "2025-12-31": 0.51,
+      "2026-03-31": 0.14,
+      "2026-06-30": 0.67,
+      "2026-09-30": 0.87
+    },
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 185932000.0,
+      "2025-12-31": 176890000.0,
+      "2026-03-31": 170194000.0,
+      "2026-06-30": 179907000.0,
+      "2026-09-30": 173920000.0
+    },
+    "margin_change": -2.8367085331689026,
+    "operating_margin_yoy_change": 11.257687910516157,
+    "inventory_to_sales_ratio": 0.8377326499942199,
+    "fcf_margin": 5.968996509727308,
+    "net_debt": 461055000.0,
+    "net_debt_to_ebitda": 2.068837864639657,
+    "debt_to_assets": 40.40890938025055
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/AMPH/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

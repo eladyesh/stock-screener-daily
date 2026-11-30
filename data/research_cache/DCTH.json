@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "DCTH",
-  "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+  "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
   "metrics": {
     "revenue_yoy_change": 70.70466371638379,
     "revenue_qoq_change": 20.488792777949392,
@@ -29,12 +29,12 @@
     "net_debt": -101907000.0,
     "net_debt_to_ebitda": -16.17828226702651,
     "debt_to_assets": 1.6151317995841439,
-    "market_cap": 676975744.0,
+    "market_cap": 705154176.0,
     "enterprise_value": 575068800.0,
-    "forward_pe": 71.41284,
-    "trailing_pe": 121.625,
+    "forward_pe": 74.38532,
+    "trailing_pe": 126.68751,
     "ev_ebitda": 93.69,
-    "fcf_yield": 2.97056433383823,
+    "fcf_yield": 2.8518585983670044,
     "eps_fy0": 0.18,
     "revenue_fy0": 116479600.0,
     "analysts_fy0": 4.0,
@@ -45,260 +45,267 @@
     "forward_revenue_growth": 20.110302576588523,
     "eps_revision_30d": 505.5555555555556,
     "eps_revision_90d": 505.5555555555556,
-    "eps_surprise_pct": null
+    "eps_surprise_pct": null,
+    "days_to_earnings": 87.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "eps_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "eps_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "latest_eps": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "shares_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/financials/",
-      "retrieved_at": "2026-11-29T18:30:19.256391+00:00",
+      "retrieved_at": "2026-11-30T23:00:28.120256+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DCTH/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
       "period": "+1y"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DCTH/calendar/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
     }
   },
   "status": {
@@ -317,6 +324,24 @@
     "filings": "ok"
   },
   "news": [
+    {
+      "title": "Wall Street Analysts See a 45.94% Upside in Delcath Systems (DCTH): Can the Stock Really Move This High?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-45-135503198.html",
+      "published_at": "2026-11-30T13:55:03+00:00",
+      "categories": []
+    },
+    {
+      "title": "Reasons to Add Cardinal Health Stock to Your Portfolio Now",
+      "url": "https://finance.yahoo.com/healthcare/articles/reasons-add-cardinal-health-stock-123100623.html",
+      "published_at": "2026-11-30T12:31:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Here's Why You Should Retain DaVita Stock in Your Portfolio for Now",
+      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-retain-davita-stock-122500207.html",
+      "published_at": "2026-11-30T12:25:00+00:00",
+      "categories": []
+    },
     {
       "title": "Here's Why You Should Retain WAT Stock in Your Portfolio for Now",
       "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-wat-stock-165700210.html",
@@ -364,7 +389,7 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-29T18:30:19.256391+00:00",
+    "fetch_date": "2026-11-30T23:00:28.120256+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 70.70466371638379,
     "revenue_qoq_change": 20.488792777949392,
@@ -421,17 +446,19 @@
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/DCTH/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 12,
+      "prior_observations": 13,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 12,
+      "prior_observations": 13,
       "required": 20
     }
   }

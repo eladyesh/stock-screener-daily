@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "ticker": "APPN",
+  "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+  "metrics": {
+    "revenue_yoy_change": 25.46897392569143,
+    "revenue_qoq_change": 15.436690675798005,
+    "eps_yoy_change": 70.0,
+    "latest_eps": 0.17,
+    "gross_margin": 72.9457192539807,
+    "operating_margin": 9.079324218350438,
+    "net_margin": 5.2597258685942245,
+    "shares_yoy_change": -2.459269192088498,
+    "free_cash_flow_ttm": 38682000.0,
+    "operating_cash_flow_ttm": 46646000.0,
+    "revenue_ttm": 842935000.0,
+    "net_income_ttm": -6104000.0,
+    "ebitda_ttm": 24706000.0,
+    "total_debt": 256922000.0,
+    "cash": 88946000.0,
+    "total_assets": 600904000.0,
+    "margin_change": 1.7335533154598153,
+    "operating_margin_yoy_change": 2.0666399976920564,
+    "fcf_margin": 4.58896593450266,
+    "net_debt": 167976000.0,
+    "net_debt_to_ebitda": 6.798996195256213,
+    "debt_to_assets": 42.75591442227045,
+    "market_cap": 3921089792.0,
+    "enterprise_value": 4174725888.0,
+    "forward_pe": 34.40091,
+    "trailing_pe": null,
+    "ev_ebitda": 83.076,
+    "fcf_yield": 0.9865114560477783,
+    "eps_fy0": 1.23079,
+    "revenue_fy0": 875650510.0,
+    "analysts_fy0": 5.0,
+    "eps_fy1": 1.59676,
+    "revenue_fy1": 998749770.0,
+    "analysts_fy1": 7.0,
+    "forward_eps_growth": 29.734560729287686,
+    "forward_revenue_growth": 14.05803555119267,
+    "eps_revision_30d": 12.62157834970834,
+    "eps_revision_90d": 12.62157834970834,
+    "eps_surprise_pct": 53.494251489797136,
+    "days_to_earnings": 80.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/financials/",
+      "retrieved_at": "2026-11-30T23:01:00.442277+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/APPN/calendar/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Appian (APPN) Stock May Be 7% Overvalued As New AI Tools Roll Out",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-stock-may-7-080920155.html",
+      "published_at": "2026-11-25T08:09:20+00:00",
+      "categories": []
+    },
+    {
+      "title": "Appian (APPN) Unveils New AI Tools, Is The Stock Now Fully Valued?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/appian-appn-unveils-ai-tools-070841420.html",
+      "published_at": "2026-11-25T07:08:41+00:00",
+      "categories": []
+    },
+    {
+      "title": "Learn Why The Bull Case For Appian Stock Could Change Following Agent Management Launch",
+      "url": "https://finance.yahoo.com/technology/ai/articles/learn-why-bull-case-appian-061257978.html",
+      "published_at": "2026-11-25T06:12:57+00:00",
+      "categories": []
+    },
+    {
+      "title": "Global Workflow Market Size, Trends, and Forecast Report 2026 | Capitalize on 22.5% CAGR as IBM, Oracle, SAP, ServiceNow, and Appian Accelerate AI and Cloud Automation Through 2030",
+      "url": "https://finance.yahoo.com/technology/articles/global-workflow-market-size-trends-143400424.html",
+      "published_at": "2026-11-24T14:34:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "New Survey Uncovers an \"Aloneware\" Crisis: Isolated AI Development Threatens Enterprise Stability and Adds Maintenance Costs",
+      "url": "https://finance.yahoo.com/technology/ai/articles/survey-uncovers-aloneware-crisis-isolated-075700569.html",
+      "published_at": "2026-11-23T07:57:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Global Survey Uncovers an \"Aloneware\" Crisis: Isolated AI Development Threatens Enterprise Stability and Adds Maintenance Costs",
+      "url": "https://finance.yahoo.com/technology/ai/articles/global-survey-uncovers-aloneware-crisis-154100108.html",
+      "published_at": "2026-11-20T15:41:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Appian opens new Morocco office in Casablanca to expand African footprint",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/appian-opens-morocco-office-casablanca-090000874.html",
+      "published_at": "2026-11-18T09:00:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Appian Advances Control Plane Capabilities To Drive Safety and Business Value from AI Agents",
+      "url": "https://finance.yahoo.com/technology/ai/articles/appian-advances-control-plane-capabilities-144000695.html",
+      "published_at": "2026-11-17T14:40:00+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/APPN/0001441683-26-000056_1441683"
+    }
+  ],
+  "warnings": [],
+  "sector": "Technology",
+  "industry": "Software - Infrastructure",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-11-30T23:01:00.442277+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 25.46897392569143,
+    "revenue_qoq_change": 15.436690675798005,
+    "eps_yoy_change": 70.0,
+    "eps_qoq_change": null,
+    "latest_eps": 0.17,
+    "gross_margin": 72.9457192539807,
+    "operating_margin": 9.079324218350438,
+    "net_margin": 5.2597258685942245,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": -2.459269192088498,
+    "free_cash_flow_ttm": 38682000.0,
+    "operating_cash_flow_ttm": 46646000.0,
+    "revenue_ttm": 842935000.0,
+    "net_income_ttm": -6104000.0,
+    "ebitda_ttm": 24706000.0,
+    "total_debt": 256922000.0,
+    "cash": 88946000.0,
+    "total_assets": 600904000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 187004000.0,
+      "2025-12-31": 202867000.0,
+      "2026-03-31": 202180000.0,
+      "2026-06-30": 203256000.0,
+      "2026-09-30": 234632000.0
+    },
+    "quarterly_eps": {
+      "2025-09-30": 0.1,
+      "2025-12-31": -0.07,
+      "2026-03-31": -0.02,
+      "2026-06-30": -0.16,
+      "2026-09-30": 0.17
+    },
+    "quarterly_inventory": {},
+    "margin_change": 1.7335533154598153,
+    "operating_margin_yoy_change": 2.0666399976920564,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 4.58896593450266,
+    "net_debt": 167976000.0,
+    "net_debt_to_ebitda": 6.798996195256213,
+    "debt_to_assets": 42.75591442227045
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-18"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/APPN/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

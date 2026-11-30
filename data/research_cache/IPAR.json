@@ -1,0 +1,478 @@
+{
+  "schema_version": 1,
+  "ticker": "IPAR",
+  "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+  "metrics": {
+    "revenue_yoy_change": -0.016527809785860104,
+    "revenue_qoq_change": 25.941759984986955,
+    "eps_yoy_change": -2.4390243902438935,
+    "eps_qoq_change": 110.52631578947367,
+    "latest_eps": 2.0,
+    "gross_margin": 67.09909943470204,
+    "operating_margin": 27.443959134637772,
+    "net_margin": 15.879331700457266,
+    "inventory_yoy_change": -3.128492771090541,
+    "inventory_qoq_change": 0.15176365340376918,
+    "shares_yoy_change": -0.3421568322498403,
+    "free_cash_flow_ttm": 239612000.0,
+    "operating_cash_flow_ttm": 248865000.0,
+    "revenue_ttm": 1501605000.0,
+    "net_income_ttm": 170154000.0,
+    "ebitda_ttm": 307346000.0,
+    "total_debt": 212138000.0,
+    "cash": 240246000.0,
+    "total_assets": 1576396000.0,
+    "margin_change": 1.5563577380532791,
+    "operating_margin_yoy_change": 2.1736363302176294,
+    "inventory_to_sales_ratio": 0.8757787980666251,
+    "fcf_margin": 15.957059279903838,
+    "net_debt": -28108000.0,
+    "net_debt_to_ebitda": -0.09145393139979047,
+    "debt_to_assets": 13.457151629412914,
+    "market_cap": 4456637440.0,
+    "enterprise_value": 4762843648.0,
+    "forward_pe": 27.97924,
+    "trailing_pe": 26.205273,
+    "ev_ebitda": 17.144,
+    "fcf_yield": 5.37651992619799,
+    "eps_fy0": 4.874,
+    "revenue_fy0": 1495213400.0,
+    "analysts_fy0": 5.0,
+    "eps_fy1": 4.99,
+    "revenue_fy1": 1602388800.0,
+    "analysts_fy1": 4.0,
+    "forward_eps_growth": 2.379975379565047,
+    "forward_revenue_growth": 7.1678999131495225,
+    "eps_revision_30d": -4.075355632449051,
+    "eps_revision_90d": -4.112221368178314,
+    "eps_surprise_pct": 5.633988792233802,
+    "days_to_earnings": 85.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/financials/",
+      "retrieved_at": "2026-11-30T23:00:35.481607+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/key-statistics/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/analysis/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/IPAR/calendar/",
+      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Goldman sees limited upside in Interparfums after 65% share rally",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sees-limited-upside-interparfums-070158530.html",
+      "published_at": "2026-11-23T07:01:58+00:00",
+      "categories": []
+    },
+    {
+      "title": "Interparfums Eyes 2027 Growth on Strong Fragrance Launch Pipeline",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/interparfums-eyes-2027-growth-strong-154000183.html",
+      "published_at": "2026-11-19T15:40:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Interparfums forecasts 6% sales growth for 2027 fiscal year",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/interparfums-forecasts-6-sales-growth-064547669.html",
+      "published_at": "2026-11-19T06:45:47+00:00",
+      "categories": []
+    },
+    {
+      "title": "Inter Parfums Sets 2027 Earnings, Revenue Growth Estimates",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/inter-parfums-sets-2027-earnings-214952264.html",
+      "published_at": "2026-11-18T21:49:52+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "Interparfums, Inc. Announces Full Year 2027 Guidance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/interparfums-inc-announces-full-2027-211500999.html",
+      "published_at": "2026-11-18T21:15:00+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-18",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-002197_822663"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-002063_822663"
+    },
+    {
+      "date": "2026-10-20",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-001970_822663"
+    },
+    {
+      "date": "2026-09-22",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-001849_822663"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-001830_822663"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/IPAR/0001753926-26-001798_822663"
+    }
+  ],
+  "warnings": [],
+  "sector": "Consumer Defensive",
+  "industry": "Household & Personal Products",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-11-30T23:00:35.481607+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -0.016527809785860104,
+    "revenue_qoq_change": 25.941759984986955,
+    "eps_yoy_change": -2.4390243902438935,
+    "eps_qoq_change": 110.52631578947367,
+    "latest_eps": 2.0,
+    "gross_margin": 67.09909943470204,
+    "operating_margin": 27.443959134637772,
+    "net_margin": 15.879331700457266,
+    "inventory_yoy_change": -3.128492771090541,
+    "inventory_qoq_change": 0.15176365340376918,
+    "shares_yoy_change": -0.3421568322498403,
+    "free_cash_flow_ttm": 239612000.0,
+    "operating_cash_flow_ttm": 248865000.0,
+    "revenue_ttm": 1501605000.0,
+    "net_income_ttm": 170154000.0,
+    "ebitda_ttm": 307346000.0,
+    "total_debt": 212138000.0,
+    "cash": 240246000.0,
+    "total_assets": 1576396000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 429579000.0,
+      "2025-12-31": 386175000.0,
+      "2026-03-31": 344885000.0,
+      "2026-06-30": 341037000.0,
+      "2026-09-30": 429508000.0
+    },
+    "quarterly_eps": {
+      "2025-09-30": 2.05,
+      "2025-12-31": 0.88,
+      "2026-03-31": 1.35,
+      "2026-06-30": 0.95,
+      "2026-09-30": 2.0
+    },
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 388302000.0,
+      "2025-12-31": 351377000.0,
+      "2026-03-31": 369630000.0,
+      "2026-06-30": 375584000.0,
+      "2026-09-30": 376154000.0
+    },
+    "margin_change": 1.5563577380532791,
+    "operating_margin_yoy_change": 2.1736363302176294,
+    "inventory_to_sales_ratio": 0.8757787980666251,
+    "fcf_margin": 15.957059279903838,
+    "net_debt": -28108000.0,
+    "net_debt_to_ebitda": -0.09145393139979047,
+    "debt_to_assets": 13.457151629412914
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-23"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/IPAR/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}
