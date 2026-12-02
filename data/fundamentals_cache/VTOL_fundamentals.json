@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-12T18:17:48.910144+00:00",
+    "fetch_date": "2026-12-02T07:16:03.290281+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 13.365899624374489,
     "revenue_qoq_change": 6.354506927663306,
-    "eps_yoy_change": -45.93023255813953,
-    "eps_qoq_change": 32.857142857142875,
-    "latest_eps": 0.93,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 65.71223054439167,
     "operating_margin": 10.350520643039825,
     "net_margin": 6.332206795761783,
     "inventory_yoy_change": 11.645823946106848,
     "inventory_qoq_change": 10.190497714464852,
-    "shares_yoy_change": -0.26727248429774253,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 12256000.0,
     "operating_cash_flow_ttm": 170900000.0,
     "revenue_ttm": 1615644000.0,
@@ -31,13 +31,7 @@
       "2026-06-30": 411755000.0,
       "2026-09-30": 437920000.0
     },
-    "quarterly_eps": {
-      "2025-09-30": 1.72,
-      "2025-12-31": 0.61,
-      "2026-03-31": 0.44,
-      "2026-06-30": 0.7,
-      "2026-09-30": 0.93
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -56,5 +50,5 @@
     "debt_to_assets": 40.322157391630995,
     "ticker": "VTOL"
   },
-  "fetched_at": "2026-11-12T18:17:48.915008"
+  "fetched_at": "2026-12-02T07:16:03.293398"
 }

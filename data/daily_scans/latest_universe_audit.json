@@ -1,31 +1,31 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-11-30T21:27:34.294970+00:00",
+  "fetched_at": "2026-12-02T05:48:32.767768+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5605
+      "rows": 5604
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7701
+      "rows": 7699
     }
   },
   "complete": true,
-  "included": 5545,
-  "excluded": 7761,
+  "included": 5539,
+  "excluded": 7764,
   "reason_counts": {
-    "exchange_traded_fund": 5830,
-    "common_equity": 5505,
+    "exchange_traded_fund": 5835,
+    "common_equity": 5500,
     "unit": 311,
-    "warrant": 453,
-    "right": 140,
+    "warrant": 452,
+    "right": 139,
     "preferred": 467,
     "debt": 185,
     "fund_by_name": 282,
     "unspecified_depositary_security": 3,
-    "profile_supported_equity": 40,
+    "profile_supported_equity": 39,
     "test_issue": 38,
     "profile_fund": 15,
     "profile_name_mismatch": 13,
@@ -33,11 +33,11 @@
     "profile_incomplete": 7,
     "unsupported_symbol": 7
   },
-  "resolved_by_profile": 40,
+  "resolved_by_profile": 39,
   "unresolved_security_types": 23,
   "profile_resolution": {
     "calls": 23,
-    "cache_hits": 65,
+    "cache_hits": 64,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -9182,7 +9182,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CDZIP",
@@ -20822,15 +20822,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "HFSP",
-      "symbol": "HFSP",
-      "name": "TradersAI Large Cap Equity & Cash ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "HFWA",
       "symbol": "HFWA",
       "name": "Heritage Financial Corporation - Common Stock",
@@ -28940,7 +28931,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "MNSBP",
@@ -33175,7 +33166,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "OPHI",
       "symbol": "OPHI",
-      "name": "CollPlant Biotechnologies Ltd. - Ordinary Shares",
+      "name": "OptiPhi Computing Ltd. - Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -48131,7 +48122,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "WAFDP",
@@ -50557,7 +50548,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "ZWZZT",
       "symbol": "ZWZZT",
-      "name": "NASDAQ TEST STOCK despac Test",
+      "name": "NASDAQ TEST STOCK Name cusip change",
       "included": false,
       "reason": "test_issue",
       "directory_reason": "test_issue"
@@ -51740,15 +51731,6 @@
       "directory_symbol": "AERO",
       "symbol": "AERO",
       "name": "Grupo Aeromexico, S.A.B. de C.V. American Depositary Shares (each representing ten (10) Common Shares)",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AES",
-      "symbol": "AES",
-      "name": "The AES Corporation Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -60263,7 +60245,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "BVN",
@@ -60273,7 +60255,7 @@
           "sector": "Basic Materials",
           "industry": "Other Precious Metals & Mining",
           "fullTimeEmployees": null,
-          "marketCap": 5468337152.0,
+          "marketCap": 5516594688.0,
           "sharesOutstanding": 253715190.0,
           "category": null,
           "fundFamily": null,
@@ -62240,7 +62222,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CHT",
@@ -62250,7 +62232,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": null,
-          "marketCap": 39105286144.0,
+          "marketCap": 38585540608.0,
           "sharesOutstanding": 775744655.0,
           "category": null,
           "fundFamily": null,
@@ -63932,6 +63914,15 @@
       "directory_symbol": "CPNS",
       "symbol": "CPNS",
       "name": "Calamos Nasdaq-100 Structured Alt Protection ETF  September",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "CPQL",
+      "symbol": "CPQL",
+      "name": "Counterpoint Quantitative Large Equity ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -66011,7 +66002,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "DDT",
@@ -67109,6 +67100,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "DINK",
+      "symbol": "DINK",
+      "name": "Roundhill S&P 500 Defensive Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "DINO",
       "symbol": "DINO",
       "name": "HF Sinclair Corporation Common Stock",
@@ -67931,6 +67931,15 @@
       "directory_symbol": "DRES",
       "symbol": "DRES",
       "name": "GMO Domestic Resilience ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "DRFT",
+      "symbol": "DRFT",
+      "name": "The Sector Rotation Long/Short ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -74071,7 +74080,7 @@
       "source": "otherlisted",
       "directory_symbol": "FLQL",
       "symbol": "FLQL",
-      "name": "Franklin U.S. Large Cap Multifactor Index ETF",
+      "name": "Franklin Core U.S. Enhanced Equity ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -74639,7 +74648,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "FNV",
@@ -74649,7 +74658,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 49905303552.0,
+          "marketCap": 49284116480.0,
           "sharesOutstanding": 192915469.0,
           "category": null,
           "fundFamily": null,
@@ -76022,7 +76031,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "GAU",
@@ -76032,7 +76041,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 513626688.0,
+          "marketCap": 516247232.0,
           "sharesOutstanding": 262054430.0,
           "category": null,
           "fundFamily": null,
@@ -78554,6 +78563,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "GSEF",
+      "symbol": "GSEF",
+      "name": "GuideStone Funds Equity Index ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "GSEP",
       "symbol": "GSEP",
       "name": "FT Vest U.S. Equity Moderate Buffer ETF - September",
@@ -78584,6 +78602,15 @@
       "directory_symbol": "GSG",
       "symbol": "GSG",
       "name": "iShares GSCI Commodity-Indexed Trust Fund",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "GSGF",
+      "symbol": "GSGF",
+      "name": "GuideStone Funds Growth Equity Index ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -78716,9 +78743,27 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "GSVF",
+      "symbol": "GSVF",
+      "name": "GuideStone Funds Value Equity Index ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "GSWO",
       "symbol": "GSWO",
       "name": "Goldman Sachs ActiveBeta World Equity ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "GSXF",
+      "symbol": "GSXF",
+      "name": "GuideStone Funds International Equity Index ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -79637,7 +79682,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HESM",
@@ -79647,7 +79692,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas Midstream",
           "fullTimeEmployees": null,
-          "marketCap": 6187412992.0,
+          "marketCap": 6267822080.0,
           "sharesOutstanding": 128350881.0,
           "category": null,
           "fundFamily": null,
@@ -80147,7 +80192,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HMY",
@@ -80157,7 +80202,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 8784740352.0,
+          "marketCap": 8684414976.0,
           "sharesOutstanding": 627033514.0,
           "category": null,
           "fundFamily": null,
@@ -81146,15 +81191,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "HZO",
-      "symbol": "HZO",
-      "name": "MarineMax, Inc.  (FL) Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "IACL",
       "symbol": "IACL",
       "name": "GraniteShares US 100 Autocallable Income ETF",
@@ -81584,15 +81620,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "IBMO",
-      "symbol": "IBMO",
-      "name": "iShares iBonds Dec 2026 Term Muni Bond ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -85750,7 +85777,7 @@
       "source": "otherlisted",
       "directory_symbol": "JPMB",
       "symbol": "JPMB",
-      "name": "JPMorgan USD Emerging Markets Sovereign Bond ETF",
+      "name": "JPMorgan Active USD Emerging Markets Bond ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -86273,7 +86300,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "KB",
@@ -86283,7 +86310,7 @@
           "sector": "Financial Services",
           "industry": "Banks - Regional",
           "fullTimeEmployees": null,
-          "marketCap": 38436016128.0,
+          "marketCap": 39425384448.0,
           "sharesOutstanding": 347146111.0,
           "category": null,
           "fundFamily": null,
@@ -88214,7 +88241,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "LEN-B",
@@ -88224,7 +88251,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Residential Construction",
           "fullTimeEmployees": 12532.0,
-          "marketCap": 19089115136.0,
+          "marketCap": 18530050048.0,
           "sharesOutstanding": 30024017.0,
           "category": null,
           "fundFamily": null,
@@ -94133,39 +94160,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "NG",
-      "symbol": "NG",
-      "name": "Novagold Resources Inc.",
-      "included": true,
-      "reason": "profile_supported_equity",
-      "directory_reason": "ambiguous_security_type",
-      "profile": {
-        "source": "Yahoo Finance via yfinance",
-        "source_url": "https://finance.yahoo.com/quote/NG/profile/",
-        "decision": "equity",
-        "reason": "profile_supported_equity",
-        "status": "ok",
-        "fetched_at": "2026-11-25T18:39:25.791682+00:00",
-        "cached": true,
-        "evidence": {
-          "symbol": "NG",
-          "quoteType": "EQUITY",
-          "longName": "NovaGold Resources Inc.",
-          "shortName": "Novagold Resources Inc.",
-          "sector": "Basic Materials",
-          "industry": "Gold",
-          "fullTimeEmployees": 12.0,
-          "marketCap": 2262096640.0,
-          "sharesOutstanding": 438815994.0,
-          "category": null,
-          "fundFamily": null,
-          "legalType": null,
-          "longBusinessSummary": "NovaGold Resources Inc. operates in the gold mining industry, focusing on the exploration and development of gold mineral properties in the United States. The company's principal asset owns 60% interest in the Donlin Gold project consisting of 493 mining claims covering an area of approximately 29,008 hectares located in the Kuskokwim and Mt. McKinley Recording Districts. The company was formerly known as NovaCan Mining Resources (1985) Limited and changed its name to NovaGold Resources Inc. in March 1987. NovaGold Resources Inc. was incorporated in 1984 and is based in Vancouver, Canada."
-        }
-      }
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "NGG",
       "symbol": "NGG",
       "name": "National Grid Transco, PLC National Grid PLC (NEW) American Depositary Shares",
@@ -94661,15 +94655,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "NMZ.R",
-      "symbol": "NMZ-R",
-      "name": "Nuveen Municipal High Income Opportunity Fund Rights (expiring December 2, 2026) Rights",
-      "included": false,
-      "reason": "right",
-      "directory_reason": "right"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "NNI",
       "symbol": "NNI",
       "name": "Nelnet, Inc. Common Stock",
@@ -95078,7 +95063,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NRP",
@@ -95088,8 +95073,8 @@
           "sector": "Energy",
           "industry": "Thermal Coal",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 1550298240.0,
+          "sharesOutstanding": 13250412.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -95894,7 +95879,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NXB",
@@ -95904,7 +95889,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Auto & Truck Dealerships",
           "fullTimeEmployees": 40.0,
-          "marketCap": 28914330.0,
+          "marketCap": 27657186.0,
           "sharesOutstanding": 25142895.0,
           "category": null,
           "fundFamily": null,
@@ -97427,7 +97412,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "OVV",
@@ -97437,7 +97422,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 1465.0,
-          "marketCap": 16794254336.0,
+          "marketCap": 17003845632.0,
           "sharesOutstanding": 268708063.0,
           "category": null,
           "fundFamily": null,
@@ -97586,7 +97571,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAC",
@@ -97596,7 +97581,7 @@
           "sector": "Industrials",
           "industry": "Airports & Air Services",
           "fullTimeEmployees": 3892.0,
-          "marketCap": 13485492224.0,
+          "marketCap": 13446816768.0,
           "sharesOutstanding": 51922658.0,
           "category": null,
           "fundFamily": null,
@@ -97709,7 +97694,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAM",
@@ -97719,7 +97704,7 @@
           "sector": "Industrials",
           "industry": "Conglomerates",
           "fullTimeEmployees": null,
-          "marketCap": 3481564928.0,
+          "marketCap": 3405983744.0,
           "sharesOutstanding": 53603771.0,
           "category": null,
           "fundFamily": null,
@@ -98123,15 +98108,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "PBT",
-      "symbol": "PBT",
-      "name": "Permian Basin Royalty Trust Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -101369,7 +101345,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PYT",
@@ -105224,7 +105200,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SAR",
@@ -105234,7 +105210,7 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 171934000.0,
+          "marketCap": 172711984.0,
           "sharesOutstanding": 15559638.0,
           "category": null,
           "fundFamily": null,
@@ -108521,7 +108497,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SOR",
@@ -108531,8 +108507,8 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 384797888.0,
+          "sharesOutstanding": 8230971.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -109805,15 +109781,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "SST",
-      "symbol": "SST",
-      "name": "System1, Inc. Class A Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -111488,7 +111455,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TEO",
@@ -111498,8 +111465,8 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17782.0,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 4617507328.0,
+          "sharesOutstanding": 125611604.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -112373,7 +112340,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TLK",
@@ -112383,7 +112350,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17442.0,
-          "marketCap": 11146559488.0,
+          "marketCap": 11392729088.0,
           "sharesOutstanding": 979518173.0,
           "category": null,
           "fundFamily": null,
@@ -115997,24 +115964,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "VAL",
-      "symbol": "VAL",
-      "name": "Valaris Limited Common Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "VAL.W",
-      "symbol": "VAL-W",
-      "name": "Valaris Limited Warrants",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "VALE",
       "symbol": "VALE",
       "name": "VALE S.A.  American Depositary Shares Each Representing one common share",
@@ -116387,7 +116336,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-11-30T21:27:06.920575+00:00",
+        "fetched_at": "2026-12-02T05:48:06.645150+00:00",
         "cached": false,
         "evidence": {
           "symbol": "VET",
@@ -116397,7 +116346,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 636.0,
-          "marketCap": 1653288064.0,
+          "marketCap": 1662371968.0,
           "sharesOutstanding": 151400000.0,
           "category": null,
           "fundFamily": null,
@@ -121909,6 +121858,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5545,
+  "scan_requested_count": 5539,
   "test_mode": false
 }

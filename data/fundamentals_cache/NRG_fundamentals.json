@@ -1,41 +1,56 @@
 {
   "data": {
-    "ticker": "NRG",
-    "fetch_date": "2026-08-03T15:35:57.615603",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 8585000000.0,
-      "2025-06-30 00:00:00": 6740000000.0,
-      "2025-09-30 00:00:00": 7635000000.0,
-      "2025-12-31 00:00:00": 7753000000.0,
-      "2026-03-31 00:00:00": 10256000000.0
-    },
-    "revenue_qoq_change": 32.2842770540436,
-    "revenue_yoy_change": 19.464181712288877,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 3.61,
-      "2025-06-30 00:00:00": -0.62,
-      "2025-09-30 00:00:00": 0.69,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.52
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-02T06:46:47.985633+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 23.981663392272434,
+    "revenue_qoq_change": 26.533885844138496,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -85.59556786703601,
-    "gross_margin": 13.63,
-    "margin_change": -4.72,
-    "operating_margin": 3.64,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 373000000.0,
-      "2025-06-30 00:00:00": 451000000.0,
-      "2025-09-30 00:00:00": 452000000.0,
-      "2025-12-31 00:00:00": 461000000.0,
-      "2026-03-31 00:00:00": 665000000.0
+    "latest_eps": null,
+    "gross_margin": 23.53686879357701,
+    "operating_margin": 11.609972533276991,
+    "net_margin": 5.926473695330657,
+    "inventory_yoy_change": 59.95575221238938,
+    "inventory_qoq_change": -8.827238335435062,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 635000000.0,
+    "operating_cash_flow_ttm": 2168000000.0,
+    "revenue_ttm": 34956000000.0,
+    "net_income_ttm": 1258000000.0,
+    "ebitda_ttm": 4541000000.0,
+    "total_debt": 23130000000.0,
+    "cash": 148000000.0,
+    "total_assets": 40296000000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 7635000000.0,
+      "2025-12-31": 7753000000.0,
+      "2026-03-31": 10256000000.0,
+      "2026-06-30": 7481000000.0,
+      "2026-09-30": 9466000000.0
     },
-    "inventory_qoq_change": 44.25,
-    "inventory_to_sales_ratio": 0.065,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 452000000.0,
+      "2025-12-31": 461000000.0,
+      "2026-03-31": 665000000.0,
+      "2026-06-30": 793000000.0,
+      "2026-09-30": 723000000.0
+    },
+    "margin_change": -3.344564169930539,
+    "operating_margin_yoy_change": 6.082795061109342,
+    "inventory_to_sales_ratio": 0.07637861821255018,
+    "fcf_margin": 1.8165694015333564,
+    "net_debt": 22982000000.0,
+    "net_debt_to_ebitda": 5.060999779784188,
+    "debt_to_assets": 57.40023823704586,
+    "ticker": "NRG"
   },
-  "fetched_at": "2026-08-03T15:35:57.617192"
+  "fetched_at": "2026-12-02T06:46:47.988723"
 }

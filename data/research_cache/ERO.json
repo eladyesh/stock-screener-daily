@@ -1,19 +1,15 @@
 {
   "schema_version": 1,
   "ticker": "ERO",
-  "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+  "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
   "metrics": {
     "revenue_yoy_change": 96.52722878503828,
     "revenue_qoq_change": 22.412270983036308,
-    "eps_yoy_change": 214.28571428571433,
-    "eps_qoq_change": 29.41176470588236,
-    "latest_eps": 1.1,
     "gross_margin": 48.71909066355586,
     "operating_margin": 41.743910077751025,
     "net_margin": 33.398173741645934,
     "inventory_yoy_change": 55.219042629821224,
     "inventory_qoq_change": 9.404977114504408,
-    "shares_yoy_change": 1.8572238456421974,
     "free_cash_flow_ttm": 253720000.0,
     "operating_cash_flow_ttm": 550979000.0,
     "revenue_ttm": 1215671000.0,
@@ -29,12 +25,12 @@
     "net_debt": 374176000.0,
     "net_debt_to_ebitda": 0.5571718513378492,
     "debt_to_assets": 22.146645449728922,
-    "market_cap": 2240836096.0,
-    "enterprise_value": 2635987968.0,
-    "forward_pe": 4.541799,
-    "trailing_pe": 6.0112042,
-    "ev_ebitda": 4.239,
-    "fcf_yield": 11.322559488081364,
+    "market_cap": 2300355328.0,
+    "enterprise_value": 2680888064.0,
+    "forward_pe": 4.714256,
+    "trailing_pe": 5.9540544,
+    "ev_ebitda": 4.311,
+    "fcf_yield": 11.029600380067892,
     "eps_fy0": 4.02545,
     "revenue_fy0": 1774299570.0,
     "analysts_fy0": 11.0,
@@ -46,272 +42,268 @@
     "eps_revision_30d": -4.12826724778127,
     "eps_revision_90d": -0.04527050182564496,
     "eps_surprise_pct": 21.28201049785272,
-    "days_to_earnings": 94.0
+    "days_to_earnings": 92.0,
+    "forward_pe_historical_relative": 0.9634813099834306,
+    "ev_ebitda_historical_relative": 0.9509209220249255
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/financials/",
-      "retrieved_at": "2026-11-30T23:00:50.041597+00:00",
+      "retrieved_at": "2026-12-02T07:21:24.352246+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/analysis/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ERO/calendar/",
-      "retrieved_at": "2026-11-30T23:00:02.517544+00:00",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
       "period": null
+    },
+    "forward_pe_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "period": [
+        "2026-11-11",
+        "2026-11-30"
+      ]
+    },
+    "ev_ebitda_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/ERO/key-statistics/",
+      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "period": [
+        "2026-11-11",
+        "2026-11-30"
+      ]
     }
   },
   "status": {
@@ -330,6 +322,24 @@
     "filings": "ok"
   },
   "news": [
+    {
+      "title": "Ero Copper to File Remediation Plan for Tucuma Operation in Brazil",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/ero-copper-file-remediation-plan-125729919.html",
+      "published_at": "2026-12-01T12:57:29+00:00",
+      "categories": []
+    },
+    {
+      "title": "Ero Copper to Submit Tucuma Remediation Plan for Regulatory Review",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ero-copper-submit-tucuma-remediation-123350860.html",
+      "published_at": "2026-12-01T12:33:50+00:00",
+      "categories": []
+    },
+    {
+      "title": "Tucum\u00e3 Remediation Plan and Operations Update",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/tucum-remediation-plan-operations-120000686.html",
+      "published_at": "2026-12-01T12:00:00+00:00",
+      "categories": []
+    },
     {
       "title": "ERO Copper shares fall as Tucum\u00e3 suspension halts production",
       "url": "https://finance.yahoo.com/markets/commodities/articles/ero-copper-shares-fall-tucum-160600463.html",
@@ -359,28 +369,15 @@
       "url": "https://finance.yahoo.com/energy/articles/ero-copper-suspends-mining-processing-103503895.html",
       "published_at": "2026-11-27T10:35:03+00:00",
       "categories": []
-    },
-    {
-      "title": "Suspension of Mining and Processing Activities at the Tucum\u00e3 Operation",
-      "url": "https://finance.yahoo.com/energy/articles/suspension-mining-processing-activities-tucum-031700307.html",
-      "published_at": "2026-11-27T03:17:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Are Options Traders Betting on a Big Move in Ero Copper Stock?",
-      "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-160400863.html",
-      "published_at": "2026-11-25T16:04:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Michael Burry\u2019s Latest Top 10 Stock Picks Amid AI Crash",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-latest-top-10-154101772.html",
-      "published_at": "2026-11-23T15:41:01+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
   "filings": [
+    {
+      "date": "2026-11-30",
+      "type": "6-K",
+      "url": "https://finance.yahoo.com/sec-filing/ERO/0001171843-26-007751_1853860"
+    },
     {
       "date": "2026-11-27",
       "type": "6-K",
@@ -400,11 +397,6 @@
       "date": "2026-09-24",
       "type": "6-K",
       "url": "https://finance.yahoo.com/sec-filing/ERO/0001628280-26-063456_1853860"
-    },
-    {
-      "date": "2026-09-01",
-      "type": "6-K",
-      "url": "https://finance.yahoo.com/sec-filing/ERO/0001171843-26-005842_1853860"
     }
   ],
   "warnings": [],
@@ -413,19 +405,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-30T23:00:50.041597+00:00",
+    "fetch_date": "2026-12-02T07:21:24.352246+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 96.52722878503828,
     "revenue_qoq_change": 22.412270983036308,
-    "eps_yoy_change": 214.28571428571433,
-    "eps_qoq_change": 29.41176470588236,
-    "latest_eps": 1.1,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 48.71909066355586,
     "operating_margin": 41.743910077751025,
     "net_margin": 33.398173741645934,
     "inventory_yoy_change": 55.219042629821224,
     "inventory_qoq_change": 9.404977114504408,
-    "shares_yoy_change": 1.8572238456421974,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 253720000.0,
     "operating_cash_flow_ttm": 550979000.0,
     "revenue_ttm": 1215671000.0,
@@ -444,15 +436,7 @@
       "2026-06-30": 284313000.0,
       "2026-09-30": 348034000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": 0.68,
-      "2025-09-30": 0.35,
-      "2025-12-31": null,
-      "2026-03-31": 1.04,
-      "2026-06-30": 0.85,
-      "2026-09-30": 1.1
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -480,12 +464,14 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 19,
-      "required": 20
+      "prior_observations": 20,
+      "required": 20,
+      "median": 4.89293975
     },
     "ev_ebitda": {
-      "prior_observations": 19,
-      "required": 20
+      "prior_observations": 20,
+      "required": 20,
+      "median": 4.5335
     }
   }
 }

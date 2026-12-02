@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-24T19:33:37.474129+00:00",
+    "fetch_date": "2026-12-02T05:51:35.633989+00:00",
     "report_period": "2026-08-31",
     "revenue_yoy_change": 24.121146565711204,
     "revenue_qoq_change": -1.0775862068965525,
-    "eps_yoy_change": 5.263157894736836,
-    "eps_qoq_change": -21.259842519685044,
-    "latest_eps": 1.0,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 19.204793028322438,
     "operating_margin": 7.549019607843137,
     "net_margin": 4.368191721132898,
     "inventory_yoy_change": 17.109692396982012,
     "inventory_qoq_change": 3.0541368743616015,
-    "shares_yoy_change": 11.142061281337057,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 134600000.0,
     "operating_cash_flow_ttm": 199400000.0,
     "revenue_ttm": 3486400000.0,
@@ -25,7 +25,6 @@
     "total_assets": 3426900000.0,
     "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-02-28": null,
       "2025-05-31": null,
       "2025-08-31": 739600000.0,
       "2025-11-30": 795300000.0,
@@ -33,17 +32,8 @@
       "2026-05-31": 928000000.0,
       "2026-08-31": 918000000.0
     },
-    "quarterly_eps": {
-      "2025-02-28": null,
-      "2025-05-31": null,
-      "2025-08-31": 0.95,
-      "2025-11-30": 0.9,
-      "2026-02-28": 1.71,
-      "2026-05-31": 1.27,
-      "2026-08-31": 1.0
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2025-02-28": null,
       "2025-05-31": null,
       "2025-08-31": 861500000.0,
       "2025-11-30": 910800000.0,
@@ -60,5 +50,5 @@
     "debt_to_assets": 28.55058507689165,
     "ticker": "AIR"
   },
-  "fetched_at": "2026-11-24T19:33:37.479039"
+  "fetched_at": "2026-12-02T05:51:35.637138"
 }
