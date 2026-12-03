@@ -1,316 +1,288 @@
 {
   "schema_version": 1,
   "ticker": "LSCC",
-  "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+  "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
   "metrics": {
-    "revenue_yoy_change": 62.198417371804695,
-    "revenue_qoq_change": 17.66093026793918,
-    "eps_yoy_change": 600.0000000000001,
-    "eps_qoq_change": -12.49999999999999,
-    "latest_eps": 0.14,
-    "gross_margin": 70.28680269943654,
-    "operating_margin": 13.330084195763853,
-    "net_margin": 9.627559317482183,
-    "inventory_yoy_change": 7.107383408645229,
-    "inventory_qoq_change": 13.906676791603868,
-    "shares_yoy_change": 1.9157533649234004,
-    "free_cash_flow_ttm": 163018000.0,
-    "operating_cash_flow_ttm": 243241000.0,
-    "revenue_ttm": 651117000.0,
-    "net_income_ttm": 36325000.0,
-    "ebitda_ttm": 98707000.0,
-    "total_debt": 38082000.0,
-    "cash": 173305000.0,
-    "total_assets": 976181000.0,
-    "margin_change": 1.4546991516855456,
-    "operating_margin_yoy_change": 8.170006435642534,
-    "inventory_to_sales_ratio": 0.49980853296465566,
-    "fcf_margin": 25.03666775710049,
-    "net_debt": -135223000.0,
-    "net_debt_to_ebitda": -1.3699433677449422,
-    "debt_to_assets": 3.901120796245778,
-    "market_cap": 13197452288.0,
-    "enterprise_value": 14493894656.0,
-    "forward_pe": 28.215288,
-    "trailing_pe": 371.68,
-    "ev_ebitda": 157.308,
-    "fcf_yield": 1.2352232570541422,
-    "eps_fy0": 2.14011,
-    "revenue_fy0": 921093760.0,
+    "revenue_yoy_change": 118.25060555384744,
+    "revenue_qoq_change": 44.736645795930954,
+    "gross_margin": 67.38708402769427,
+    "operating_margin": 17.146734928788636,
+    "net_margin": 3.850396000481042,
+    "inventory_yoy_change": 32.91701574143482,
+    "inventory_qoq_change": 19.975920637605604,
+    "free_cash_flow_ttm": 199888000.0,
+    "operating_cash_flow_ttm": 291178000.0,
+    "revenue_ttm": 808803000.0,
+    "net_income_ttm": 44737000.0,
+    "ebitda_ttm": 165568000.0,
+    "total_debt": 925308000.0,
+    "cash": 128277000.0,
+    "total_assets": 2609565000.0,
+    "margin_change": -2.8997186717422636,
+    "operating_margin_yoy_change": 17.54268840425527,
+    "inventory_to_sales_ratio": 0.4143041214974144,
+    "fcf_margin": 24.71405274213869,
+    "net_debt": 797031000.0,
+    "net_debt_to_ebitda": 4.8139193563973715,
+    "debt_to_assets": 35.45832351368906,
+    "market_cap": 17340155904.0,
+    "enterprise_value": 18137186304.0,
+    "forward_pe": 27.77898,
+    "trailing_pe": 393.2903,
+    "ev_ebitda": 114.445,
+    "fcf_yield": 1.1527462677189089,
+    "eps_fy0": 2.513,
+    "revenue_fy0": 998184300.0,
     "analysts_fy0": 14.0,
-    "eps_fy1": 3.29325,
-    "revenue_fy1": 1353399590.0,
+    "eps_fy1": 4.38893,
+    "revenue_fy1": 1612372520.0,
     "analysts_fy1": 14.0,
-    "forward_eps_growth": 53.882277079215555,
-    "forward_revenue_growth": 46.933965766959496,
-    "eps_revision_30d": 2.5024510948223444,
-    "eps_revision_90d": 41.39278277483203,
-    "eps_surprise_pct": 19.058316111061192,
-    "days_to_earnings": 3.0
+    "forward_eps_growth": 74.64902506963791,
+    "forward_revenue_growth": 61.5305430069377,
+    "eps_revision_30d": 36.60550601490888,
+    "eps_revision_90d": 36.77280829687248,
+    "eps_surprise_pct": 30.01318189205293,
+    "days_to_earnings": 67.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/financials/",
-      "retrieved_at": "2026-10-30T16:07:01.909382+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:03.579163+00:00",
+      "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/key-statistics/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/analysis/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
-      "period": "2026-06-30 00:00:00"
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LSCC/calendar/",
-      "retrieved_at": "2026-10-30T16:06:11.301758+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     }
   },
@@ -324,69 +296,90 @@
     "revisions": "ok",
     "earnings_history": "ok",
     "calendar": "ok",
-    "news": "missing",
+    "news": "unavailable",
     "news_search": "ok",
     "insiders": "ok",
     "filings": "ok"
   },
   "news": [
     {
-      "title": "Is CTS (CTS) Stock Outpacing Its Computer and Technology Peers This Year?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cts-cts-stock-outpacing-computer-124002671.html",
-      "published_at": "2026-10-29T12:40:02+00:00",
-      "categories": []
-    },
-    {
-      "title": "How Unusual Is Lattice's Latest Sales Growth?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/unusual-lattices-latest-sales-growth-121527082.html",
-      "published_at": "2026-10-29T12:15:27+00:00",
-      "categories": []
-    },
-    {
-      "title": "Can Healthy Revenue Growth Benefit Lattice's Q3 Earnings?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/healthy-revenue-growth-benefit-lattices-141600886.html",
-      "published_at": "2026-10-28T14:16:00+00:00",
+      "title": "Why Is Lattice (LSCC) Up 15% Since Last Earnings Report?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-lattice-lscc-15-since-153014835.html",
+      "published_at": "2026-12-02T15:30:14+00:00",
       "categories": [
         "earnings/guidance"
       ]
     },
     {
-      "title": "Earnings Preview: Cirrus Logic (CRUS) Q2 Earnings Expected to Decline",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-preview-cirrus-logic-crus-130027143.html",
-      "published_at": "2026-10-28T13:00:27+00:00",
+      "title": "Lattice Semiconductor (LSCC) Just Overtook the 200-Day Moving Average",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-just-overtook-133002960.html",
+      "published_at": "2026-12-02T13:30:02+00:00",
+      "categories": []
+    },
+    {
+      "title": "Lattice Semiconductor Stock After Earnings Beat And AMI Deal",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-stock-earnings-beat-031222424.html",
+      "published_at": "2026-12-02T03:12:22+00:00",
       "categories": [
         "earnings/guidance"
       ]
     },
     {
-      "title": "Penguin Solutions, Broadcom, FormFactor, Lattice Semiconductor, and AMD stocks trade up, what you need to know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/penguin-solutions-broadcom-formfactor-lattice-222247675.html",
-      "published_at": "2026-10-27T22:22:47+00:00",
+      "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 20-Day Moving Average",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133502995.html",
+      "published_at": "2026-12-01T13:35:02+00:00",
       "categories": []
     },
     {
-      "title": "Deutsche Bank Adjusts Lattice Semiconductor Price Target to $125 From $175, Maintains Buy Rating",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-adjusts-lattice-semiconductor-111756804.html",
-      "published_at": "2026-10-27T11:17:56+00:00",
+      "title": "Lattice Semiconductor (LSCC) Recently Broke Out Above the 50-Day Moving Average",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-recently-broke-133002661.html",
+      "published_at": "2026-12-01T13:30:02+00:00",
       "categories": []
     },
     {
-      "title": "Lattice Semiconductor (LSCC) Earnings Expected to Grow: What to Know Ahead of Next Week's Release",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/lattice-semiconductor-lscc-earnings-expected-130012833.html",
-      "published_at": "2026-10-26T13:00:12+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
+      "title": "How Much Upside is Left in Lattice (LSCC)? Wall Street Analysts Think 55.51%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-lattice-lscc-135503710.html",
+      "published_at": "2026-11-30T13:55:03+00:00",
+      "categories": []
     },
     {
-      "title": "3 Reasons to avoid LSCC and 1 stock to buy instead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-avoid-lscc-1-000039403.html",
-      "published_at": "2026-10-24T00:00:39+00:00",
+      "title": "If You Invested $1000 in Lattice Semiconductor 10 Years Ago, This Is How Much You'd Have Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invested-1000-lattice-semiconductor-10-123003915.html",
+      "published_at": "2026-11-30T12:30:03+00:00",
+      "categories": []
+    },
+    {
+      "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168%",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-revenue-100924358.html",
+      "published_at": "2026-11-26T10:09:24+00:00",
       "categories": []
     }
   ],
-  "insider_purchases": [],
+  "insider_purchases": [
+    {
+      "name": "TAMER FORD",
+      "date": "2026-11-04",
+      "value": 1003689.0,
+      "description": "Purchase at price 101.78 - 103.40 per share.",
+      "verification": "Yahoo transaction label; Form 4 not independently verified"
+    }
+  ],
   "filings": [
+    {
+      "date": "2026-11-03",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/LSCC/0001193125-26-445613_855658"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/LSCC/0001437749-26-034452_855658"
+    },
+    {
+      "date": "2026-10-30",
+      "type": "8-K/A",
+      "url": "https://finance.yahoo.com/sec-filing/LSCC/0001437749-26-034216_855658"
+    },
     {
       "date": "2026-10-22",
       "type": "8-K",
@@ -401,11 +394,6 @@
       "date": "2026-10-13",
       "type": "8-K/A",
       "url": "https://finance.yahoo.com/sec-filing/LSCC/0001193125-26-420671_855658"
-    },
-    {
-      "date": "2026-08-04",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/LSCC/0001437749-26-025650_855658"
     }
   ],
   "warnings": [],
@@ -414,72 +402,66 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-10-30T16:07:01.909382+00:00",
-    "report_period": "2026-06-30",
-    "revenue_yoy_change": 62.198417371804695,
-    "revenue_qoq_change": 17.66093026793918,
-    "eps_yoy_change": 600.0000000000001,
-    "eps_qoq_change": -12.49999999999999,
-    "latest_eps": 0.14,
-    "gross_margin": 70.28680269943654,
-    "operating_margin": 13.330084195763853,
-    "net_margin": 9.627559317482183,
-    "inventory_yoy_change": 7.107383408645229,
-    "inventory_qoq_change": 13.906676791603868,
-    "shares_yoy_change": 1.9157533649234004,
-    "free_cash_flow_ttm": 163018000.0,
-    "operating_cash_flow_ttm": 243241000.0,
-    "revenue_ttm": 651117000.0,
-    "net_income_ttm": 36325000.0,
-    "ebitda_ttm": 98707000.0,
-    "total_debt": 38082000.0,
-    "cash": 173305000.0,
-    "total_assets": 976181000.0,
+    "fetch_date": "2026-12-03T11:51:03.579163+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 118.25060555384744,
+    "revenue_qoq_change": 44.736645795930954,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 67.38708402769427,
+    "operating_margin": 17.146734928788636,
+    "net_margin": 3.850396000481042,
+    "inventory_yoy_change": 32.91701574143482,
+    "inventory_qoq_change": 19.975920637605604,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 199888000.0,
+    "operating_cash_flow_ttm": 291178000.0,
+    "revenue_ttm": 808803000.0,
+    "net_income_ttm": 44737000.0,
+    "ebitda_ttm": 165568000.0,
+    "total_debt": 925308000.0,
+    "cash": 128277000.0,
+    "total_assets": 2609565000.0,
     "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30": 123971000.0,
       "2025-09-30": 133349000.0,
       "2025-12-31": 145792000.0,
       "2026-03-31": 170897000.0,
-      "2026-06-30": 201079000.0
+      "2026-06-30": 201079000.0,
+      "2026-09-30": 291035000.0
     },
-    "quarterly_eps": {
-      "2025-06-30": 0.02,
-      "2025-09-30": 0.02,
-      "2025-12-31": -0.06,
-      "2026-03-31": 0.16,
-      "2026-06-30": 0.14
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2025-06-30": 93832000.0,
       "2025-09-30": 90716000.0,
       "2025-12-31": 89202000.0,
       "2026-03-31": 88231000.0,
-      "2026-06-30": 100501000.0
+      "2026-06-30": 100501000.0,
+      "2026-09-30": 120577000.0
     },
-    "margin_change": 1.4546991516855456,
-    "operating_margin_yoy_change": 8.170006435642534,
-    "inventory_to_sales_ratio": 0.49980853296465566,
-    "fcf_margin": 25.03666775710049,
-    "net_debt": -135223000.0,
-    "net_debt_to_ebitda": -1.3699433677449422,
-    "debt_to_assets": 3.901120796245778
+    "margin_change": -2.8997186717422636,
+    "operating_margin_yoy_change": 17.54268840425527,
+    "inventory_to_sales_ratio": 0.4143041214974144,
+    "fcf_margin": 24.71405274213869,
+    "net_debt": 797031000.0,
+    "net_debt_to_ebitda": 4.8139193563973715,
+    "debt_to_assets": 35.45832351368906
   },
   "currency": "USD",
   "financial_currency": "USD",
   "earnings_dates": [
-    "2026-11-02"
+    "2027-02-08"
   ],
   "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/LSCC/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 15,
+      "prior_observations": 16,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 15,
+      "prior_observations": 16,
       "required": 20
     }
   }

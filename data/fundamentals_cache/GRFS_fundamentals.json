@@ -2,13 +2,13 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-25T19:17:41.910090+00:00",
+    "fetch_date": "2026-12-03T10:54:16.741362+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 9.383378016085796,
     "revenue_qoq_change": 8.858057630736393,
-    "eps_yoy_change": 27.545612860013378,
-    "eps_qoq_change": 4.515976061155569,
-    "latest_eps": 0.238032,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 39.55882352941176,
     "operating_margin": 19.31372549019608,
     "net_margin": 7.941176470588235,
@@ -33,15 +33,7 @@
       "2026-06-30": 1874000000.0,
       "2026-09-30": 2040000000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": 0.172127,
-      "2025-09-30": 0.186625,
-      "2025-12-31": null,
-      "2026-03-31": 0.107262,
-      "2026-06-30": 0.227747,
-      "2026-09-30": 0.238032
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-06-30": 3346864000.0,
       "2025-12-31": 3296000000.0,
@@ -58,5 +50,5 @@
     "debt_to_assets": 45.55988363492924,
     "ticker": "GRFS"
   },
-  "fetched_at": "2026-11-25T19:17:41.914855"
+  "fetched_at": "2026-12-03T10:54:16.746082"
 }

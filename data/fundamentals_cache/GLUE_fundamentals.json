@@ -1,27 +1,45 @@
 {
   "data": {
-    "ticker": "GLUE",
-    "fetch_date": "2025-12-04T13:51:59.460358",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-03T10:53:15.748748+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 325.79887218045116,
+    "revenue_qoq_change": 506.2221231043711,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": -3.5665673398815434,
+    "net_margin": 5.634035978368834,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -174391000.0,
+    "operating_cash_flow_ttm": -165475000.0,
+    "revenue_ttm": 70325000.0,
+    "net_income_ttm": -130972000.0,
+    "ebitda_ttm": -142643000.0,
+    "total_debt": 36266000.0,
+    "cash": 577726000.0,
+    "total_assets": 697725000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-09-30 00:00:00": 9216000.0,
-      "2024-12-31 00:00:00": 60647000.0,
-      "2025-03-31 00:00:00": 84929000.0,
-      "2025-06-30 00:00:00": 23194000.0,
-      "2025-09-30 00:00:00": 12768000.0
+      "2025-09-30": 12768000.0,
+      "2025-12-31": 2781000.0,
+      "2026-03-31": 4210000.0,
+      "2026-06-30": 8968000.0,
+      "2026-09-30": 54366000.0
     },
-    "revenue_qoq_change": -44.95128050357851,
-    "revenue_yoy_change": 38.54166666666667,
-    "quarterly_eps": {
-      "2024-09-30 00:00:00": -0.29,
-      "2024-12-31 00:00:00": 0.218461,
-      "2025-03-31 00:00:00": 0.57,
-      "2025-06-30 00:00:00": -0.199215,
-      "2025-09-30 00:00:00": -0.438273
-    },
-    "eps_qoq_change": -120.00000000000001,
-    "eps_yoy_change": -51.12862068965519,
-    "operating_margin": -258.26,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": 254.69627727164732,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -247.97867045858513,
+    "net_debt": -541460000.0,
+    "debt_to_assets": 5.197749829804006,
+    "ticker": "GLUE"
   },
-  "fetched_at": "2025-12-04T13:51:59.461300"
+  "fetched_at": "2026-12-03T10:53:15.753436"
 }

@@ -1,336 +1,308 @@
 {
   "schema_version": 1,
   "ticker": "LPG",
-  "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+  "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
   "metrics": {
-    "revenue_yoy_change": 123.10944266519081,
-    "revenue_qoq_change": 22.58366288749707,
-    "eps_yoy_change": 1250.0000000000002,
-    "eps_qoq_change": 70.5263157894737,
-    "latest_eps": 3.24,
-    "gross_margin": 67.62436798522465,
-    "operating_margin": 60.795201537486406,
-    "net_margin": 73.60094412722414,
-    "inventory_yoy_change": 7.093133338145696,
-    "inventory_qoq_change": 5.728139752242201,
-    "shares_yoy_change": 1.599209536183821,
-    "free_cash_flow_ttm": 148832301.0,
-    "operating_cash_flow_ttm": 239800989.0,
-    "revenue_ttm": 585184124.0,
-    "net_income_ttm": 321868854.0,
-    "ebitda_ttm": 420578201.0,
-    "total_debt": 646238026.0,
-    "cash": 342141482.0,
-    "total_assets": 1901829367.0,
-    "margin_change": 3.9441917313249206,
-    "operating_margin_yoy_change": 42.28024488631405,
-    "inventory_to_sales_ratio": 0.013739452795043908,
-    "fcf_margin": 25.433414013808754,
-    "net_debt": 304096544.0,
-    "net_debt_to_ebitda": 0.723043998183824,
-    "debt_to_assets": 33.979811081547986,
-    "market_cap": 2116887040.0,
-    "enterprise_value": 2527084544.0,
-    "forward_pe": 10.077394,
-    "trailing_pe": 6.5536423,
-    "ev_ebitda": 6.84,
-    "fcf_yield": 7.03071529976394,
-    "eps_fy0": 10.198,
-    "revenue_fy0": 691041340.0,
-    "analysts_fy0": 5.0,
-    "eps_fy1": 4.91,
-    "revenue_fy1": 409618000.0,
+    "revenue_yoy_change": 78.41376600570473,
+    "revenue_qoq_change": 17.81032816440844,
+    "gross_margin": 75.90786102209232,
+    "operating_margin": 68.59472657134144,
+    "net_margin": 96.6158242869198,
+    "inventory_yoy_change": -1.2880047672550243,
+    "inventory_qoq_change": -8.68644765411486,
+    "free_cash_flow_ttm": 263492418.0,
+    "operating_cash_flow_ttm": 398280322.0,
+    "revenue_ttm": 682467599.0,
+    "net_income_ttm": 480343777.0,
+    "ebitda_ttm": 577939266.0,
+    "total_debt": 604032275.0,
+    "cash": 578774436.0,
+    "total_assets": 2033195476.0,
+    "margin_change": 8.283493036867668,
+    "operating_margin_yoy_change": 20.760858094724867,
+    "inventory_to_sales_ratio": 0.010649306062989859,
+    "fcf_margin": 38.6087806052753,
+    "net_debt": 25257839.0,
+    "net_debt_to_ebitda": 0.0437032755618304,
+    "debt_to_assets": 29.708519526530758,
+    "market_cap": 2005525760.0,
+    "enterprise_value": 2030783616.0,
+    "forward_pe": 8.37685,
+    "trailing_pe": 4.098332,
+    "ev_ebitda": 4.431,
+    "fcf_yield": 13.138321294860855,
+    "eps_fy0": 9.7675,
+    "revenue_fy0": 690199500.0,
+    "analysts_fy0": 4.0,
+    "eps_fy1": 5.5725,
+    "revenue_fy1": 432166670.0,
     "analysts_fy1": 4.0,
-    "forward_eps_growth": -51.85330456952344,
-    "forward_revenue_growth": -40.72453031536435,
-    "eps_revision_30d": 19.561591264942145,
-    "eps_revision_90d": 11.148839841539315,
-    "eps_surprise_pct": 21.153846153846146,
-    "days_to_earnings": 1.0,
-    "forward_pe_historical_relative": 0.782263943404714,
-    "ev_ebitda_historical_relative": 0.9661699272547497
+    "forward_eps_growth": -42.94855387765549,
+    "forward_revenue_growth": -37.38525310435607,
+    "eps_revision_30d": 35.693883365354395,
+    "eps_revision_90d": 29.97084548104958,
+    "eps_surprise_pct": 21.938325991189433,
+    "days_to_earnings": 63.0,
+    "forward_pe_historical_relative": 0.6537620555390059,
+    "ev_ebitda_historical_relative": 0.6262897526501767
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/financials/",
-      "retrieved_at": "2026-11-04T17:24:13.320266+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:51:00.901837+00:00",
+      "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
-      "period": "2026-06-30"
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/analysis/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
-      "period": "2026-06-30 00:00:00"
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/LPG/calendar/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": null
     },
     "forward_pe_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": [
         "2026-10-15",
-        "2026-11-03"
+        "2026-11-04"
       ]
     },
     "ev_ebitda_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/LPG/key-statistics/",
-      "retrieved_at": "2026-11-04T17:23:06.111863+00:00",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
       "period": [
         "2026-10-15",
-        "2026-11-03"
+        "2026-11-04"
       ]
     }
   },
@@ -349,40 +321,22 @@
     "insiders": "ok",
     "filings": "ok"
   },
-  "news": [
+  "news": [],
+  "insider_purchases": [
     {
-      "title": "These IBD 50 Energy Stocks Show Gigantic Earnings Growth",
-      "url": "https://finance.yahoo.com/m/4726d84d-d5fb-3269-b458-89e2fccc09d2/these-ibd-50-energy-stocks.html",
-      "published_at": "2026-10-30T17:56:48+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Dorian LPG Ltd. Declares Irregular Cash Dividend of $1.25 Per Share and Announces Second Quarter 2027 Earnings Conference Call Date",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dorian-lpg-ltd-declares-irregular-100000411.html",
-      "published_at": "2026-10-30T10:00:00+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Energy Leader Dorian LPG Positioned To Hit Buy Point Ahead Of Earnings Results",
-      "url": "https://finance.yahoo.com/m/36b7bd89-d659-3041-b36e-72de97f1c26b/energy-leader-dorian-lpg.html",
-      "published_at": "2026-10-29T17:20:03+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "DorianG (LPG) Stock Could Be 47% Overvalued Despite Tanker Rally News",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/doriang-lpg-stock-could-47-232132825.html",
-      "published_at": "2026-10-22T23:21:32+00:00",
-      "categories": []
+      "name": "HADJIPATERAS JOHN C",
+      "date": "2026-11-13",
+      "value": 961460.0,
+      "description": "Purchase at price 48.07 per share.",
+      "verification": "Yahoo transaction label; Form 4 not independently verified"
     }
   ],
-  "insider_purchases": [],
   "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/LPG/0001596993-26-000052_1596993"
+    },
     {
       "date": "2026-10-30",
       "type": "8-K",
@@ -405,76 +359,72 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-04T17:24:13.320266+00:00",
-    "report_period": "2026-06-30",
-    "revenue_yoy_change": 123.10944266519081,
-    "revenue_qoq_change": 22.58366288749707,
-    "eps_yoy_change": 1250.0000000000002,
-    "eps_qoq_change": 70.5263157894737,
-    "latest_eps": 3.24,
-    "gross_margin": 67.62436798522465,
-    "operating_margin": 60.795201537486406,
-    "net_margin": 73.60094412722414,
-    "inventory_yoy_change": 7.093133338145696,
-    "inventory_qoq_change": 5.728139752242201,
-    "shares_yoy_change": 1.599209536183821,
-    "free_cash_flow_ttm": 148832301.0,
-    "operating_cash_flow_ttm": 239800989.0,
-    "revenue_ttm": 585184124.0,
-    "net_income_ttm": 321868854.0,
-    "ebitda_ttm": 420578201.0,
-    "total_debt": 646238026.0,
-    "cash": 342141482.0,
-    "total_assets": 1901829367.0,
+    "fetch_date": "2026-12-03T11:51:00.901837+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 78.41376600570473,
+    "revenue_qoq_change": 17.81032816440844,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 75.90786102209232,
+    "operating_margin": 68.59472657134144,
+    "net_margin": 96.6158242869198,
+    "inventory_yoy_change": -1.2880047672550243,
+    "inventory_qoq_change": -8.68644765411486,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 263492418.0,
+    "operating_cash_flow_ttm": 398280322.0,
+    "revenue_ttm": 682467599.0,
+    "net_income_ttm": 480343777.0,
+    "ebitda_ttm": 577939266.0,
+    "total_debt": 604032275.0,
+    "cash": 578774436.0,
+    "total_assets": 2033195476.0,
     "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30": 84211966.0,
+      "2025-06-30": null,
       "2025-09-30": 124064281.0,
       "2025-12-31": 119964287.0,
       "2026-03-31": 153270708.0,
-      "2026-06-30": 187884848.0
+      "2026-06-30": 187884848.0,
+      "2026-09-30": 221347756.0
     },
-    "quarterly_eps": {
-      "2025-06-30": 0.24,
-      "2025-09-30": 1.3,
-      "2025-12-31": 1.11,
-      "2026-03-31": 1.9,
-      "2026-06-30": 3.24
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
-      "2025-06-30": 2410458.0,
+      "2025-06-30": null,
       "2025-09-30": 2387957.0,
       "2025-12-31": 2250656.0,
       "2026-03-31": 2441578.0,
-      "2026-06-30": 2581435.0
+      "2026-06-30": 2581435.0,
+      "2026-09-30": 2357200.0
     },
-    "margin_change": 3.9441917313249206,
-    "operating_margin_yoy_change": 42.28024488631405,
-    "inventory_to_sales_ratio": 0.013739452795043908,
-    "fcf_margin": 25.433414013808754,
-    "net_debt": 304096544.0,
-    "net_debt_to_ebitda": 0.723043998183824,
-    "debt_to_assets": 33.979811081547986
+    "margin_change": 8.283493036867668,
+    "operating_margin_yoy_change": 20.760858094724867,
+    "inventory_to_sales_ratio": 0.010649306062989859,
+    "fcf_margin": 38.6087806052753,
+    "net_debt": 25257839.0,
+    "net_debt_to_ebitda": 0.0437032755618304,
+    "debt_to_assets": 29.708519526530758
   },
   "currency": "USD",
   "financial_currency": "USD",
   "earnings_dates": [
-    "2026-11-05"
+    "2027-02-04"
   ],
   "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/LPG/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 20,
+      "prior_observations": 21,
       "required": 20,
-      "median": 12.882345
+      "median": 12.813301
     },
     "ev_ebitda": {
-      "prior_observations": 20,
+      "prior_observations": 21,
       "required": 20,
-      "median": 7.0794999999999995
+      "median": 7.075
     }
   }
 }

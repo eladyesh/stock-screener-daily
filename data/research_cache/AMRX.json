@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "ticker": "AMRX",
+  "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+  "metrics": {
+    "revenue_yoy_change": 9.964270827889399,
+    "revenue_qoq_change": 8.350571529407924,
+    "gross_margin": 38.73005642854162,
+    "operating_margin": 14.43599278530725,
+    "net_margin": -2.514825822665078,
+    "inventory_yoy_change": 15.208462164361269,
+    "inventory_qoq_change": 4.425373992925774,
+    "free_cash_flow_ttm": -61180000.0,
+    "operating_cash_flow_ttm": 180627000.0,
+    "revenue_ttm": 3195719000.0,
+    "net_income_ttm": 133299000.0,
+    "ebitda_ttm": 638489000.0,
+    "total_debt": 3282895000.0,
+    "cash": 157399000.0,
+    "total_assets": 5267221000.0,
+    "margin_change": -3.283163917679225,
+    "operating_margin_yoy_change": 5.4511831008278335,
+    "inventory_to_sales_ratio": 0.8206434801155463,
+    "fcf_margin": -1.914436156620779,
+    "net_debt": 3125496000.0,
+    "net_debt_to_ebitda": 4.895144630526133,
+    "debt_to_assets": 62.3268892647565,
+    "market_cap": 8076207104.0,
+    "enterprise_value": 11306344448.0,
+    "forward_pe": 18.60831,
+    "trailing_pe": 57.95,
+    "ev_ebitda": 15.557,
+    "fcf_yield": -0.7575338176964115,
+    "eps_fy0": 1.07873,
+    "revenue_fy0": 3221456110.0,
+    "analysts_fy0": 6.0,
+    "eps_fy1": 1.24568,
+    "revenue_fy1": 3536248120.0,
+    "analysts_fy1": 7.0,
+    "forward_eps_growth": 15.47653258924846,
+    "forward_revenue_growth": 9.771730523437117,
+    "eps_revision_30d": 3.496178132269856,
+    "eps_revision_90d": 7.293712316968115,
+    "eps_surprise_pct": 9.519797809604057,
+    "days_to_earnings": 85.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/financials/",
+      "retrieved_at": "2026-12-03T11:50:43.025821+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/key-statistics/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/analysis/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/AMRX/calendar/",
+      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Amneal Pharmaceuticals Insider Sold Shares Worth $2,081,450, According to a Recent SEC Filing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amneal-pharmaceuticals-insider-sold-shares-214821278.html",
+      "published_at": "2026-12-02T21:48:21+00:00",
+      "categories": []
+    },
+    {
+      "title": "Is Amneal Pharmaceuticals (AMRX) Below Fair Value After Its Adcomfo EU Approval?",
+      "url": "https://finance.yahoo.com/healthcare/articles/amneal-pharmaceuticals-amrx-below-fair-151750753.html",
+      "published_at": "2026-11-24T15:17:50+00:00",
+      "categories": [
+        "corporate/regulatory"
+      ]
+    },
+    {
+      "title": "Did EU Biosimilar Approval Just Shift Amneal Stock's Investment Narrative?",
+      "url": "https://finance.yahoo.com/healthcare/articles/did-eu-biosimilar-approval-just-140828360.html",
+      "published_at": "2026-11-24T14:08:28+00:00",
+      "categories": [
+        "corporate/regulatory"
+      ]
+    },
+    {
+      "title": "Amneal to Participate in Piper Sandler 38th Annual Healthcare Conference",
+      "url": "https://finance.yahoo.com/healthcare/articles/amneal-participate-piper-sandler-38th-210500595.html",
+      "published_at": "2026-11-23T21:05:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Novo's Sogroya Gets FDA Label Expansion for Pediatric Turner Syndrome",
+      "url": "https://finance.yahoo.com/healthcare/articles/novos-sogroya-gets-fda-label-160600277.html",
+      "published_at": "2026-11-23T16:06:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "VRDN Stock Rises 34% in a Month on Lumvoa Launch & Pipeline Progress",
+      "url": "https://finance.yahoo.com/healthcare/articles/vrdn-stock-rises-34-month-132200238.html",
+      "published_at": "2026-11-23T13:22:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Sanofi's Next-Generation Rabies Vaccine Secures Approval in EU",
+      "url": "https://finance.yahoo.com/healthcare/articles/sanofis-next-generation-rabies-vaccine-152100165.html",
+      "published_at": "2026-11-19T15:21:00+00:00",
+      "categories": [
+        "corporate/regulatory"
+      ]
+    },
+    {
+      "title": "SNY Wins FDA Approval for Infilbray in Type 3 Gaucher Disease",
+      "url": "https://finance.yahoo.com/healthcare/articles/sny-wins-fda-approval-infilbray-143800688.html",
+      "published_at": "2026-11-19T14:38:00+00:00",
+      "categories": [
+        "corporate/regulatory"
+      ]
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-09",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/AMRX/0001723128-26-000040_1723128"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/AMRX/0001723128-26-000035_1723128"
+    },
+    {
+      "date": "2026-10-23",
+      "type": "8-K/A",
+      "url": "https://finance.yahoo.com/sec-filing/AMRX/0001140361-26-040656_1723128"
+    }
+  ],
+  "warnings": [],
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-03T11:50:43.025821+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 9.964270827889399,
+    "revenue_qoq_change": 8.350571529407924,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 38.73005642854162,
+    "operating_margin": 14.43599278530725,
+    "net_margin": -2.514825822665078,
+    "inventory_yoy_change": 15.208462164361269,
+    "inventory_qoq_change": 4.425373992925774,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -61180000.0,
+    "operating_cash_flow_ttm": 180627000.0,
+    "revenue_ttm": 3195719000.0,
+    "net_income_ttm": 133299000.0,
+    "ebitda_ttm": 638489000.0,
+    "total_debt": 3282895000.0,
+    "cash": 157399000.0,
+    "total_assets": 5267221000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 784513000.0,
+      "2025-12-31": 814319000.0,
+      "2026-03-31": 722519000.0,
+      "2026-06-30": 796197000.0,
+      "2026-09-30": 862684000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 614500000.0,
+      "2025-12-31": 606302000.0,
+      "2026-03-31": 641618000.0,
+      "2026-06-30": 677954000.0,
+      "2026-09-30": 707956000.0
+    },
+    "margin_change": -3.283163917679225,
+    "operating_margin_yoy_change": 5.4511831008278335,
+    "inventory_to_sales_ratio": 0.8206434801155463,
+    "fcf_margin": -1.914436156620779,
+    "net_debt": 3125496000.0,
+    "net_debt_to_ebitda": 4.895144630526133,
+    "debt_to_assets": 62.3268892647565
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-26"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/AMRX/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}
