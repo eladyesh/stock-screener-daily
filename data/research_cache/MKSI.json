@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "ticker": "MKSI",
+  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+  "metrics": {
+    "revenue_yoy_change": 43.016194331983804,
+    "revenue_qoq_change": 13.221153846153854,
+    "eps_yoy_change": 196.36363636363635,
+    "eps_qoq_change": 35.26970954356845,
+    "latest_eps": 3.26,
+    "gross_margin": 47.69992922859165,
+    "operating_margin": 23.425336164189666,
+    "net_margin": 16.70205237084218,
+    "inventory_yoy_change": 24.411134903640264,
+    "inventory_qoq_change": 12.48789932236205,
+    "shares_yoy_change": 7.24852071005917,
+    "free_cash_flow_ttm": 552000000.0,
+    "operating_cash_flow_ttm": 730000000.0,
+    "revenue_ttm": 4772000000.0,
+    "net_income_ttm": 602000000.0,
+    "ebitda_ttm": 1211000000.0,
+    "total_debt": 4015000000.0,
+    "cash": 676000000.0,
+    "total_assets": 9232000000.0,
+    "margin_change": 0.023647177309598533,
+    "operating_margin_yoy_change": 9.052866528562136,
+    "inventory_to_sales_ratio": 0.8223637650389243,
+    "fcf_margin": 11.5674769488684,
+    "net_debt": 3339000000.0,
+    "net_debt_to_ebitda": 2.7572254335260116,
+    "debt_to_assets": 43.49003466204506,
+    "market_cap": 14354473984.0,
+    "enterprise_value": 18436624384.0,
+    "forward_pe": 10.768617,
+    "trailing_pe": 25.121895,
+    "ev_ebitda": 14.761,
+    "fcf_yield": 3.8454909641083233,
+    "eps_fy0": 14.8308,
+    "revenue_fy0": 5234494420.0,
+    "analysts_fy0": 13.0,
+    "eps_fy1": 19.81284,
+    "revenue_fy1": 6448107740.0,
+    "analysts_fy1": 13.0,
+    "forward_eps_growth": 33.592523666963345,
+    "forward_revenue_growth": 23.184919547588322,
+    "eps_revision_30d": 12.476263303194468,
+    "eps_revision_90d": 13.193007834392834,
+    "eps_surprise_pct": 14.648074296340585,
+    "days_to_earnings": 74.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/financials/",
+      "retrieved_at": "2026-12-04T18:35:08.516484+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/key-statistics/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/analysis/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MKSI/calendar/",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Why Is MKS (MKSI) Up 26.3% Since Last Earnings Report?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-mks-mksi-26-3-153009190.html",
+      "published_at": "2026-12-04T15:30:09+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "MKS Inc. Named by Newsweek as One of America\u2019s Most Responsible Companies",
+      "url": "https://finance.yahoo.com/technology/articles/mks-inc-named-newsweek-one-220000938.html",
+      "published_at": "2026-12-03T22:00:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment \u201cthe Key Segment\u201d",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-soars-6-bullish-180434062.html",
+      "published_at": "2026-12-03T18:04:34+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "SNOW Q3 Earnings Miss Estimates, Robust AI Demand Drives Revenues",
+      "url": "https://finance.yahoo.com/technology/ai/articles/snow-q3-earnings-miss-estimates-180400249.html",
+      "published_at": "2026-12-03T18:04:00+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "Surging Earnings Estimates Signal Upside for MKS (MKSI) Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/surging-earnings-estimates-signal-upside-162002963.html",
+      "published_at": "2026-12-03T16:20:02+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html",
+      "published_at": "2026-12-03T14:37:05+00:00",
+      "categories": []
+    },
+    {
+      "title": "MKS (MKSI) Could Be 37% Undervalued Following Its December 2026 Investor Day",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mks-mksi-could-37-undervalued-141237576.html",
+      "published_at": "2026-12-03T14:12:37+00:00",
+      "categories": []
+    },
+    {
+      "title": "Is AI Chip Demand Altering The Investment Case For MKS (MKSI)?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-demand-altering-investment-131219620.html",
+      "published_at": "2026-12-03T13:12:19+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/MKSI/0001193125-26-449631_1049502"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/MKSI/0001193125-26-447410_1049502"
+    },
+    {
+      "date": "2026-10-19",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/MKSI/0001193125-26-424709_1049502"
+    }
+  ],
+  "warnings": [],
+  "sector": "Technology",
+  "industry": "Scientific & Technical Instruments",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-04T18:35:08.516484+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 43.016194331983804,
+    "revenue_qoq_change": 13.221153846153854,
+    "eps_yoy_change": 196.36363636363635,
+    "eps_qoq_change": 35.26970954356845,
+    "latest_eps": 3.26,
+    "gross_margin": 47.69992922859165,
+    "operating_margin": 23.425336164189666,
+    "net_margin": 16.70205237084218,
+    "inventory_yoy_change": 24.411134903640264,
+    "inventory_qoq_change": 12.48789932236205,
+    "shares_yoy_change": 7.24852071005917,
+    "free_cash_flow_ttm": 552000000.0,
+    "operating_cash_flow_ttm": 730000000.0,
+    "revenue_ttm": 4772000000.0,
+    "net_income_ttm": 602000000.0,
+    "ebitda_ttm": 1211000000.0,
+    "total_debt": 4015000000.0,
+    "cash": 676000000.0,
+    "total_assets": 9232000000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 988000000.0,
+      "2025-12-31": 1033000000.0,
+      "2026-03-31": 1078000000.0,
+      "2026-06-30": 1248000000.0,
+      "2026-09-30": 1413000000.0
+    },
+    "quarterly_eps": {
+      "2025-09-30": 1.1,
+      "2025-12-31": 1.58,
+      "2026-03-31": 1.18,
+      "2026-06-30": 2.41,
+      "2026-09-30": 3.26
+    },
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 934000000.0,
+      "2025-12-31": 921000000.0,
+      "2026-03-31": 949000000.0,
+      "2026-06-30": 1033000000.0,
+      "2026-09-30": 1162000000.0
+    },
+    "margin_change": 0.023647177309598533,
+    "operating_margin_yoy_change": 9.052866528562136,
+    "inventory_to_sales_ratio": 0.8223637650389243,
+    "fcf_margin": 11.5674769488684,
+    "net_debt": 3339000000.0,
+    "net_debt_to_ebitda": 2.7572254335260116,
+    "debt_to_assets": 43.49003466204506
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-16"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/MKSI/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

@@ -1,29 +1,52 @@
 {
   "data": {
-    "ticker": "MRTN",
-    "fetch_date": "2026-08-14T13:58:51.511710",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-04T17:56:12.518308+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 1.2523245793078397,
+    "revenue_qoq_change": -0.13957046295343112,
+    "eps_yoy_change": 33.33333333333335,
+    "eps_qoq_change": -42.85714285714286,
+    "latest_eps": 0.04,
+    "gross_margin": 10.278590339155404,
+    "operating_margin": 0.01657475888205491,
+    "net_margin": 1.3031344212945335,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": 0.1680424889913823,
+    "free_cash_flow_ttm": 3391000.0,
+    "operating_cash_flow_ttm": 88867000.0,
+    "revenue_ttm": 860408000.0,
+    "net_income_ttm": 13327000.0,
+    "ebitda_ttm": 106111000.0,
+    "total_debt": 82000.0,
+    "cash": 91503000.0,
+    "total_assets": 955966000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": 229922000.0,
-      "2025-09-30 00:00:00": 220470000.0,
-      "2025-12-31 00:00:00": 210108000.0,
-      "2026-03-31 00:00:00": 203526000.0,
-      "2026-06-30 00:00:00": 223543000.0
+      "2025-09-30": 220470000.0,
+      "2025-12-31": 210108000.0,
+      "2026-03-31": 203526000.0,
+      "2026-06-30": 223543000.0,
+      "2026-09-30": 223231000.0
     },
-    "revenue_qoq_change": 9.835107062488332,
-    "revenue_yoy_change": -2.7744191508424594,
     "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.09,
-      "2025-09-30 00:00:00": 0.03,
-      "2025-12-31 00:00:00": 0.05,
-      "2026-03-31 00:00:00": 0.02,
-      "2026-06-30 00:00:00": 0.07
+      "2025-09-30": 0.03,
+      "2025-12-31": 0.05,
+      "2026-03-31": 0.02,
+      "2026-06-30": 0.07,
+      "2026-09-30": 0.04
     },
-    "eps_qoq_change": 250.0,
-    "eps_yoy_change": -22.222222222222214,
-    "gross_margin": 11.78,
-    "margin_change": 0.04,
-    "operating_margin": 2.35,
-    "inventory_breakdown_available": false
+    "quarterly_inventory": {},
+    "margin_change": -1.503930249724588,
+    "operating_margin_yoy_change": -0.3621615771273795,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 0.3941153499270113,
+    "net_debt": -91421000.0,
+    "net_debt_to_ebitda": -0.8615600644608005,
+    "debt_to_assets": 0.008577710922773403,
+    "ticker": "MRTN"
   },
-  "fetched_at": "2026-08-14T13:58:51.513021"
+  "fetched_at": "2026-12-04T17:56:12.522998"
 }

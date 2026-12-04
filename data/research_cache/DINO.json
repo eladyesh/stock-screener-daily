@@ -1,13 +1,17 @@
 {
   "schema_version": 1,
   "ticker": "DINO",
-  "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
   "metrics": {
     "revenue_yoy_change": 49.731071576334294,
+    "eps_yoy_change": 429.3023255813954,
+    "eps_qoq_change": 130.83164300202844,
+    "latest_eps": 11.38,
     "gross_margin": 26.471400939486045,
     "operating_margin": 25.126646403242148,
     "net_margin": 18.559454729667497,
     "inventory_yoy_change": 23.320158102766797,
+    "shares_yoy_change": -5.6986900734052215,
     "total_debt": 3254000000.0,
     "cash": 3333000000.0,
     "total_assets": 20697000000.0,
@@ -15,217 +19,241 @@
     "inventory_to_sales_ratio": 0.3161094224924012,
     "net_debt": -79000000.0,
     "debt_to_assets": 15.722085326375804,
-    "market_cap": 15462921216.0,
-    "enterprise_value": 15746755584.0,
-    "forward_pe": 5.3659315,
-    "trailing_pe": 4.655963,
-    "ev_ebitda": 2.936,
-    "eps_fy0": 24.30546,
-    "revenue_fy0": 37078046940.0,
+    "market_cap": 15236098048.0,
+    "enterprise_value": 15753610240.0,
+    "forward_pe": 5.1369123,
+    "trailing_pe": 4.5876656,
+    "ev_ebitda": 2.937,
+    "eps_fy0": 24.2368,
+    "revenue_fy0": 36931591390.0,
     "analysts_fy0": 15.0,
-    "eps_fy1": 16.79595,
-    "revenue_fy1": 32796080700.0,
+    "eps_fy1": 16.84095,
+    "revenue_fy1": 32433210700.0,
     "analysts_fy1": 16.0,
-    "forward_eps_growth": -30.896391181240755,
-    "forward_revenue_growth": -11.548521546803991,
-    "eps_revision_30d": -3.0344824401021375,
-    "eps_revision_90d": 74.67542057007839,
+    "forward_eps_growth": -30.51496072088724,
+    "forward_revenue_growth": -12.180305588504991,
+    "eps_revision_30d": -5.631529842905525,
+    "eps_revision_90d": 75.14341398073114,
     "eps_surprise_pct": 50.05619125459746,
-    "days_to_earnings": 76.0,
-    "forward_pe_historical_relative": 1.0145614781385162,
-    "ev_ebitda_historical_relative": 0.9700974723277712
+    "days_to_earnings": 75.0,
+    "forward_pe_historical_relative": 0.957319768245271,
+    "ev_ebitda_historical_relative": 0.9915597569209992
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DINO/financials/",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DINO/financials/",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DINO/financials/",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DINO/financials/",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/financials/",
-      "retrieved_at": "2026-12-03T11:50:34.275469+00:00",
+      "retrieved_at": "2026-12-04T18:34:35.493995+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DINO/calendar/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "forward_pe_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": [
         "2026-11-05",
-        "2026-12-02"
+        "2026-12-03"
       ]
     },
     "ev_ebitda_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/DINO/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": [
         "2026-11-05",
-        "2026-12-02"
+        "2026-12-03"
       ]
     }
   },
@@ -246,53 +274,53 @@
   },
   "news": [
     {
-      "title": "Warren Buffett's Value Investing Legacy: 4 Undervalued Stocks to Buy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-value-investing-legacy-121000571.html",
-      "published_at": "2026-12-02T12:10:00+00:00",
+      "title": "Can HF Sinclair (DINO) Trade At A Premium On Cash Flow?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-trade-premium-151748344.html",
+      "published_at": "2026-12-04T15:17:48+00:00",
       "categories": []
     },
     {
-      "title": "Valero Energy and HF Sinclair Stocks Look Like Bargains After 25% Pullbacks",
-      "url": "https://finance.yahoo.com/m/78befebc-6e8a-37d7-b69c-76323239ff63/valero-energy-and-hf-sinclair.html",
-      "published_at": "2026-12-01T17:57:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-sk-093900715.html",
-      "published_at": "2026-11-30T09:39:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "3 Refining Stocks Retail Investors Are Watching As Lower Oil Reshapes Margins",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-refining-stocks-retail-investors-051119777.html",
-      "published_at": "2026-11-30T05:11:19+00:00",
-      "categories": []
-    },
-    {
-      "title": "HF Sinclair (DINO) Down 23.4% Since Last Earnings Report: Can It Rebound?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-down-23-153024641.html",
-      "published_at": "2026-11-27T15:30:24+00:00",
+      "title": "PSX: Midstream Strength and Tight Supply Support Business Outlook",
+      "url": "https://finance.yahoo.com/energy/articles/psx-midstream-strength-tight-supply-150200769.html",
+      "published_at": "2026-12-04T15:02:00+00:00",
       "categories": [
         "earnings/guidance"
       ]
     },
     {
-      "title": "Down 23.4% in 4 Weeks, Here's Why HF Sinclair (DINO) Looks Ripe for a Turnaround",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/down-23-4-4-weeks-133502871.html",
-      "published_at": "2026-11-27T13:35:02+00:00",
+      "title": "Refiners Ruled 2026, and These 4 Energy Dividend Stocks Cashed In",
+      "url": "https://finance.yahoo.com/energy/articles/refiners-ruled-2026-4-energy-133751168.html",
+      "published_at": "2026-12-04T13:37:51+00:00",
       "categories": []
     },
     {
-      "title": "Uncover Hidden Value With These 5 Low Price-to-Sales Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/uncover-hidden-value-5-low-124800350.html",
-      "published_at": "2026-11-27T12:48:00+00:00",
+      "title": "HF Sinclair (DINO), Why Is The Stock Back In Focus?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-why-stock-111425229.html",
+      "published_at": "2026-12-04T11:14:25+00:00",
       "categories": []
     },
     {
-      "title": "Down 24.4% in 4 Weeks, Here's Why HF Sinclair (DINO) Looks Ripe for a Turnaround",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/down-24-4-4-weeks-133502581.html",
-      "published_at": "2026-11-25T13:35:02+00:00",
+      "title": "The Zacks Analyst Blog Highlights Equinor, Suncor, Cenovus Energy and HF Sinclair",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-equinor-133900273.html",
+      "published_at": "2026-12-03T13:39:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "U.S. Refineries Ran at 97.8% of Capacity in the Last Week of November",
+      "url": "https://finance.yahoo.com/energy/articles/u-refineries-ran-97-8-124500564.html",
+      "published_at": "2026-12-03T12:45:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "5 Low-Leverage Stocks That Can Help Shield Your Portfolio From Market Volatility",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-low-leverage-stocks-help-115100446.html",
+      "published_at": "2026-12-03T11:51:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Warren Buffett's Value Investing Legacy: 4 Undervalued Stocks to Buy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-value-investing-legacy-121000571.html",
+      "published_at": "2026-12-02T12:10:00+00:00",
       "categories": []
     }
   ],
@@ -348,19 +376,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-03T11:50:34.275469+00:00",
+    "fetch_date": "2026-12-04T18:34:35.493995+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 49.731071576334294,
     "revenue_qoq_change": null,
-    "eps_yoy_change": null,
-    "eps_qoq_change": null,
-    "latest_eps": null,
+    "eps_yoy_change": 429.3023255813954,
+    "eps_qoq_change": 130.83164300202844,
+    "latest_eps": 11.38,
     "gross_margin": 26.471400939486045,
     "operating_margin": 25.126646403242148,
     "net_margin": 18.559454729667497,
     "inventory_yoy_change": 23.320158102766797,
     "inventory_qoq_change": null,
-    "shares_yoy_change": null,
+    "shares_yoy_change": -5.6986900734052215,
     "free_cash_flow_ttm": null,
     "operating_cash_flow_ttm": null,
     "revenue_ttm": null,
@@ -376,9 +404,18 @@
       "2025-09-30": 7251000000.0,
       "2025-12-31": 6464000000.0,
       "2026-03-31": 7123000000.0,
+      "2026-06-30": null,
       "2026-09-30": 10857000000.0
     },
-    "quarterly_eps": {},
+    "quarterly_eps": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 2.15,
+      "2025-12-31": -0.16,
+      "2026-03-31": 3.56,
+      "2026-06-30": 4.93,
+      "2026-09-30": 11.38
+    },
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": 2814000000.0,
@@ -403,14 +440,14 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 26,
+      "prior_observations": 27,
       "required": 20,
-      "median": 5.28891705
+      "median": 5.3659315
     },
     "ev_ebitda": {
-      "prior_observations": 26,
+      "prior_observations": 27,
       "required": 20,
-      "median": 3.0265000000000004
+      "median": 2.962
     }
   }
 }

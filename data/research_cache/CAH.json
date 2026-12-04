@@ -1,15 +1,19 @@
 {
   "schema_version": 1,
   "ticker": "CAH",
-  "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
   "metrics": {
     "revenue_yoy_change": 5.474230186380047,
     "revenue_qoq_change": 6.0324789546425395,
+    "eps_yoy_change": 26.595744680851062,
+    "eps_qoq_change": 39.99999999999999,
+    "latest_eps": 2.38,
     "gross_margin": 3.8451853717061897,
     "operating_margin": 1.2130996993171685,
     "net_margin": 0.8205827025906122,
     "inventory_yoy_change": 4.761091178313115,
     "inventory_qoq_change": 6.347921604902584,
+    "shares_yoy_change": -2.5104602510460206,
     "free_cash_flow_ttm": 4901000000.0,
     "operating_cash_flow_ttm": 5599000000.0,
     "revenue_ttm": 257752000000.0,
@@ -25,12 +29,12 @@
     "net_debt": 3551000000.0,
     "net_debt_to_ebitda": 0.9932867132867133,
     "debt_to_assets": 14.804178422679026,
-    "market_cap": 61313617920.0,
-    "enterprise_value": 65023619072.0,
-    "forward_pe": 18.365156,
-    "trailing_pe": 34.316944,
-    "ev_ebitda": 14.819,
-    "fcf_yield": 7.993330301263031,
+    "market_cap": 62284394496.0,
+    "enterprise_value": 65707786240.0,
+    "forward_pe": 18.655931,
+    "trailing_pe": 34.860283,
+    "ev_ebitda": 14.974,
+    "fcf_yield": 7.8687447147210365,
     "eps_fy0": 12.98786,
     "revenue_fy0": 265972101350.0,
     "analysts_fy0": 16.0,
@@ -42,247 +46,271 @@
     "eps_revision_30d": 2.7223629376254888,
     "eps_revision_90d": 2.5937113280489754,
     "eps_surprise_pct": 10.90925173678443,
-    "days_to_earnings": 64.0
+    "days_to_earnings": 62.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CAH/financials/",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CAH/financials/",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CAH/financials/",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
+      "period": "2026-09-30"
+    },
+    "shares_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CAH/financials/",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/financials/",
-      "retrieved_at": "2026-12-02T07:21:25.275532+00:00",
+      "retrieved_at": "2026-12-04T18:34:43.056914+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/key-statistics/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/analysis/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CAH/calendar/",
-      "retrieved_at": "2026-12-02T07:20:54.412528+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     }
   },
@@ -303,51 +331,51 @@
   },
   "news": [
     {
+      "title": "Here's Why You Should Retain BDX Stock in Your Portfolio for Now",
+      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-retain-bdx-stock-114300441.html",
+      "published_at": "2026-12-04T11:43:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+      "published_at": "2026-12-03T21:26:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Hot and Cold Therapy Market Set to Reach $1.9 Billion by 2030 as Demand for Wearable Recovery Solutions Rises | Capitalize on 8% CAGR with 3M, Cardinal Health, Hyperice, and Enovis",
+      "url": "https://finance.yahoo.com/healthcare/articles/hot-cold-therapy-market-set-144700231.html",
+      "published_at": "2026-12-03T14:47:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Here's Why You Should Add RadNet Stock to Your Portfolio Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-add-radnet-stock-115200368.html",
+      "published_at": "2026-12-03T11:52:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "What Is Driving Cardinal Health Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/driving-cardinal-health-stock-183144648.html",
+      "published_at": "2026-12-02T18:31:44+00:00",
+      "categories": []
+    },
+    {
+      "title": "AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027?",
+      "url": "https://finance.yahoo.com/healthcare/articles/abbvie-vs-novo-nordisk-pharmaceutical-160801692.html",
+      "published_at": "2026-12-02T16:08:01+00:00",
+      "categories": []
+    },
+    {
+      "title": "Here's Why You Should Retain Baxter Stock in Your Portfolio for Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-retain-baxter-stock-121000621.html",
+      "published_at": "2026-12-02T12:10:00+00:00",
+      "categories": []
+    },
+    {
       "title": "Forget Big Pharma. These 3 Drug Distributors Are Quietly Growing Their Dividends",
       "url": "https://finance.yahoo.com/healthcare/articles/forget-big-pharma-3-drug-201721040.html",
       "published_at": "2026-12-01T20:17:21+00:00",
-      "categories": []
-    },
-    {
-      "title": "Air Wave Pressure Circulation Therapy Apparatus Market Report 2026-2030 | Capitalize on 10.6% CAGR as Cardinal Health, Medline, Arjo, Hyperice and Therabody Advance Home Care",
-      "url": "https://finance.yahoo.com/healthcare/articles/air-wave-pressure-circulation-therapy-143800831.html",
-      "published_at": "2026-12-01T14:38:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Wall Street Bulls Look Optimistic About Cardinal (CAH): Should You Buy?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133003481.html",
-      "published_at": "2026-12-01T13:30:03+00:00",
-      "categories": []
-    },
-    {
-      "title": "What Makes Cardinal Health (CAH) a Strong Momentum Stock: Buy Now?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/makes-cardinal-health-cah-strong-160003658.html",
-      "published_at": "2026-11-30T16:00:03+00:00",
-      "categories": []
-    },
-    {
-      "title": "Here's Why Investors Should Hold IQV Stock in Their Portfolios Now",
-      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-investors-hold-iqv-132100440.html",
-      "published_at": "2026-11-30T13:21:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Reasons to Add Cardinal Health Stock to Your Portfolio Now",
-      "url": "https://finance.yahoo.com/healthcare/articles/reasons-add-cardinal-health-stock-123100623.html",
-      "published_at": "2026-11-30T12:31:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Here's Why You Should Retain DaVita Stock in Your Portfolio for Now",
-      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-retain-davita-stock-122500207.html",
-      "published_at": "2026-11-30T12:25:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Cigna Stock Trades at a Discount: Should Investors Hold or Buy?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cigna-stock-trades-discount-investors-122200951.html",
-      "published_at": "2026-11-30T12:22:00+00:00",
       "categories": []
     }
   ],
@@ -380,19 +408,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-02T07:21:25.275532+00:00",
+    "fetch_date": "2026-12-04T18:34:43.056914+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 5.474230186380047,
     "revenue_qoq_change": 6.0324789546425395,
-    "eps_yoy_change": null,
-    "eps_qoq_change": null,
-    "latest_eps": null,
+    "eps_yoy_change": 26.595744680851062,
+    "eps_qoq_change": 39.99999999999999,
+    "latest_eps": 2.38,
     "gross_margin": 3.8451853717061897,
     "operating_margin": 1.2130996993171685,
     "net_margin": 0.8205827025906122,
     "inventory_yoy_change": 4.761091178313115,
     "inventory_qoq_change": 6.347921604902584,
-    "shares_yoy_change": null,
+    "shares_yoy_change": -2.5104602510460206,
     "free_cash_flow_ttm": 4901000000.0,
     "operating_cash_flow_ttm": 5599000000.0,
     "revenue_ttm": 257752000000.0,
@@ -411,7 +439,15 @@
       "2026-06-30": 63672000000.0,
       "2026-09-30": 67513000000.0
     },
-    "quarterly_eps": {},
+    "quarterly_eps": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 1.88,
+      "2025-12-31": 1.97,
+      "2026-03-31": 1.69,
+      "2026-06-30": 1.7,
+      "2026-09-30": 2.38
+    },
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -439,11 +475,11 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 0,
+      "prior_observations": 1,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 0,
+      "prior_observations": 1,
       "required": 20
     }
   }

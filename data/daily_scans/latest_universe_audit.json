@@ -1,28 +1,28 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-03T10:17:49.516697+00:00",
+  "fetched_at": "2026-12-04T17:01:49.752781+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5602
+      "rows": 5603
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7714
+      "rows": 7711
     }
   },
   "complete": true,
-  "included": 5539,
-  "excluded": 7777,
+  "included": 5538,
+  "excluded": 7776,
   "reason_counts": {
-    "exchange_traded_fund": 5853,
-    "common_equity": 5500,
-    "unit": 310,
-    "warrant": 448,
+    "exchange_traded_fund": 5856,
+    "common_equity": 5499,
+    "unit": 311,
+    "warrant": 445,
     "right": 139,
-    "preferred": 467,
-    "debt": 185,
+    "preferred": 466,
+    "debt": 184,
     "fund_by_name": 282,
     "unspecified_depositary_security": 3,
     "profile_supported_equity": 39,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 39,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 87,
-    "cache_hits": 0,
+    "calls": 23,
+    "cache_hits": 64,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -8891,15 +8891,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "CCHH",
-      "symbol": "CCHH",
-      "name": "CCH Holdings Ltd - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "CCHP",
       "symbol": "CCHP",
       "name": "Global X China Semiconductor ETF",
@@ -9191,7 +9182,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CDZIP",
@@ -11009,15 +11000,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "CPHY",
-      "symbol": "CPHY",
-      "name": "F/m Compoundr High Yield Bond ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -14200,7 +14182,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "EHGO",
       "symbol": "EHGO",
-      "name": "Eshallgo Inc. - Class A Ordinary Shares",
+      "name": "Eshallgo International Inc - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -15818,6 +15800,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "FBLLU",
+      "symbol": "FBLLU",
+      "name": "Football Manager SPAC Inc. - Units",
+      "included": false,
+      "reason": "unit",
+      "directory_reason": "unit"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "FBNC",
       "symbol": "FBNC",
       "name": "First Bancorp - Common Stock",
@@ -16211,6 +16202,15 @@
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "FDVS",
+      "symbol": "FDVS",
+      "name": "Foodverse Holding Limited - Class A Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -27936,7 +27936,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MDBH",
           "quoteType": "EQUITY",
@@ -28913,7 +28913,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "MNSBP",
@@ -33339,7 +33339,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "ORGO",
           "quoteType": "EQUITY",
@@ -33752,15 +33752,6 @@
       "included": false,
       "reason": "preferred",
       "directory_reason": "preferred"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "OXLCZ",
-      "symbol": "OXLCZ",
-      "name": "Oxford Lane Capital Corp. - 5.00% Notes due 2027",
-      "included": false,
-      "reason": "debt",
-      "directory_reason": "debt"
     },
     {
       "source": "nasdaqlisted",
@@ -34784,6 +34775,15 @@
       "directory_symbol": "PFDE",
       "symbol": "PFDE",
       "name": "Pathfinder Disciplined US Equity ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "PFDM",
+      "symbol": "PFDM",
+      "name": "Pathfinder Disciplined Midcap Equity ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -48104,7 +48104,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "WAFDP",
@@ -49565,6 +49565,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "XPU",
+      "symbol": "XPU",
+      "name": "KICK CPU Index ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "XQQI",
       "symbol": "XQQI",
       "name": "NEOS Boosted Nasdaq-100 High Income ETF",
@@ -50739,7 +50748,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "AAP",
           "quoteType": "EQUITY",
@@ -51069,7 +51078,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "ACEL",
           "quoteType": "EQUITY",
@@ -53100,7 +53109,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "AME",
           "quoteType": "EQUITY",
@@ -53223,7 +53232,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "AMN",
           "quoteType": "EQUITY",
@@ -54453,7 +54462,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "ASA",
           "quoteType": "EQUITY",
@@ -55737,7 +55746,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "AZZ",
           "quoteType": "EQUITY",
@@ -56225,15 +56234,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "BBAI.W",
-      "symbol": "BBAI-W",
-      "name": "BigBear.ai, Inc. Redeemable Warrants, each exercisable for one share of Common Stock at an exercise price of $11.50 per share",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "BBAR",
       "symbol": "BBAR",
       "name": "Banco BBVA Argentina S.A. ADS",
@@ -56562,7 +56562,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BBWI",
           "quoteType": "EQUITY",
@@ -56946,7 +56946,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BDJ",
           "quoteType": "EQUITY",
@@ -57528,7 +57528,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BGR",
           "quoteType": "EQUITY",
@@ -57597,7 +57597,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BGT",
           "quoteType": "EQUITY",
@@ -57639,7 +57639,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BGY",
           "quoteType": "EQUITY",
@@ -58338,7 +58338,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BKT",
           "quoteType": "EQUITY",
@@ -58578,7 +58578,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BLW",
           "quoteType": "EQUITY",
@@ -58647,7 +58647,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BME",
           "quoteType": "EQUITY",
@@ -59814,7 +59814,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BTT",
           "quoteType": "EQUITY",
@@ -59865,7 +59865,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BTZ",
           "quoteType": "EQUITY",
@@ -60051,7 +60051,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BUI",
           "quoteType": "EQUITY",
@@ -60227,7 +60227,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "BVN",
@@ -60237,7 +60237,7 @@
           "sector": "Basic Materials",
           "industry": "Other Precious Metals & Mining",
           "fullTimeEmployees": null,
-          "marketCap": 5394680832.0,
+          "marketCap": 5798520320.0,
           "sharesOutstanding": 253715190.0,
           "category": null,
           "fundFamily": null,
@@ -61278,7 +61278,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CCK",
           "quoteType": "EQUITY",
@@ -61392,7 +61392,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CCZ",
           "quoteType": "EQUITY",
@@ -62073,7 +62073,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHE",
           "quoteType": "EQUITY",
@@ -62204,7 +62204,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CHT",
@@ -62214,7 +62214,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": null,
-          "marketCap": 38290755584.0,
+          "marketCap": 38127849472.0,
           "sharesOutstanding": 775744655.0,
           "category": null,
           "fundFamily": null,
@@ -63399,7 +63399,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "COHN",
           "quoteType": "EQUITY",
@@ -63801,7 +63801,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CPF",
           "quoteType": "EQUITY",
@@ -63851,6 +63851,15 @@
       "directory_symbol": "CPLB",
       "symbol": "CPLB",
       "name": "NYLIM MacKay Core Plus Bond ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "CPMN",
+      "symbol": "CPMN",
+      "name": "WisdomTree Efficient Copper Plus Copper Miners Fund",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -66002,7 +66011,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "DDT",
@@ -66990,7 +66999,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DHT",
           "quoteType": "EQUITY",
@@ -70461,7 +70470,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "EOT",
           "quoteType": "EQUITY",
@@ -70809,7 +70818,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "EQNR",
           "quoteType": "EQUITY",
@@ -74657,7 +74666,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "FNV",
@@ -74667,7 +74676,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 50150305792.0,
+          "marketCap": 52199067648.0,
           "sharesOutstanding": 192915469.0,
           "category": null,
           "fundFamily": null,
@@ -76040,7 +76049,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "GAU",
@@ -76050,7 +76059,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 526729408.0,
+          "marketCap": 583071104.0,
           "sharesOutstanding": 262054430.0,
           "category": null,
           "fundFamily": null,
@@ -76740,7 +76749,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GGN",
           "quoteType": "EQUITY",
@@ -77034,7 +77043,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJH",
           "quoteType": "EQUITY",
@@ -77067,7 +77076,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJO",
           "quoteType": "EQUITY",
@@ -77100,7 +77109,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJP",
           "quoteType": "EQUITY",
@@ -77133,7 +77142,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJR",
           "quoteType": "EQUITY",
@@ -77166,7 +77175,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJS",
           "quoteType": "EQUITY",
@@ -77199,7 +77208,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GJT",
           "quoteType": "EQUITY",
@@ -77880,7 +77889,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GNT",
           "quoteType": "EQUITY",
@@ -78165,7 +78174,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GPK",
           "quoteType": "EQUITY",
@@ -78182,24 +78191,6 @@
           "longBusinessSummary": "Graphic Packaging Holding Company, together with its subsidiaries, engages in the design, production, and sale of consumer packaging products to brands in food, beverage, foodservice, household, and other consumer products in the Americas, Europe, and the Asia Pacific. It operates through two segments, Americas Paperboard Packaging and International Paperboard Packaging. The Americas Paperboard Packaging segment includes paperboard packaging sold primarily to consumer packaged goods (CPG) companies serving the food, beverage and consumer product markets and cups, lids and food containers sold primarily to foodservice companies and quick-service restaurants in the Americas. The International Paperboard Packaging includes paperboard packaging sold primarily to CPG companies serving the food, foodservice, beverage and consumer product markets, including healthcare and beauty, outside of the Americas. It also designs, manufactures, and installs specialized packaging machines. The company sells its products through sales offices, as well as through broker arrangements with third parties. Graphic Packaging Holding Company was incorporated in 2007 and is headquartered in Atlanta, Georgia."
         }
       }
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "GPMT",
-      "symbol": "GPMT",
-      "name": "Granite Point Mortgage Trust Inc. Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "GPMT$A",
-      "symbol": "GPMT$A",
-      "name": "Granite Point Mortgage Trust Inc. 7.00% Series A Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
     },
     {
       "source": "otherlisted",
@@ -79691,7 +79682,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HESM",
@@ -79701,7 +79692,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas Midstream",
           "fullTimeEmployees": null,
-          "marketCap": 6366787584.0,
+          "marketCap": 6197721600.0,
           "sharesOutstanding": 128350881.0,
           "category": null,
           "fundFamily": null,
@@ -80201,7 +80192,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HMY",
@@ -80211,7 +80202,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 8828632064.0,
+          "marketCap": 9361673216.0,
           "sharesOutstanding": 627033514.0,
           "category": null,
           "fundFamily": null,
@@ -80667,7 +80658,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HTH",
           "quoteType": "EQUITY",
@@ -81176,6 +81167,15 @@
       "directory_symbol": "HYTR",
       "symbol": "HYTR",
       "name": "Counterpoint High Yield Trend ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "HYUG",
+      "symbol": "HYUG",
+      "name": "Leverage Shares Hyundai Group ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -83220,7 +83220,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "INUV",
           "quoteType": "EQUITY",
@@ -84828,7 +84828,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "JBK",
           "quoteType": "EQUITY",
@@ -86318,7 +86318,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "KB",
@@ -86328,7 +86328,7 @@
           "sector": "Financial Services",
           "industry": "Banks - Regional",
           "fullTimeEmployees": null,
-          "marketCap": 39338598400.0,
+          "marketCap": 39515643904.0,
           "sharesOutstanding": 347146111.0,
           "category": null,
           "fundFamily": null,
@@ -86408,33 +86408,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "KCA.U",
-      "symbol": "KCA-U",
-      "name": "Kensington Capital Acquisition Corp. VI New Units, each consisting of one Class A Ordinary Share and three-quarters of one Class 2 Redeemable Warrant",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "KCAC.U",
-      "symbol": "KCAC-U",
-      "name": "Kensington Capital Acquisition Corp. VI Units, each consisting of one Class A ordinary share, one-quarter of one Class 1 redeemable warrant and three-quarters of one Class 2 redeemable warrant",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "KCAC.W",
-      "symbol": "KCAC-W",
-      "name": "Kensington Capital Acquisition Corp. VI Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
     },
     {
       "source": "otherlisted",
@@ -86991,7 +86964,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KMPR",
           "quoteType": "EQUITY",
@@ -87033,7 +87006,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KMX",
           "quoteType": "EQUITY",
@@ -87165,7 +87138,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KNX",
           "quoteType": "EQUITY",
@@ -87216,7 +87189,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KODK",
           "quoteType": "EQUITY",
@@ -87618,7 +87591,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KTN",
           "quoteType": "EQUITY",
@@ -88002,7 +87975,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LCII",
           "quoteType": "EQUITY",
@@ -88259,7 +88232,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "LEN-B",
@@ -88269,7 +88242,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Residential Construction",
           "fullTimeEmployees": 12532.0,
-          "marketCap": 18373036032.0,
+          "marketCap": 18618073088.0,
           "sharesOutstanding": 30024017.0,
           "category": null,
           "fundFamily": null,
@@ -90543,7 +90516,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MFA",
           "quoteType": "EQUITY",
@@ -91782,7 +91755,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MO",
           "quoteType": "EQUITY",
@@ -92850,7 +92823,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MTRN",
           "quoteType": "EQUITY",
@@ -93675,7 +93648,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NBR",
           "quoteType": "EQUITY",
@@ -94014,7 +93987,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NEM",
           "quoteType": "EQUITY",
@@ -95117,7 +95090,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NRP",
@@ -95127,8 +95100,8 @@
           "sector": "Energy",
           "industry": "Thermal Coal",
           "fullTimeEmployees": null,
-          "marketCap": 1580774144.0,
-          "sharesOutstanding": 13250412.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -95306,6 +95279,24 @@
       "included": false,
       "reason": "test_issue",
       "directory_reason": "test_issue"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "NTH",
+      "symbol": "NTH",
+      "name": "Nth Cycle Holdings, Inc. Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "NTH.W",
+      "symbol": "NTH-W",
+      "name": "Nth Cycle Holdings, Inc. Class 1 redeemable warrants, each exercisable for one Class A ordinary share at an exercise price of $11.50",
+      "included": false,
+      "reason": "warrant",
+      "directory_reason": "warrant"
     },
     {
       "source": "otherlisted",
@@ -95933,7 +95924,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NXB",
@@ -95943,7 +95934,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Auto & Truck Dealerships",
           "fullTimeEmployees": 40.0,
-          "marketCap": 30171476.0,
+          "marketCap": 27908614.0,
           "sharesOutstanding": 25142895.0,
           "category": null,
           "fundFamily": null,
@@ -97209,7 +97200,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "ORN",
           "quoteType": "EQUITY",
@@ -97484,7 +97475,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "OVV",
@@ -97494,7 +97485,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 1465.0,
-          "marketCap": 17170445312.0,
+          "marketCap": 16686770176.0,
           "sharesOutstanding": 268708063.0,
           "category": null,
           "fundFamily": null,
@@ -97643,7 +97634,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAC",
@@ -97653,7 +97644,7 @@
           "sector": "Industrials",
           "industry": "Airports & Air Services",
           "fullTimeEmployees": 3892.0,
-          "marketCap": 13900815360.0,
+          "marketCap": 13850833920.0,
           "sharesOutstanding": 51922658.0,
           "category": null,
           "fundFamily": null,
@@ -97766,7 +97757,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAM",
@@ -97776,7 +97767,7 @@
           "sector": "Industrials",
           "industry": "Conglomerates",
           "fullTimeEmployees": null,
-          "marketCap": 3396870912.0,
+          "marketCap": 3298776064.0,
           "sharesOutstanding": 53603771.0,
           "category": null,
           "fundFamily": null,
@@ -101426,7 +101417,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PYT",
@@ -103188,7 +103179,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "REX",
           "quoteType": "EQUITY",
@@ -105251,6 +105242,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "SAMU",
+      "symbol": "SAMU",
+      "name": "Leverage Shares Samsung Group ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "SAN",
       "symbol": "SAN",
       "name": "Banco Santander, S.A. Sponsored ADR (Spain)",
@@ -105290,7 +105290,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SAR",
@@ -105300,7 +105300,7 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 166021344.0,
+          "marketCap": 160886656.0,
           "sharesOutstanding": 15559638.0,
           "category": null,
           "fundFamily": null,
@@ -106665,7 +106665,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SFL",
           "quoteType": "EQUITY",
@@ -107225,15 +107225,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "SITC",
-      "symbol": "SITC",
-      "name": "SITE Centers Corp. Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "SITE",
       "symbol": "SITE",
       "name": "SiteOne Landscape Supply, Inc. Common Stock",
@@ -107426,6 +107417,15 @@
       "directory_symbol": "SKF",
       "symbol": "SKF",
       "name": "ProShares UltraShort Financials",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SKHH",
+      "symbol": "SKHH",
+      "name": "Leverage Shares SK Group ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -108587,7 +108587,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SOR",
@@ -108597,8 +108597,8 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 386197152.0,
-          "sharesOutstanding": 8230971.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -109701,7 +109701,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SRL",
           "quoteType": "EQUITY",
@@ -110220,7 +110220,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "STWD",
           "quoteType": "EQUITY",
@@ -110712,7 +110712,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "T",
           "quoteType": "EQUITY",
@@ -111554,7 +111554,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TEO",
@@ -111564,8 +111564,8 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17782.0,
-          "marketCap": 4738113536.0,
-          "sharesOutstanding": 125611604.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -111948,7 +111948,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "THG",
           "quoteType": "EQUITY",
@@ -112007,15 +112007,6 @@
       "directory_symbol": "THNQ",
       "symbol": "THNQ",
       "name": "ROBO Global Artificial Intelligence ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "THNR",
-      "symbol": "THNR",
-      "name": "Amplify Weight Loss Drug & Treatment ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -112439,7 +112430,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TLK",
@@ -112449,7 +112440,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17442.0,
-          "marketCap": 11077632000.0,
+          "marketCap": 11162314752.0,
           "sharesOutstanding": 979518173.0,
           "category": null,
           "fundFamily": null,
@@ -112770,7 +112761,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TNK",
           "quoteType": "EQUITY",
@@ -113775,7 +113766,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TSM",
           "quoteType": "EQUITY",
@@ -113925,7 +113916,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TT",
           "quoteType": "EQUITY",
@@ -114129,7 +114120,7 @@
         "reason": "profile_non_common_instrument",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TVE",
           "quoteType": "EQUITY",
@@ -114638,15 +114629,6 @@
       "directory_symbol": "UDEC",
       "symbol": "UDEC",
       "name": "Innovator U.S. Equity Ultra Buffer ETF - December",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "UDI",
-      "symbol": "UDI",
-      "name": "USCF Dividend Income Fund",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -116007,7 +115989,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "V",
           "quoteType": "EQUITY",
@@ -116435,7 +116417,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-03T10:16:08.298903+00:00",
+        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
         "cached": false,
         "evidence": {
           "symbol": "VET",
@@ -116445,7 +116427,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 636.0,
-          "marketCap": 1680540032.0,
+          "marketCap": 1632091904.0,
           "sharesOutstanding": 151400000.0,
           "category": null,
           "fundFamily": null,
@@ -116928,7 +116910,7 @@
         "reason": "profile_fund",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VLT",
           "quoteType": "EQUITY",
@@ -121380,7 +121362,7 @@
         "reason": "profile_supported_equity",
         "status": "ok",
         "fetched_at": "2026-12-03T10:16:08.298903+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "YUM",
           "quoteType": "EQUITY",
@@ -121975,6 +121957,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5539,
+  "scan_requested_count": 5538,
   "test_mode": false
 }

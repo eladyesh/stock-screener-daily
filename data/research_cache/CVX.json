@@ -1,10 +1,13 @@
 {
   "schema_version": 1,
   "ticker": "CVX",
-  "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
   "metrics": {
     "revenue_yoy_change": 35.433577612157194,
     "revenue_qoq_change": -2.9196863048557287,
+    "eps_yoy_change": 178.02197802197801,
+    "eps_qoq_change": -17.18494271685762,
+    "latest_eps": 5.06,
     "gross_margin": 34.38386191884973,
     "operating_margin": 17.45175283964621,
     "net_margin": 15.212226190658676,
@@ -25,284 +28,302 @@
     "net_debt": 20730000000.0,
     "net_debt_to_ebitda": 0.3211712758540553,
     "debt_to_assets": 10.04655677589833,
-    "market_cap": 420826873856.0,
-    "enterprise_value": 447206883328.0,
-    "forward_pe": 13.08543,
-    "trailing_pe": 15.719387,
-    "ev_ebitda": 7.698,
-    "fcf_yield": 8.096916360826224,
-    "eps_fy0": 18.31743,
-    "revenue_fy0": 250240324590.0,
+    "market_cap": 413704814592.0,
+    "enterprise_value": 440689688576.0,
+    "forward_pe": 12.804833,
+    "trailing_pe": 15.81059,
+    "ev_ebitda": 7.586,
+    "fcf_yield": 8.236307337540689,
+    "eps_fy0": 18.34087,
+    "revenue_fy0": 250431376550.0,
     "analysts_fy0": 24.0,
-    "eps_fy1": 16.48169,
-    "revenue_fy1": 239326889300.0,
+    "eps_fy1": 16.48858,
+    "revenue_fy1": 238938359360.0,
     "analysts_fy1": 26.0,
-    "forward_eps_growth": -10.021820746687727,
-    "forward_revenue_growth": -4.361181719165708,
-    "eps_revision_30d": 3.6304018410115546,
-    "eps_revision_90d": 24.474568027665565,
+    "forward_eps_growth": -10.09924829083898,
+    "forward_revenue_growth": -4.589288031048843,
+    "eps_revision_30d": 1.2675191313213263,
+    "eps_revision_90d": 22.772682698729785,
     "eps_surprise_pct": 8.47390771089238,
-    "days_to_earnings": 57.0,
-    "forward_pe_historical_relative": 0.9835055344701537,
-    "ev_ebitda_historical_relative": 0.9632132132132133
+    "days_to_earnings": 56.0,
+    "forward_pe_historical_relative": 0.9635679645029122,
+    "ev_ebitda_historical_relative": 0.9676020408163266
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CVX/financials/",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CVX/financials/",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
+      "period": "2026-09-30"
+    },
+    "latest_eps": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CVX/financials/",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/financials/",
-      "retrieved_at": "2026-12-03T11:50:28.418602+00:00",
+      "retrieved_at": "2026-12-04T18:34:29.364904+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/analysis/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CVX/calendar/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": null
     },
     "forward_pe_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": [
         "2026-10-15",
-        "2026-12-02"
+        "2026-12-03"
       ]
     },
     "ev_ebitda_historical_relative": {
       "provider": "Derived from archived daily Yahoo observations",
       "url": "https://finance.yahoo.com/quote/CVX/key-statistics/",
-      "retrieved_at": "2026-12-03T11:50:12.132669+00:00",
+      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
       "period": [
         "2026-10-15",
-        "2026-12-02"
+        "2026-12-03"
       ]
     }
   },
@@ -323,51 +344,51 @@
   },
   "news": [
     {
-      "title": "Piper Sandler Adjusts Price Target on Chevron to $262 From $243",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-adjusts-price-target-110800500.html",
-      "published_at": "2026-12-03T11:08:00+00:00",
+      "title": "Chevron Stock And Oil Majors Facing A New Test From Shipping Risks",
+      "url": "https://finance.yahoo.com/energy/articles/chevron-stock-oil-majors-facing-171206812.html",
+      "published_at": "2026-12-04T17:12:06+00:00",
       "categories": []
     },
     {
-      "title": "CVX Stock Edges Higher Overnight: Chevron Announces Capex For 2027, Boosts Venezuela Spending",
-      "url": "https://finance.yahoo.com/energy/articles/cvx-stock-edges-higher-overnight-014352701.html",
-      "published_at": "2026-12-03T01:43:52+00:00",
+      "title": "No Single Person Will Ever Replace Warren Buffett",
+      "url": "https://finance.yahoo.com/m/62e8951a-10f8-3be2-ac9d-dfd02ced7d32/no-single-person-will-ever.html",
+      "published_at": "2026-12-04T16:11:00+00:00",
       "categories": []
     },
     {
-      "title": "Chevron Sets 2027 Capex Budget at $18.5 Billion to $19.5 Billion",
-      "url": "https://finance.yahoo.com/energy/articles/chevron-sets-2027-capex-budget-003044186.html",
-      "published_at": "2026-12-03T00:30:44+00:00",
+      "title": "XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility",
+      "url": "https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html",
+      "published_at": "2026-12-04T14:13:00+00:00",
       "categories": []
     },
     {
-      "title": "Chevron vs. ExxonMobil: Which Oil Giant's Stock Is a Better Buy for 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-vs-exxonmobil-oil-giants-232002393.html",
-      "published_at": "2026-12-02T23:20:02+00:00",
+      "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/eog-resources-looks-undervalued-investors-134200836.html",
+      "published_at": "2026-12-04T13:42:00+00:00",
       "categories": []
     },
     {
-      "title": "Chevron Keeps Shifting Capital to International Oil Fields in 2027",
-      "url": "https://finance.yahoo.com/m/5669bd6a-1a1a-3369-bc18-9d3020c060dc/chevron-keeps-shifting.html",
-      "published_at": "2026-12-02T23:05:09+00:00",
+      "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/chevron-stock-gains-39-4-124300794.html",
+      "published_at": "2026-12-04T12:43:00+00:00",
       "categories": []
     },
     {
-      "title": "Chevron Announces 2027 Capex Budget of $18.5 to $19.5 Billion",
-      "url": "https://finance.yahoo.com/energy/articles/chevron-announces-2027-capex-budget-230000187.html",
-      "published_at": "2026-12-02T23:00:00+00:00",
+      "title": "Stamper Oil & Gas Notes Chevron Spuds Nabba-1X Well Near Petroleum Exploration License 107",
+      "url": "https://finance.yahoo.com/energy/articles/stamper-oil-gas-notes-chevron-110236253.html",
+      "published_at": "2026-12-04T11:02:36+00:00",
       "categories": []
     },
     {
-      "title": "Remembering Warren Buffett: Four Decades of Cokes, Quips, and Unshakable Optimism",
-      "url": "https://finance.yahoo.com/m/62e8951a-10f8-3be2-ac9d-dfd02ced7d32/remembering-warren-buffett%3A.html",
-      "published_at": "2026-12-02T21:38:00+00:00",
+      "title": "23% Upside for Chevron? Piper Sandler Thinks So, and Here\u2019s How",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/23-upside-chevron-piper-sandler-104935409.html",
+      "published_at": "2026-12-04T10:49:35+00:00",
       "categories": []
     },
     {
-      "title": "$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/1-million-4-berkshire-dividend-151703451.html",
-      "published_at": "2026-12-02T15:17:03+00:00",
+      "title": "US oil majors move 2027 budgets abroad and back into frontier exploration",
+      "url": "https://finance.yahoo.com/energy/articles/us-oil-majors-move-2027-102124265.html",
+      "published_at": "2026-12-04T10:21:24+00:00",
       "categories": []
     }
   ],
@@ -410,13 +431,13 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-03T11:50:28.418602+00:00",
+    "fetch_date": "2026-12-04T18:34:29.364904+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 35.433577612157194,
     "revenue_qoq_change": -2.9196863048557287,
-    "eps_yoy_change": null,
-    "eps_qoq_change": null,
-    "latest_eps": null,
+    "eps_yoy_change": 178.02197802197801,
+    "eps_qoq_change": -17.18494271685762,
+    "latest_eps": 5.06,
     "gross_margin": 34.38386191884973,
     "operating_margin": 17.45175283964621,
     "net_margin": 15.212226190658676,
@@ -439,7 +460,13 @@
       "2026-06-30": 67199000000.0,
       "2026-09-30": 65237000000.0
     },
-    "quarterly_eps": {},
+    "quarterly_eps": {
+      "2025-09-30": 1.82,
+      "2025-12-31": 1.39,
+      "2026-03-31": 1.11,
+      "2026-06-30": 6.11,
+      "2026-09-30": 5.06
+    },
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -467,14 +494,14 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 41,
+      "prior_observations": 42,
       "required": 20,
-      "median": 13.304887
+      "median": 13.288977500000001
     },
     "ev_ebitda": {
-      "prior_observations": 40,
+      "prior_observations": 41,
       "required": 20,
-      "median": 7.992
+      "median": 7.84
     }
   }
 }
