@@ -1,7 +1,7 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-04T17:01:49.752781+00:00",
+  "fetched_at": "2026-12-05T17:14:57.220568+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
@@ -9,21 +9,21 @@
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7711
+      "rows": 7704
     }
   },
   "complete": true,
-  "included": 5538,
-  "excluded": 7776,
+  "included": 5536,
+  "excluded": 7771,
   "reason_counts": {
     "exchange_traded_fund": 5856,
-    "common_equity": 5499,
+    "common_equity": 5497,
     "unit": 311,
     "warrant": 445,
     "right": 139,
-    "preferred": 466,
-    "debt": 184,
-    "fund_by_name": 282,
+    "preferred": 461,
+    "debt": 185,
+    "fund_by_name": 281,
     "unspecified_depositary_security": 3,
     "profile_supported_equity": 39,
     "test_issue": 38,
@@ -9182,7 +9182,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CDZIP",
@@ -28913,7 +28913,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "MNSBP",
@@ -33211,7 +33211,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "OPRA",
       "symbol": "OPRA",
-      "name": "Opera Limited - American Depositary Shares",
+      "name": "Opera Limited - Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -48104,7 +48104,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "WAFDP",
@@ -52262,60 +52262,6 @@
       "directory_symbol": "AHRT$A",
       "symbol": "AHRT$A",
       "name": "AH Realty Trust, Inc. 6.75% Series A Cumulative Redeemable Perpetual Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT",
-      "symbol": "AHT",
-      "name": "Ashford Hospitality Trust Inc Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT$D",
-      "symbol": "AHT$D",
-      "name": "Ashford Hospitality Trust Inc 8.45% Series D Cumulative Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT$F",
-      "symbol": "AHT$F",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series F Cumulative Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT$G",
-      "symbol": "AHT$G",
-      "name": "Ashford Hospitality Trust Inc 7.375% Series G Cumulative Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT$H",
-      "symbol": "AHT$H",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series H Cumulative Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AHT$I",
-      "symbol": "AHT$I",
-      "name": "Ashford Hospitality Trust Inc 7.50% Series I Cumulative Preferred Stock",
       "included": false,
       "reason": "preferred",
       "directory_reason": "preferred"
@@ -60227,7 +60173,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "BVN",
@@ -60237,7 +60183,7 @@
           "sector": "Basic Materials",
           "industry": "Other Precious Metals & Mining",
           "fullTimeEmployees": null,
-          "marketCap": 5798520320.0,
+          "marketCap": 5762961920.0,
           "sharesOutstanding": 253715190.0,
           "category": null,
           "fundFamily": null,
@@ -62204,7 +62150,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CHT",
@@ -62214,7 +62160,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": null,
-          "marketCap": 38127849472.0,
+          "marketCap": 38174392320.0,
           "sharesOutstanding": 775744655.0,
           "category": null,
           "fundFamily": null,
@@ -66011,7 +65957,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "DDT",
@@ -74666,7 +74612,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "FNV",
@@ -74676,7 +74622,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 52199067648.0,
+          "marketCap": 51911622656.0,
           "sharesOutstanding": 192915469.0,
           "category": null,
           "fundFamily": null,
@@ -76049,7 +75995,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "GAU",
@@ -76059,7 +76005,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 583071104.0,
+          "marketCap": 576519744.0,
           "sharesOutstanding": 262054430.0,
           "category": null,
           "fundFamily": null,
@@ -79682,7 +79628,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HESM",
@@ -79692,7 +79638,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas Midstream",
           "fullTimeEmployees": null,
-          "marketCap": 6197721600.0,
+          "marketCap": 6205968896.0,
           "sharesOutstanding": 128350881.0,
           "category": null,
           "fundFamily": null,
@@ -80192,7 +80138,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HMY",
@@ -80202,7 +80148,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 9361673216.0,
+          "marketCap": 9330258944.0,
           "sharesOutstanding": 627033514.0,
           "category": null,
           "fundFamily": null,
@@ -85129,7 +85075,7 @@
       "source": "otherlisted",
       "directory_symbol": "JGH",
       "symbol": "JGH",
-      "name": "Nuveen Global High Income Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Global Credit Income Fund Common Shares of Beneficial Interest",
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
@@ -86318,7 +86264,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "KB",
@@ -86328,7 +86274,7 @@
           "sector": "Financial Services",
           "industry": "Banks - Regional",
           "fullTimeEmployees": null,
-          "marketCap": 39515643904.0,
+          "marketCap": 39421911040.0,
           "sharesOutstanding": 347146111.0,
           "category": null,
           "fundFamily": null,
@@ -88232,7 +88178,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "LEN-B",
@@ -88242,7 +88188,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Residential Construction",
           "fullTimeEmployees": 12532.0,
-          "marketCap": 18618073088.0,
+          "marketCap": 18408720384.0,
           "sharesOutstanding": 30024017.0,
           "category": null,
           "fundFamily": null,
@@ -93293,15 +93239,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "MYND",
-      "symbol": "MYND",
-      "name": "Mynd.ai, Inc. American Depositary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "MYO",
       "symbol": "MYO",
       "name": "Myomo Inc. Common Stock",
@@ -93385,7 +93322,7 @@
       "source": "otherlisted",
       "directory_symbol": "NAD",
       "symbol": "NAD",
-      "name": "Nuveen Quality Municipal Income Fund Common Stock",
+      "name": "Nuveen Municipal Income Fund Shares of Beneficial Interest",
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
@@ -93859,7 +93796,7 @@
       "source": "otherlisted",
       "directory_symbol": "NEA",
       "symbol": "NEA",
-      "name": "Nuveen AMT-Free Quality Municipal Income Fund Common Shares of Beneficial Interest Par Value $.01",
+      "name": "Nuveen AMT-Free Municipal Income Fund Common Shares of Beneficial Interest",
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
@@ -94621,7 +94558,7 @@
       "source": "otherlisted",
       "directory_symbol": "NMI",
       "symbol": "NMI",
-      "name": "Nuveen Municipal Income Fund, Inc. Common Stock",
+      "name": "Nuveen Municipal High Income Fund, Inc. Common Stock",
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
@@ -94900,10 +94837,10 @@
       "source": "otherlisted",
       "directory_symbol": "NPCT",
       "symbol": "NPCT",
-      "name": "Nuveen Core Plus Impact Fund Common Shares of Beneficial Interest",
+      "name": "Nuveen Credit and Impact Bond Fund Common Shares of Beneficial Interest",
       "included": false,
-      "reason": "fund_by_name",
-      "directory_reason": "fund_by_name"
+      "reason": "debt",
+      "directory_reason": "debt"
     },
     {
       "source": "otherlisted",
@@ -95090,7 +95027,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NRP",
@@ -95100,8 +95037,8 @@
           "sector": "Energy",
           "industry": "Thermal Coal",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 1568517504.0,
+          "sharesOutstanding": 13250412.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -95924,7 +95861,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NXB",
@@ -97475,7 +97412,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "OVV",
@@ -97485,7 +97422,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 1465.0,
-          "marketCap": 16686770176.0,
+          "marketCap": 16719015936.0,
           "sharesOutstanding": 268708063.0,
           "category": null,
           "fundFamily": null,
@@ -97634,7 +97571,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAC",
@@ -97644,7 +97581,7 @@
           "sector": "Industrials",
           "industry": "Airports & Air Services",
           "fullTimeEmployees": 3892.0,
-          "marketCap": 13850833920.0,
+          "marketCap": 13732424704.0,
           "sharesOutstanding": 51922658.0,
           "category": null,
           "fundFamily": null,
@@ -97757,7 +97694,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAM",
@@ -97767,7 +97704,7 @@
           "sector": "Industrials",
           "industry": "Conglomerates",
           "fullTimeEmployees": null,
-          "marketCap": 3298776064.0,
+          "marketCap": 3329866240.0,
           "sharesOutstanding": 53603771.0,
           "category": null,
           "fundFamily": null,
@@ -101417,7 +101354,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PYT",
@@ -105290,7 +105227,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SAR",
@@ -105300,7 +105237,7 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 160886656.0,
+          "marketCap": 158708304.0,
           "sharesOutstanding": 15559638.0,
           "category": null,
           "fundFamily": null,
@@ -108587,7 +108524,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SOR",
@@ -108597,8 +108534,8 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 381834752.0,
+          "sharesOutstanding": 8230971.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -111554,7 +111491,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TEO",
@@ -111564,8 +111501,8 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17782.0,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 4402138624.0,
+          "sharesOutstanding": 125611604.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -112430,7 +112367,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TLK",
@@ -112440,7 +112377,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17442.0,
-          "marketCap": 11162314752.0,
+          "marketCap": 11166253056.0,
           "sharesOutstanding": 979518173.0,
           "category": null,
           "fundFamily": null,
@@ -116417,7 +116354,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-04T17:01:22.092415+00:00",
+        "fetched_at": "2026-12-05T17:14:27.320146+00:00",
         "cached": false,
         "evidence": {
           "symbol": "VET",
@@ -116427,7 +116364,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 636.0,
-          "marketCap": 1632091904.0,
+          "marketCap": 1629064064.0,
           "sharesOutstanding": 151400000.0,
           "category": null,
           "fundFamily": null,
@@ -121957,6 +121894,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5538,
+  "scan_requested_count": 5536,
   "test_mode": false
 }

@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-27T18:13:27.178949+00:00",
+    "fetch_date": "2026-12-05T17:15:45.486206+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 10.270767046919405,
     "revenue_qoq_change": -1.2414261460101828,
-    "eps_yoy_change": 56.25,
-    "eps_qoq_change": 66.66666666666667,
-    "latest_eps": 0.25,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 31.376545502056086,
     "operating_margin": 7.921772496596113,
     "net_margin": 5.659116227255848,
     "inventory_yoy_change": 7.241523650062787,
     "inventory_qoq_change": 6.627822286962859,
-    "shares_yoy_change": -3.1212610498681514,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 105454000.0,
     "operating_cash_flow_ttm": 173217000.0,
     "revenue_ttm": 1424684000.0,
@@ -25,21 +25,13 @@
     "total_assets": 1123870000.0,
     "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30": null,
       "2025-09-30": 329693000.0,
       "2025-12-31": 341446000.0,
       "2026-03-31": 351558000.0,
       "2026-06-30": 368125000.0,
       "2026-09-30": 363555000.0
     },
-    "quarterly_eps": {
-      "2025-06-30": 0.08,
-      "2025-09-30": 0.16,
-      "2025-12-31": null,
-      "2026-03-31": 0.17,
-      "2026-06-30": 0.15,
-      "2026-09-30": 0.25
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -58,5 +50,5 @@
     "debt_to_assets": 50.37006059419684,
     "ticker": "ACEL"
   },
-  "fetched_at": "2026-11-27T18:13:27.182570"
+  "fetched_at": "2026-12-05T17:15:45.490079"
 }

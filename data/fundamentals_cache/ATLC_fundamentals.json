@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-28T17:02:16.379428+00:00",
+    "fetch_date": "2026-12-05T17:22:29.576349+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 115.51507278650668,
     "revenue_qoq_change": 25.36943744752309,
-    "eps_yoy_change": 302.4793388429752,
-    "eps_qoq_change": 94.8,
-    "latest_eps": 4.87,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": null,
     "operating_margin": null,
     "net_margin": 45.61306155251841,
     "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "shares_yoy_change": 0.13545194060953225,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 1082212000.0,
     "operating_cash_flow_ttm": 1082794000.0,
     "revenue_ttm": 644595000.0,
@@ -33,15 +33,7 @@
       "2026-06-30": 166740000.0,
       "2026-09-30": 209041000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": 1.51,
-      "2025-09-30": 1.21,
-      "2025-12-31": null,
-      "2026-03-31": 2.23,
-      "2026-06-30": 2.5,
-      "2026-09-30": 4.87
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {},
     "margin_change": null,
     "operating_margin_yoy_change": null,
@@ -51,5 +43,5 @@
     "debt_to_assets": 83.15952432516865,
     "ticker": "ATLC"
   },
-  "fetched_at": "2026-11-28T17:02:16.383036"
+  "fetched_at": "2026-12-05T17:22:29.579355"
 }
