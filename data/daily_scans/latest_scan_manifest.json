@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T18:48:26.541516+00:00",
-  "github_run_id": "47546621800",
+  "generated_at": "2026-12-06T18:44:33.304710+00:00",
+  "github_run_id": "47677521142",
   "github_run_attempt": "1",
-  "report_sha256": "9a6f87a2be371973aa2513a3c7a2ee142b60e4e4ab5a1f535eb94233133ec52b",
+  "report_sha256": "2a718e6c8eb4e6de3aedeeb4c6239cc2e6bbe8df2546f9c6007b1cfbdf0b6b30",
   "universe": 5536,
-  "analyzed": 2671,
+  "analyzed": 2670,
   "error_rate": 0.0,
   "buy_signals": 38,
-  "sell_signals": 755,
+  "sell_signals": 754,
   "price_dates": [
     "2026-12-04"
   ],
@@ -15,7 +15,7 @@
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-05T17:14:57.220568+00:00",
+    "fetched_at": "2026-12-06T17:11:13.491931+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
@@ -50,8 +50,8 @@
     "resolved_by_profile": 39,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 23,
-      "cache_hits": 64,
+      "calls": 0,
+      "cache_hits": 87,
       "deferred": 0,
       "provider_blocked": false
     },
@@ -61,25 +61,27 @@
   "research_enriched": 40,
   "research_rankings": {
     "weeks_to_months": [
-      "BILL",
       "VCEL",
+      "BILL",
       "PCTY",
-      "RAL",
       "DRH",
       "RGR",
-      "AMGN",
-      "AMRX",
+      "RAL",
       "NDAQ",
+      "AMGN",
+      "TBCH",
       "MAS"
     ],
     "months_to_18m": [
-      "ECO",
-      "LPG",
       "APA",
-      "CORT",
+      "EOG",
+      "LPG",
       "NUE",
-      "BILL",
+      "CORT",
+      "NDAQ",
       "DHT",
+      "ECO",
+      "ADI",
       "PCTY"
     ]
   },

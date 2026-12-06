@@ -1,14 +1,14 @@
 ================================================================================
 OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
-Scan Date: 2026-12-05
+Scan Date: 2026-12-06
 Signal policy: observed-risk-v2
-Generated: 2026-12-05 18:48:26
+Generated: 2026-12-06 18:44:33
 ================================================================================
 
 SCANNING STATISTICS
 --------------------------------------------------------------------------------
 Total Universe: 5,536 stocks
-Analyzed: 2,671 stocks
+Analyzed: 2,670 stocks
 Processing Time: 92.3 minutes
 Actual TPS: 1.00
 Latest price-bar dates across analyzed stocks: 2026-12-04 to 2026-12-04
@@ -19,7 +19,7 @@ Directory selection: 5,536 included, 7,771 excluded; policy common-equity-v3
 Type confirmation: 39 added via company profiles; 23 unresolved security types
 Universe audit: latest_universe_audit.json
 🟢 Buy Signals: 38
-🔴 Sell Signals: 755
+🔴 Sell Signals: 754
 
 
 ============================================================
@@ -34,11 +34,11 @@ BENCHMARK SUMMARY
   🟢 200 SMA: $732.42 (slope: 0.0317)
   🟢 Confidence: 85%
 
-Market Breadth (n=2671):
+Market Breadth (n=2670):
   🟡 Phase 1 (Base Building): 1161 stocks (43.5%)
-  🟢 Phase 2 (Uptrend): 693 stocks (25.9%)
+  🟢 Phase 2 (Uptrend): 693 stocks (26.0%)
   🟡 Phase 3 (Distribution): 19 stocks (0.7%)
-  🔴 Phase 4 (Downtrend): 798 stocks (29.9%)
+  🔴 Phase 4 (Downtrend): 797 stocks (29.9%)
   🔴 Breadth Quality: Fair
 
 🟡 Market Regime: TRANSITIONAL / Uncertain
@@ -55,114 +55,114 @@ Heuristic research evidence, not probability or expected return; not backtested
 Enriched: 40 | FMP calls: 0
 News/insider transactions are review context, not automatic buy points.
 
-weeks_to_months: BILL, VCEL, PCTY, RAL, DRH, RGR, AMGN, AMRX, NDAQ, MAS
+weeks_to_months: VCEL, BILL, PCTY, DRH, RGR, RAL, NDAQ, AMGN, TBCH, MAS
 
-months_to_18m: ECO, LPG, APA, CORT, NUE, BILL, DHT, PCTY
+months_to_18m: APA, EOG, LPG, NUE, CORT, NDAQ, DHT, ECO, ADI, PCTY
 
 VCEL | $63.04 | price date 2026-12-04 | phase 2
-  weeks_to_months: 79.0/100 | data coverage 92% | candidate
-  months_to_18m: 59.9/100 | data coverage 86% | watchlist
-  Components: technical 100/100 (100% covered); growth 59/100 (75% covered); quality 62/100 (75% covered); valuation 8/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 26.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:17.209773+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 17.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:17.209773+00:00
-  net_debt_to_ebitda: -1.64 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:17.209773+00:00
-  shares_yoy_change: N/A
-  forward_pe: 66.92 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 1.80 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 26.27 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 11.35 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 11.35 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 85.0/100 | data coverage 100% | candidate
+  months_to_18m: 70.8/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 84/100 (100% covered); quality 77/100 (100% covered); valuation 8/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 26.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:34.105508+00:00
+  eps_yoy_change: 170.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:34.105508+00:00
+  fcf_margin: 17.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:34.105508+00:00
+  net_debt_to_ebitda: -1.64 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:34.105508+00:00
+  shares_yoy_change: 2.03 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:34.105508+00:00
+  forward_pe: 66.92 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 1.80 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 26.27 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 11.35 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 11.35 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/VCEL/analysis/
   Source: https://finance.yahoo.com/quote/VCEL/calendar/
   Source: https://finance.yahoo.com/quote/VCEL/financials/
   Source: https://finance.yahoo.com/quote/VCEL/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 9 prior daily observations (20 required)
-  ev_ebitda history: 9 prior daily observations (20 required)
+  forward_pe history: 10 prior daily observations (20 required)
+  ev_ebitda history: 10 prior daily observations (20 required)
   News (2026-12-04T16:00:05+00:00): Vericel Corporation (VCEL) Is Up 6.69% in One Week: What You Should Know | https://finance.yahoo.com/markets/stocks/articles/vericel-corporation-vcel-6-69-160005195.html
   News (2026-12-03T14:48:00+00:00): ARGX's Empasiprubart Meets Goal in Phase III MMN Study, Stock Up | https://finance.yahoo.com/healthcare/articles/argxs-empasiprubart-meets-goal-phase-144800092.html
   News (2026-12-02T14:54:00+00:00): AbbVie's Ubrelvy Meets Phase III Goals in Menstrual Migraine Study | https://finance.yahoo.com/healthcare/articles/abbvies-ubrelvy-meets-phase-iii-145400997.html
   Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/VCEL/0001628280-26-070657_887359
 
 ADI | $350.09 | price date 2026-12-04 | phase 1
-  weeks_to_months: 55.5/100 | data coverage 92% | watchlist
-  months_to_18m: 60.0/100 | data coverage 86% | watchlist
-  Components: technical 40/100 (100% covered); growth 50/100 (75% covered); quality 70/100 (75% covered); valuation 70/100 (100% covered); revisions 64/100 (100% covered); catalysts 73/100 (100% covered)
-  revenue_yoy_change: 39.63 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:47:19.185132+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 35.57 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:47:19.185132+00:00
-  net_debt_to_ebitda: 0.97 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:47:19.185132+00:00
-  shares_yoy_change: N/A
-  forward_pe: 17.68 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 2.92 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 16.75 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.15 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 3.28 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 62.6/100 | data coverage 100% | watchlist
+  months_to_18m: 72.9/100 | data coverage 100% | candidate
+  Components: technical 40/100 (100% covered); growth 75/100 (100% covered); quality 92/100 (100% covered); valuation 70/100 (100% covered); revisions 64/100 (100% covered); catalysts 73/100 (100% covered)
+  revenue_yoy_change: 39.63 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:35.769234+00:00
+  eps_yoy_change: 163.46 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:35.769234+00:00
+  fcf_margin: 35.57 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:35.769234+00:00
+  net_debt_to_ebitda: 0.97 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:35.769234+00:00
+  shares_yoy_change: -1.59 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:35.769234+00:00
+  forward_pe: 17.68 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 2.92 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 16.75 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.15 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 3.28 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/ADI/analysis/
   Source: https://finance.yahoo.com/quote/ADI/calendar/
   Source: https://finance.yahoo.com/quote/ADI/financials/
   Source: https://finance.yahoo.com/quote/ADI/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 49 prior daily observations (20 required)
-  ev_ebitda history: 49 prior daily observations (20 required)
+  forward_pe history: 50 prior daily observations (20 required)
+  ev_ebitda history: 50 prior daily observations (20 required)
+  News (2026-12-06T04:12:07+00:00): Missed Out On Analog Devices' Run? Here Is What Holders Saw | https://finance.yahoo.com/markets/stocks/articles/missed-analog-devices-run-holders-041207111.html
+  News (2026-12-05T23:11:37+00:00): 3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน | https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-231137793.html
   News (2026-12-05T17:12:12+00:00): Analog Devices Sees Strong 2027 Demand, Record Cash Flow Despite Spending Surge | https://finance.yahoo.com/markets/stocks/articles/analog-devices-sees-strong-2027-171212363.html
-  News (2026-12-05T00:00:03+00:00): Texas Instruments vs. Analog Devices: One Chip Stock Has Already Erased the Sell-Off | https://finance.yahoo.com/markets/stocks/articles/texas-instruments-vs-analog-devices-000003018.html
-  News (2026-12-04T16:30:00+00:00): Energy Harvesting Systems Market Forecast to Grow from $0.73 Billion (2026) to $1.4 Billion by 2033, Profiling STMicroelectronics, Texas Instruments, Analog Devices, EnOcean & Other Key Players | https://finance.yahoo.com/energy/articles/energy-harvesting-systems-market-forecast-163000466.html
   Filing: 10-K | 2026-11-24 | https://finance.yahoo.com/sec-filing/ADI/0000006281-26-000089_6281
   Filing: 8-K | 2026-09-17 | https://finance.yahoo.com/sec-filing/ADI/0001193125-26-394361_6281
   Filing: 8-K | 2026-09-09 | https://finance.yahoo.com/sec-filing/ADI/0001193125-26-385938_6281
 
 FWONA | $106.80 | price date 2026-12-04 | phase 2
-  weeks_to_months: 51.5/100 | data coverage 92% | watchlist
-  months_to_18m: 46.3/100 | data coverage 86% | watchlist
-  Components: technical 91/100 (100% covered); growth 37/100 (75% covered); quality 49/100 (75% covered); valuation 35/100 (100% covered); revisions 17/100 (100% covered); catalysts 0/100 (100% covered)
-  revenue_yoy_change: 13.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:21.118847+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 21.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:21.118847+00:00
-  net_debt_to_ebitda: 2.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:21.118847+00:00
-  shares_yoy_change: N/A
-  forward_pe: 46.21 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 17.99 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -4.42 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: -4.42 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 57.8/100 | data coverage 100% | watchlist
+  months_to_18m: 57.6/100 | data coverage 100% | watchlist
+  Components: technical 91/100 (100% covered); growth 62/100 (100% covered); quality 66/100 (100% covered); valuation 35/100 (100% covered); revisions 17/100 (100% covered); catalysts 0/100 (100% covered)
+  revenue_yoy_change: 13.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:37.199582+00:00
+  eps_yoy_change: 79.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:37.199582+00:00
+  fcf_margin: 21.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:37.199582+00:00
+  net_debt_to_ebitda: 2.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:37.199582+00:00
+  shares_yoy_change: 1.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:37.199582+00:00
+  forward_pe: 46.21 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 17.99 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -4.42 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: -4.42 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/FWONA/analysis/
   Source: https://finance.yahoo.com/quote/FWONA/calendar/
   Source: https://finance.yahoo.com/quote/FWONA/financials/
   Source: https://finance.yahoo.com/quote/FWONA/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=missing, filings=missing
-  forward_pe history: 3 prior daily observations (20 required)
-  ev_ebitda history: 3 prior daily observations (20 required)
+  forward_pe history: 4 prior daily observations (20 required)
+  ev_ebitda history: 4 prior daily observations (20 required)
+  News (2026-12-06T17:11:23+00:00): Formula One Group (FWON.K) Gains Ground, Is A 10% Discount Still Justified? | https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-171123744.html
+  News (2026-12-06T08:08:30+00:00): Is Formula One Group (FWON.K) Trading At A Premium To Cash Flow? | https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-080830848.html
   News (2026-11-24T14:01:47+00:00): Did Liberty Media's Industry Carry Its Stock? | https://finance.yahoo.com/markets/stocks/articles/did-liberty-medias-industry-carry-140147693.html
-  News (2026-11-22T16:07:45+00:00): Is Formula One Group (FWON.K) Undervalued As Its Shares Trade Below Analyst Targets? | https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-160745661.html
-  News (2026-11-22T07:06:34+00:00): Is Formula One Group (FWON.K) Expensive After Its 81% Five Year Gain? | https://finance.yahoo.com/markets/stocks/articles/formula-one-group-fwon-k-070634171.html
 
 APA | $45.36 | price date 2026-12-04 | phase 1
-  weeks_to_months: 76.8/100 | data coverage 92% | watchlist
-  months_to_18m: 67.5/100 | data coverage 86% | candidate
-  Components: technical 82/100 (100% covered); growth 25/100 (75% covered); quality 70/100 (75% covered); valuation 90/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 30.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:23.091978+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 22.03 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:23.091978+00:00
-  net_debt_to_ebitda: 0.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:23.091978+00:00
-  shares_yoy_change: N/A
-  forward_pe: 7.83 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 13.68 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -19.38 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 7.79 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 37.37 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 84.1/100 | data coverage 100% | watchlist
+  months_to_18m: 80.8/100 | data coverage 100% | candidate
+  Components: technical 82/100 (100% covered); growth 50/100 (100% covered); quality 93/100 (100% covered); valuation 90/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 30.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:38.995499+00:00
+  eps_yoy_change: 250.88 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:38.995499+00:00
+  fcf_margin: 22.03 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:38.995499+00:00
+  net_debt_to_ebitda: 0.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:38.995499+00:00
+  shares_yoy_change: -2.23 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:38.995499+00:00
+  forward_pe: 7.74 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 13.68 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -19.38 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 7.79 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 37.37 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/APA/analysis/
   Source: https://finance.yahoo.com/quote/APA/calendar/
   Source: https://finance.yahoo.com/quote/APA/financials/
   Source: https://finance.yahoo.com/quote/APA/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 22 prior daily observations (20 required)
-  ev_ebitda history: 22 prior daily observations (20 required)
+  forward_pe history: 23 prior daily observations (20 required)
+  ev_ebitda history: 23 prior daily observations (20 required)
   News (2026-12-04T15:30:18+00:00): APA (APA) Up 4% Since Last Earnings Report: Can It Continue? | https://finance.yahoo.com/markets/stocks/articles/apa-apa-4-since-last-153018440.html
   News (2026-12-04T13:43:00+00:00): The Zacks Analyst Blog Highlights Northern Oil and Gas, APA and Magnolia Oil & Gas | https://finance.yahoo.com/energy/articles/zacks-analyst-blog-highlights-northern-134300584.html
   News (2026-12-04T06:26:00+00:00): Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud | https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-kohls-062600841.html
@@ -171,28 +171,29 @@ APA | $45.36 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-10-07 | https://finance.yahoo.com/sec-filing/APA/0001841666-26-000058_1841666
 
 SMA | $41.06 | price date 2026-12-04 | phase 2
-  weeks_to_months: 62.4/100 | data coverage 89% | candidate
-  months_to_18m: 36.0/100 | data coverage 79% | watchlist
-  Components: technical 96/100 (100% covered); growth 20/100 (75% covered); quality 27/100 (50% covered); valuation 0/100 (100% covered); revisions 85/100 (100% covered); catalysts 93/100 (100% covered)
+  weeks_to_months: 66.2/100 | data coverage 100% | candidate
+  months_to_18m: 42.2/100 | data coverage 100% | watchlist
+  Components: technical 96/100 (100% covered); growth 45/100 (100% covered); quality 27/100 (100% covered); valuation 0/100 (100% covered); revisions 85/100 (100% covered); catalysts 93/100 (100% covered)
+  Review: Share count increased more than 5% YoY
   Review: Net debt exceeds 4x EBITDA
-  revenue_yoy_change: 16.12 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:24.926780+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 29.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:24.926780+00:00
-  net_debt_to_ebitda: 6.57 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:24.926780+00:00
-  shares_yoy_change: N/A
-  forward_pe: 66.55 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.95 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -4.23 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 2.04 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 14.33 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 16.12 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:40.766899+00:00
+  eps_yoy_change: 77.78 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:40.766899+00:00
+  fcf_margin: 29.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:40.766899+00:00
+  net_debt_to_ebitda: 6.57 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:40.766899+00:00
+  shares_yoy_change: 127.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:40.766899+00:00
+  forward_pe: 66.55 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.95 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -4.23 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 2.04 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 14.33 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/SMA/analysis/
   Source: https://finance.yahoo.com/quote/SMA/calendar/
   Source: https://finance.yahoo.com/quote/SMA/financials/
   Source: https://finance.yahoo.com/quote/SMA/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 2 prior daily observations (20 required)
-  ev_ebitda history: 2 prior daily observations (20 required)
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
   News (2026-12-01T00:06:00+00:00): SmartStop Completes Investment in Strategic Storage Canada | https://finance.yahoo.com/real-estate/articles/smartstop-completes-investment-strategic-storage-000600026.html
   News (2026-11-30T19:59:09+00:00): SmartStop Self Storage REIT Shares Fall After Scotiabank Downgrade | https://finance.yahoo.com/markets/stocks/articles/smartstop-self-storage-reit-shares-195909934.html
   News (2026-11-30T12:10:55+00:00): Scotiabank Downgrades SmartStop Self Storage REIT to Sector Underperform From Sector Perform, $38 Price Target | https://finance.yahoo.com/markets/stocks/articles/scotiabank-downgrades-smartstop-self-storage-121055789.html
@@ -201,27 +202,27 @@ SMA | $41.06 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-11-12 | https://finance.yahoo.com/sec-filing/SMA/0001193125-26-458612_1585389
 
 BP | $44.23 | price date 2026-12-04 | phase 1
-  weeks_to_months: 64.6/100 | data coverage 92% | watchlist
-  months_to_18m: 55.1/100 | data coverage 86% | watchlist
-  Components: technical 60/100 (100% covered); growth 25/100 (75% covered); quality 44/100 (75% covered); valuation 83/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 41.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:26.633223+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 9.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:26.633223+00:00
-  net_debt_to_ebitda: 0.59 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:26.633223+00:00
-  shares_yoy_change: N/A
-  forward_pe: 7.14 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 20.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -30.66 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 6.21 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 30.37 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 66.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 71.2/100 | data coverage 100% | watchlist
+  months_to_18m: 67.2/100 | data coverage 100% | candidate
+  Components: technical 60/100 (100% covered); growth 50/100 (100% covered); quality 64/100 (100% covered); valuation 83/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 41.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:42.116646+00:00
+  eps_yoy_change: 305.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:42.116646+00:00
+  fcf_margin: 9.86 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:42.116646+00:00
+  net_debt_to_ebitda: 0.59 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:42.116646+00:00
+  shares_yoy_change: -0.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:42.116646+00:00
+  forward_pe: 7.14 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 20.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -30.66 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 6.21 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 30.37 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 65.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/BP/analysis/
   Source: https://finance.yahoo.com/quote/BP/calendar/
   Source: https://finance.yahoo.com/quote/BP/financials/
   Source: https://finance.yahoo.com/quote/BP/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 49 prior daily observations (20 required)
-  ev_ebitda history: 49 prior daily observations (20 required)
+  forward_pe history: 50 prior daily observations (20 required)
+  ev_ebitda history: 50 prior daily observations (20 required)
   News (2026-12-05T14:17:43+00:00): Want $3,700 In Passive Income? Invest $25,000 In Each of These 4 Global Oil Stocks | https://finance.yahoo.com/markets/commodities/articles/want-3-700-passive-income-141743523.html
   News (2026-12-04T21:57:00+00:00): Energy & Utilities Roundup: Market Talk | https://finance.yahoo.com/m/f00bbffe-4cd8-340d-99c6-73813daa0349/energy-%26-utilities-roundup%3A.html
   News (2026-12-04T17:12:06+00:00): Chevron Stock And Oil Majors Facing A New Test From Shipping Risks | https://finance.yahoo.com/energy/articles/chevron-stock-oil-majors-facing-171206812.html
@@ -230,84 +231,85 @@ BP | $44.23 | price date 2026-12-04 | phase 1
   Filing: 6-K | 2026-11-25 | https://finance.yahoo.com/sec-filing/BP/0001193125-26-477390_313807
 
 LYV | $191.65 | price date 2026-12-04 | phase 2
-  weeks_to_months: 51.0/100 | data coverage 89% | watchlist
-  months_to_18m: 35.9/100 | data coverage 80% | watchlist
-  Components: technical 76/100 (100% covered); growth 25/100 (50% covered); quality 30/100 (75% covered); valuation 25/100 (100% covered); revisions 44/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 18.89 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:28.276547+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 3.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:28.276547+00:00
-  net_debt_to_ebitda: 2.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:28.276547+00:00
-  shares_yoy_change: N/A
-  forward_pe: 101.76 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 1.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 55.0/100 | data coverage 96% | watchlist
+  months_to_18m: 42.6/100 | data coverage 94% | watchlist
+  Components: technical 76/100 (100% covered); growth 50/100 (75% covered); quality 31/100 (100% covered); valuation 25/100 (100% covered); revisions 44/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 18.89 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:43.600066+00:00
+  eps_yoy_change: 131.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:43.600066+00:00
+  fcf_margin: 3.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:43.600066+00:00
+  net_debt_to_ebitda: 2.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:43.600066+00:00
+  shares_yoy_change: 9.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:43.600066+00:00
+  forward_pe: 101.76 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 1.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
   forward_eps_growth: N/A
-  eps_revision_30d: -1.00 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: -0.25 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 75.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  eps_revision_30d: -1.00 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: -0.25 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/LYV/analysis/
   Source: https://finance.yahoo.com/quote/LYV/calendar/
   Source: https://finance.yahoo.com/quote/LYV/financials/
   Source: https://finance.yahoo.com/quote/LYV/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 2 prior daily observations (20 required)
-  ev_ebitda history: 2 prior daily observations (20 required)
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
+  News (2026-12-06T08:07:38+00:00): Live Nation Entertainment (LYV) Stock Looks Fully Priced As Its 125% Run Continues | https://finance.yahoo.com/markets/stocks/articles/live-nation-entertainment-lyv-stock-080738273.html
   News (2026-12-04T13:51:26+00:00): Has Buying Live Nation Stock At A High Paid Off? | https://finance.yahoo.com/markets/stocks/articles/buying-live-nation-stock-high-135126333.html
   News (2026-12-03T11:45:08+00:00): Americans Are Still Splurging on Concerts—Lifting Live Nation to $189 | https://finance.yahoo.com/markets/stocks/articles/americans-still-splurging-concerts-lifting-114508156.html
-  News (2026-12-01T17:34:26+00:00): Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones | https://finance.yahoo.com/m/35a977f5-2a9f-35ce-9a87-1352c718a61d/dow-jones-leader-home-depot%2C.html
   Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/LYV/0001335258-26-000053_1335258
   Filing: 8-K | 2026-10-16 | https://finance.yahoo.com/sec-filing/LYV/0001335258-26-000048_1335258
   Filing: 8-K | 2026-10-09 | https://finance.yahoo.com/sec-filing/LYV/0001335258-26-000046_1335258
 
 CNQ | $47.10 | price date 2026-12-04 | phase 1
-  weeks_to_months: 53.8/100 | data coverage 89% | watchlist
-  months_to_18m: 50.3/100 | data coverage 80% | watchlist
-  Components: technical 48/100 (100% covered); growth 25/100 (75% covered); quality 67/100 (75% covered); valuation 51/100 (67% covered); revisions 65/100 (100% covered); catalysts 100/100 (100% covered)
+  weeks_to_months: 60.8/100 | data coverage 97% | watchlist
+  months_to_18m: 62.9/100 | data coverage 93% | candidate
+  Components: technical 48/100 (100% covered); growth 50/100 (100% covered); quality 88/100 (100% covered); valuation 51/100 (67% covered); revisions 65/100 (100% covered); catalysts 100/100 (100% covered)
   Review: FCF yield omitted: quote/statement currency match unverified
-  revenue_yoy_change: 41.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:29.931308+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 23.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:29.931308+00:00
-  net_debt_to_ebitda: 0.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:29.931308+00:00
-  shares_yoy_change: N/A
-  forward_pe: 11.15 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 41.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:45.049133+00:00
+  eps_yoy_change: 400.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:45.049133+00:00
+  fcf_margin: 23.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:45.049133+00:00
+  net_debt_to_ebitda: 0.44 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:45.049133+00:00
+  shares_yoy_change: -1.05 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:45.049133+00:00
+  forward_pe: 11.15 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   fcf_yield: N/A
-  forward_eps_growth: -13.51 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -1.91 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 11.37 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 89.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_eps_growth: -13.51 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -1.91 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 11.37 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 88.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/CNQ/analysis/
   Source: https://finance.yahoo.com/quote/CNQ/calendar/
   Source: https://finance.yahoo.com/quote/CNQ/financials/
   Source: https://finance.yahoo.com/quote/CNQ/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 49 prior daily observations (20 required)
-  ev_ebitda history: 49 prior daily observations (20 required)
+  forward_pe history: 50 prior daily observations (20 required)
+  ev_ebitda history: 50 prior daily observations (20 required)
+  News (2026-12-06T14:34:06+00:00): The Oil Sands Behind Your Gas Tank Up North: $90,000 Across These 3 Canadian Energy Stocks Pays More Than $2,500 a Year | https://finance.yahoo.com/energy/articles/oil-sands-behind-gas-tank-143406068.html
   News (2026-12-02T13:46:00+00:00): At 13.99 Million Barrels a Day, U.S. Crude Output Edged Up in September | https://finance.yahoo.com/news/13-99-million-barrels-day-134600008.html
   News (2026-12-02T12:18:00+00:00): Halliburton and Aramco Unveil Breakthrough Drilling Technology | https://finance.yahoo.com/energy/articles/halliburton-aramco-unveil-breakthrough-drilling-121800193.html
-  News (2026-12-01T12:31:00+00:00): Oil Slumps 21% in November: 3 Energy Dividend Stocks to Watch | https://finance.yahoo.com/energy/articles/oil-slumps-21-november-3-123100967.html
   Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/CNQ/0001017413-26-000052_1017413
 
 DRH | $15.04 | price date 2026-12-04 | phase 2
-  weeks_to_months: 71.8/100 | data coverage 89% | candidate
-  months_to_18m: 49.4/100 | data coverage 79% | watchlist
-  Components: technical 98/100 (100% covered); growth 7/100 (75% covered); quality 27/100 (50% covered); valuation 74/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 4.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:31.596538+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 14.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:31.596538+00:00
-  net_debt_to_ebitda: 3.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:31.596538+00:00
-  shares_yoy_change: N/A
-  forward_pe: 22.79 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 5.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -17.32 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 11.86 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 11.86 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 81.1/100 | data coverage 100% | candidate
+  months_to_18m: 66.8/100 | data coverage 100% | candidate
+  Components: technical 98/100 (100% covered); growth 32/100 (100% covered); quality 64/100 (100% covered); valuation 74/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 4.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:46.626791+00:00
+  eps_yoy_change: 60.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:46.626791+00:00
+  fcf_margin: 14.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:46.626791+00:00
+  net_debt_to_ebitda: 3.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:46.626791+00:00
+  shares_yoy_change: 0.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:46.626791+00:00
+  forward_pe: 22.79 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 5.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -17.32 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 11.86 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 11.86 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/DRH/analysis/
   Source: https://finance.yahoo.com/quote/DRH/calendar/
   Source: https://finance.yahoo.com/quote/DRH/financials/
   Source: https://finance.yahoo.com/quote/DRH/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-12-03T15:40:03+00:00): DRH or RHP: Which Is the Better Value Stock Right Now? | https://finance.yahoo.com/markets/stocks/articles/drh-rhp-better-value-stock-154003295.html
   News (2026-12-02T22:56:06+00:00): DiamondRock Hospitality Declares Q4 Dividend | https://finance.yahoo.com/markets/stocks/articles/diamondrock-hospitality-declares-q4-dividend-225606060.html
   News (2026-12-02T21:05:00+00:00): DIAMONDROCK HOSPITALITY DECLARES FOURTH QUARTER DIVIDEND | https://finance.yahoo.com/real-estate/articles/diamondrock-hospitality-declares-fourth-quarter-210500460.html
@@ -316,27 +318,27 @@ DRH | $15.04 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-10-08 | https://finance.yahoo.com/sec-filing/DRH/0001298946-26-000043_1298946
 
 CORT | $74.05 | price date 2026-12-04 | phase 1
-  weeks_to_months: 69.2/100 | data coverage 92% | watchlist
-  months_to_18m: 67.0/100 | data coverage 86% | candidate
-  Components: technical 50/100 (100% covered); growth 75/100 (75% covered); quality 71/100 (75% covered); valuation 47/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 63.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:33.158258+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 20.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:33.158258+00:00
-  net_debt_to_ebitda: -3.18 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:33.158258+00:00
-  shares_yoy_change: N/A
-  forward_pe: 14.86 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 2.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 116.98 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 18.72 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 13.19 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 75.0/100 | data coverage 100% | watchlist
+  months_to_18m: 77.3/100 | data coverage 100% | candidate
+  Components: technical 50/100 (100% covered); growth 100/100 (100% covered); quality 84/100 (100% covered); valuation 47/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 63.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:48.094647+00:00
+  eps_yoy_change: 531.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:48.094647+00:00
+  fcf_margin: 20.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:48.094647+00:00
+  net_debt_to_ebitda: -3.18 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:48.094647+00:00
+  shares_yoy_change: 3.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:48.094647+00:00
+  forward_pe: 14.86 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 2.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 116.98 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 18.72 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 13.19 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/CORT/analysis/
   Source: https://finance.yahoo.com/quote/CORT/calendar/
   Source: https://finance.yahoo.com/quote/CORT/financials/
   Source: https://finance.yahoo.com/quote/CORT/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 24 prior daily observations (20 required)
-  ev_ebitda history: 24 prior daily observations (20 required)
+  forward_pe history: 25 prior daily observations (20 required)
+  ev_ebitda history: 25 prior daily observations (20 required)
   News (2026-12-04T21:12:24+00:00): 3 Growth Stocks With Earnings Growth Up To 41% | https://finance.yahoo.com/markets/stocks/articles/3-growth-stocks-earnings-growth-211224784.html
   News (2026-12-04T09:41:57+00:00): Corcept Therapeutics Insider Sold Shares Worth $1,371,638, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/corcept-therapeutics-insider-sold-shares-094157950.html
   News (2026-12-04T09:40:48+00:00): Corcept Therapeutics Insider Sold Shares Worth $1,705,678, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/corcept-therapeutics-insider-sold-shares-094048333.html
@@ -344,81 +346,82 @@ CORT | $74.05 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-09-23 | https://finance.yahoo.com/sec-filing/CORT/0001193125-26-398561_1088856
 
 EXPO | $94.04 | price date 2026-12-04 | phase 2
-  weeks_to_months: 62.8/100 | data coverage 92% | candidate
-  months_to_18m: 54.7/100 | data coverage 86% | watchlist
-  Components: technical 100/100 (100% covered); growth 36/100 (75% covered); quality 66/100 (75% covered); valuation 43/100 (100% covered); revisions 25/100 (100% covered); catalysts 65/100 (100% covered)
-  revenue_yoy_change: 18.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:34.811378+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 21.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:34.811378+00:00
-  net_debt_to_ebitda: -0.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:34.811378+00:00
-  shares_yoy_change: N/A
-  forward_pe: 32.22 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.14 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 13.63 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -4.20 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: -1.45 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 61.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 68.3/100 | data coverage 100% | candidate
+  months_to_18m: 65.1/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 47/100 (100% covered); quality 91/100 (100% covered); valuation 43/100 (100% covered); revisions 25/100 (100% covered); catalysts 65/100 (100% covered)
+  revenue_yoy_change: 18.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:49.619266+00:00
+  eps_yoy_change: 16.36 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:49.619266+00:00
+  fcf_margin: 21.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:49.619266+00:00
+  net_debt_to_ebitda: -0.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:49.619266+00:00
+  shares_yoy_change: -5.39 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:49.619266+00:00
+  forward_pe: 32.22 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.14 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 13.63 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -4.20 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: -1.45 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/EXPO/analysis/
   Source: https://finance.yahoo.com/quote/EXPO/calendar/
   Source: https://finance.yahoo.com/quote/EXPO/financials/
   Source: https://finance.yahoo.com/quote/EXPO/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 7 prior daily observations (20 required)
-  ev_ebitda history: 7 prior daily observations (20 required)
+  forward_pe history: 8 prior daily observations (20 required)
+  ev_ebitda history: 8 prior daily observations (20 required)
   Filing: 10-Q | 2026-11-06 | https://finance.yahoo.com/sec-filing/EXPO/0001193125-26-451840_851520
   Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/EXPO/0001171843-26-006972_851520
 
 CVX | $212.31 | price date 2026-12-04 | phase 1
-  weeks_to_months: 65.6/100 | data coverage 92% | watchlist
-  months_to_18m: 57.7/100 | data coverage 86% | watchlist
-  Components: technical 70/100 (100% covered); growth 25/100 (75% covered); quality 57/100 (75% covered); valuation 78/100 (100% covered); revisions 82/100 (100% covered); catalysts 92/100 (100% covered)
-  revenue_yoy_change: 35.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:36.496284+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 15.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:36.496284+00:00
-  net_debt_to_ebitda: 0.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:36.496284+00:00
+  weeks_to_months: 69.3/100 | data coverage 96% | watchlist
+  months_to_18m: 63.9/100 | data coverage 92% | candidate
+  Components: technical 70/100 (100% covered); growth 50/100 (100% covered); quality 57/100 (75% covered); valuation 78/100 (100% covered); revisions 82/100 (100% covered); catalysts 92/100 (100% covered)
+  revenue_yoy_change: 35.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:51.278784+00:00
+  eps_yoy_change: 178.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:51.278784+00:00
+  fcf_margin: 15.09 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:51.278784+00:00
+  net_debt_to_ebitda: 0.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:51.278784+00:00
   shares_yoy_change: N/A
-  forward_pe: 12.88 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 8.23 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -10.27 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.37 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 22.89 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 55.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_pe: 12.82 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 8.23 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -10.27 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.37 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 22.89 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 54.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/CVX/analysis/
   Source: https://finance.yahoo.com/quote/CVX/calendar/
   Source: https://finance.yahoo.com/quote/CVX/financials/
   Source: https://finance.yahoo.com/quote/CVX/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 43 prior daily observations (20 required)
-  ev_ebitda history: 42 prior daily observations (20 required)
+  forward_pe history: 44 prior daily observations (20 required)
+  ev_ebitda history: 43 prior daily observations (20 required)
+  News (2026-12-06T10:22:17+00:00): 25% Upside for Chevron? Wells Fargo Thinks So, and Here’s How | https://finance.yahoo.com/markets/stocks/articles/25-upside-chevron-wells-fargo-102217820.html
+  News (2026-12-06T09:07:41+00:00): 3 Top Dividend Stocks With Yields Over 3% | https://finance.yahoo.com/markets/stocks/articles/3-top-dividend-stocks-yields-090741648.html
   News (2026-12-05T16:51:21+00:00): How Many Shares of Chevron, Exxon or National Fuel Gas Pay $1,000 a Month in Dividends? | https://finance.yahoo.com/markets/stocks/articles/many-shares-chevron-exxon-national-165121461.html
-  News (2026-12-05T11:51:02+00:00): 2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy? | https://finance.yahoo.com/energy/articles/2-oil-giants-2-different-115102225.html
-  News (2026-12-04T20:52:07+00:00): $1,283,000: What It Takes to Collect $6,950 a Month at a 6.5% Yield Without Selling a Share | https://finance.yahoo.com/markets/stocks/articles/1-283-000-takes-collect-205207938.html
   Filing: N-PX | 2026-11-13 | https://finance.yahoo.com/sec-filing/CVX/0000950142-26-003028_93410
   Filing: 10-Q | 2026-11-05 | https://finance.yahoo.com/sec-filing/CVX/0000093410-26-000200_93410
   Filing: 8-K | 2026-10-30 | https://finance.yahoo.com/sec-filing/CVX/0000093410-26-000196_93410
 
 AHR | $61.99 | price date 2026-12-04 | phase 2
-  weeks_to_months: 48.2/100 | data coverage 89% | watchlist
-  months_to_18m: 37.5/100 | data coverage 79% | watchlist
-  Components: technical 87/100 (100% covered); growth 69/100 (75% covered); quality 15/100 (50% covered); valuation 0/100 (100% covered); revisions 25/100 (100% covered); catalysts 0/100 (100% covered)
-  revenue_yoy_change: 29.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:38.275294+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 8.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:38.275294+00:00
-  net_debt_to_ebitda: 2.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:38.275294+00:00
-  shares_yoy_change: N/A
-  forward_pe: 68.88 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 1.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 43.89 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -9.09 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 0.00 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 48.2/100 | data coverage 100% | watchlist
+  months_to_18m: 37.5/100 | data coverage 100% | watchlist
+  Components: technical 87/100 (100% covered); growth 69/100 (100% covered); quality 15/100 (100% covered); valuation 0/100 (100% covered); revisions 25/100 (100% covered); catalysts 0/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 29.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:52.664353+00:00
+  eps_yoy_change: -57.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:52.664353+00:00
+  fcf_margin: 8.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:52.664353+00:00
+  net_debt_to_ebitda: 2.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:52.664353+00:00
+  shares_yoy_change: 28.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:52.664353+00:00
+  forward_pe: 68.88 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 1.54 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 43.89 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -9.09 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 0.00 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/AHR/analysis/
   Source: https://finance.yahoo.com/quote/AHR/calendar/
   Source: https://finance.yahoo.com/quote/AHR/financials/
   Source: https://finance.yahoo.com/quote/AHR/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 3 prior daily observations (20 required)
-  ev_ebitda history: 3 prior daily observations (20 required)
+  forward_pe history: 4 prior daily observations (20 required)
+  ev_ebitda history: 4 prior daily observations (20 required)
   News (2026-12-01T10:13:25+00:00): Truist Adjusts Price Target on American Healthcare REIT to $66 From $61, Maintains Buy Rating | https://finance.yahoo.com/healthcare/articles/truist-adjusts-price-target-american-101325515.html
   News (2026-11-30T12:52:08+00:00): William O'Neill Initiates Coverage on American Healthcare REIT With Buy Rating | https://finance.yahoo.com/healthcare/articles/william-o-apos-neill-initiates-125208896.html
   News (2026-11-26T11:12:13+00:00): 3 US Stocks Built To Handle Higher For Longer Interest Rates | https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-built-handle-111213555.html
@@ -427,27 +430,27 @@ AHR | $61.99 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-09-14 | https://finance.yahoo.com/sec-filing/AHR/0001193125-26-389802_1632970
 
 DHT | $22.00 | price date 2026-12-04 | phase 2
-  weeks_to_months: 77.2/100 | data coverage 92% | watchlist
-  months_to_18m: 62.2/100 | data coverage 86% | candidate
-  Components: technical 92/100 (100% covered); growth 25/100 (75% covered); quality 60/100 (75% covered); valuation 71/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 209.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:39.822790+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 9.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:39.822790+00:00
-  net_debt_to_ebitda: 0.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:39.822790+00:00
-  shares_yoy_change: N/A
-  forward_pe: 6.57 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 2.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -50.35 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 33.72 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 78.05 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 83.7/100 | data coverage 100% | watchlist
+  months_to_18m: 74.0/100 | data coverage 100% | candidate
+  Components: technical 92/100 (100% covered); growth 50/100 (100% covered); quality 78/100 (100% covered); valuation 71/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 209.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:54.264454+00:00
+  eps_yoy_change: 500.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:54.264454+00:00
+  fcf_margin: 9.40 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:54.264454+00:00
+  net_debt_to_ebitda: 0.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:54.264454+00:00
+  shares_yoy_change: 0.34 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:54.264454+00:00
+  forward_pe: 6.57 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 2.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -50.35 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 33.72 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 78.05 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 59.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/DHT/analysis/
   Source: https://finance.yahoo.com/quote/DHT/calendar/
   Source: https://finance.yahoo.com/quote/DHT/financials/
   Source: https://finance.yahoo.com/quote/DHT/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 49 prior daily observations (20 required)
-  ev_ebitda history: 49 prior daily observations (20 required)
+  forward_pe history: 50 prior daily observations (20 required)
+  ev_ebitda history: 50 prior daily observations (20 required)
   News (2026-12-04T15:27:00+00:00): Capital Link Shipping Sectors Webinar Series - December 2026 | https://finance.yahoo.com/energy/articles/capital-shipping-sectors-webinar-series-152700503.html
   News (2026-11-30T18:17:55+00:00): Nordic American Tankers Just Raised Its Dividend 23%. The Stock Yields Over 17% | https://finance.yahoo.com/markets/stocks/articles/nordic-american-tankers-just-raised-181755974.html
   News (2026-11-30T13:45:00+00:00): Steering Profits: How Supertankers Capitalize on Global Friction | https://finance.yahoo.com/energy/articles/steering-profits-supertankers-capitalize-global-134500284.html
@@ -455,54 +458,54 @@ DHT | $22.00 | price date 2026-12-04 | phase 2
   Filing: 6-K | 2026-10-13 | https://finance.yahoo.com/sec-filing/DHT/0000950157-26-001092_1331284
 
 RGR | $54.14 | price date 2026-12-04 | phase 2
-  weeks_to_months: 70.4/100 | data coverage 92% | candidate
-  months_to_18m: 54.9/100 | data coverage 86% | watchlist
-  Components: technical 100/100 (100% covered); growth 39/100 (75% covered); quality 40/100 (75% covered); valuation 58/100 (100% covered); revisions 63/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 16.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:41.429221+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 4.62 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:41.429221+00:00
-  net_debt_to_ebitda: -2.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:41.429221+00:00
-  shares_yoy_change: N/A
-  forward_pe: 26.28 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.19 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 33.77 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.73 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 1.73 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 77.1/100 | data coverage 100% | candidate
+  months_to_18m: 67.2/100 | data coverage 100% | candidate
+  Components: technical 100/100 (100% covered); growth 64/100 (100% covered); quality 61/100 (100% covered); valuation 58/100 (100% covered); revisions 63/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 16.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:55.765582+00:00
+  eps_yoy_change: 260.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:55.765582+00:00
+  fcf_margin: 4.62 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:55.765582+00:00
+  net_debt_to_ebitda: -2.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:55.765582+00:00
+  shares_yoy_change: -0.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:55.765582+00:00
+  forward_pe: 26.28 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.19 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 33.77 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.73 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 1.73 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/RGR/analysis/
   Source: https://finance.yahoo.com/quote/RGR/calendar/
   Source: https://finance.yahoo.com/quote/RGR/financials/
   Source: https://finance.yahoo.com/quote/RGR/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-11-25T17:22:00+00:00): FTC Imposes Strict Board Restrictions on Beretta’s 25% Stake in Rival Sturm Ruger | https://finance.yahoo.com/m/24ad28c8-050a-3057-8c29-93c30232ab3b/ftc-imposes-strict-board.html
   Filing: 8-K | 2026-11-06 | https://finance.yahoo.com/sec-filing/RGR/0001174947-26-000955_95029
   Filing: 10-Q | 2026-11-04 | https://finance.yahoo.com/sec-filing/RGR/0002077096-26-000304_95029
   Filing: SC TO-T/A | 2026-10-20 | https://finance.yahoo.com/sec-filing/RGR/0001193805-26-001383_95029
 
 DINO | $91.30 | price date 2026-12-04 | phase 1
-  weeks_to_months: 46.0/100 | data coverage 82% | watchlist
-  months_to_18m: 36.7/100 | data coverage 65% | insufficient_data
-  Components: technical 53/100 (100% covered); growth 25/100 (75% covered); quality 20/100 (25% covered); valuation 58/100 (67% covered); revisions 50/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 49.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:43.245897+00:00
-  eps_yoy_change: N/A
+  weeks_to_months: 53.6/100 | data coverage 89% | watchlist
+  months_to_18m: 50.6/100 | data coverage 78% | watchlist
+  Components: technical 53/100 (100% covered); growth 50/100 (100% covered); quality 45/100 (50% covered); valuation 59/100 (67% covered); revisions 50/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 49.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:57.183709+00:00
+  eps_yoy_change: 429.30 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:57.183709+00:00
   fcf_margin: N/A
   net_debt_to_ebitda: N/A
-  shares_yoy_change: N/A
-  forward_pe: 5.44 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  shares_yoy_change: -5.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:57.183709+00:00
+  forward_pe: 5.21 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   fcf_yield: N/A
-  forward_eps_growth: -30.51 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -5.63 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 75.14 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_eps_growth: -30.51 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -5.63 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 75.14 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/DINO/analysis/
   Source: https://finance.yahoo.com/quote/DINO/calendar/
   Source: https://finance.yahoo.com/quote/DINO/financials/
   Source: https://finance.yahoo.com/quote/DINO/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 28 prior daily observations (20 required)
-  ev_ebitda history: 28 prior daily observations (20 required)
+  forward_pe history: 29 prior daily observations (20 required)
+  ev_ebitda history: 29 prior daily observations (20 required)
   News (2026-12-05T14:19:58+00:00): HF Sinclair: A Beaten-Down Energy Stock With Growing Shareholder Returns | https://finance.yahoo.com/energy/articles/hf-sinclair-beaten-down-energy-141958106.html
   News (2026-12-04T15:17:48+00:00): Can HF Sinclair (DINO) Trade At A Premium On Cash Flow? | https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-dino-trade-premium-151748344.html
   News (2026-12-04T15:02:00+00:00): PSX: Midstream Strength and Tight Supply Support Business Outlook | https://finance.yahoo.com/energy/articles/psx-midstream-strength-tight-supply-150200769.html
@@ -512,27 +515,27 @@ DINO | $91.30 | price date 2026-12-04 | phase 1
   Filing: 8-K/A | 2026-11-16 | https://finance.yahoo.com/sec-filing/DINO/0001628280-26-074280_1915657
 
 TBCH | $15.73 | price date 2026-12-04 | phase 2
-  weeks_to_months: 62.9/100 | data coverage 92% | candidate
-  months_to_18m: 56.5/100 | data coverage 86% | watchlist
-  Components: technical 81/100 (100% covered); growth 38/100 (75% covered); quality 32/100 (75% covered); valuation 88/100 (100% covered); revisions 75/100 (100% covered); catalysts 0/100 (100% covered)
-  revenue_yoy_change: 5.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:45.013597+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 13.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:45.013597+00:00
-  net_debt_to_ebitda: 3.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:45.013597+00:00
-  shares_yoy_change: N/A
-  forward_pe: 15.22 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 14.45 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 53.09 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 3.33 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 3.33 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 96.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 70.4/100 | data coverage 100% | candidate
+  months_to_18m: 70.3/100 | data coverage 100% | candidate
+  Components: technical 81/100 (100% covered); growth 63/100 (100% covered); quality 57/100 (100% covered); valuation 88/100 (100% covered); revisions 75/100 (100% covered); catalysts 0/100 (100% covered)
+  revenue_yoy_change: 5.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:58.620664+00:00
+  eps_yoy_change: 200.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:58.620664+00:00
+  fcf_margin: 13.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:58.620664+00:00
+  net_debt_to_ebitda: 3.32 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:58.620664+00:00
+  shares_yoy_change: -10.83 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:58.620664+00:00
+  forward_pe: 15.22 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 14.45 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 53.09 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 3.33 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 3.33 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 95.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/TBCH/analysis/
   Source: https://finance.yahoo.com/quote/TBCH/calendar/
   Source: https://finance.yahoo.com/quote/TBCH/financials/
   Source: https://finance.yahoo.com/quote/TBCH/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-12-04T15:16:00+00:00): Is Corsair Worth Buying at a Sales Discount as Margin Risks Persist? | https://finance.yahoo.com/markets/stocks/articles/corsair-worth-buying-sales-discount-151600636.html
   News (2026-12-04T15:13:00+00:00): Corsair Gains 14% in a Week: Can Improving Earnings Extend the Rally? | https://finance.yahoo.com/markets/stocks/articles/corsair-gains-14-week-improving-151300059.html
   News (2026-12-01T07:33:00+00:00): Zacks Industry Outlook Highlights Logitech, LG Display, Turtle Beach and TransAct Technologies | https://finance.yahoo.com/markets/stocks/articles/zacks-industry-outlook-highlights-logitech-073300070.html
@@ -540,27 +543,27 @@ TBCH | $15.73 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/TBCH/0001193125-26-450064_1493761
 
 DK | $56.38 | price date 2026-12-04 | phase 1
-  weeks_to_months: 60.2/100 | data coverage 92% | watchlist
-  months_to_18m: 57.6/100 | data coverage 86% | watchlist
-  Components: technical 39/100 (100% covered); growth 25/100 (75% covered); quality 57/100 (75% covered); valuation 92/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 52.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:46.916699+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 8.74 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:46.916699+00:00
-  net_debt_to_ebitda: 0.91 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:46.916699+00:00
-  shares_yoy_change: N/A
-  forward_pe: 4.88 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 34.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -49.22 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 27.03 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 157.17 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 83.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 66.3/100 | data coverage 100% | watchlist
+  months_to_18m: 68.5/100 | data coverage 100% | candidate
+  Components: technical 39/100 (100% covered); growth 50/100 (100% covered); quality 72/100 (100% covered); valuation 92/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 52.13 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:00.283938+00:00
+  eps_yoy_change: 521.84 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:00.283938+00:00
+  fcf_margin: 8.74 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:00.283938+00:00
+  net_debt_to_ebitda: 0.91 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:00.283938+00:00
+  shares_yoy_change: 2.10 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:00.283938+00:00
+  forward_pe: 4.88 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 34.70 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -49.22 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 27.03 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 157.17 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/DK/analysis/
   Source: https://finance.yahoo.com/quote/DK/calendar/
   Source: https://finance.yahoo.com/quote/DK/financials/
   Source: https://finance.yahoo.com/quote/DK/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 22 prior daily observations (20 required)
-  ev_ebitda history: 22 prior daily observations (20 required)
+  forward_pe history: 23 prior daily observations (20 required)
+  ev_ebitda history: 23 prior daily observations (20 required)
   News (2026-12-02T13:30:00+00:00): Delek Plunges 20.1% in a Month: Is the Stock a Buy Now? | https://finance.yahoo.com/markets/stocks/articles/delek-plunges-20-1-month-133000557.html
   News (2026-12-02T12:18:00+00:00): Halliburton and Aramco Unveil Breakthrough Drilling Technology | https://finance.yahoo.com/energy/articles/halliburton-aramco-unveil-breakthrough-drilling-121800193.html
   News (2026-12-02T12:15:00+00:00): Transocean Completes Valaris Deal, Targets Financial Flexibility | https://finance.yahoo.com/energy/articles/transocean-completes-valaris-deal-targets-121500682.html
@@ -569,53 +572,54 @@ DK | $56.38 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/DK/0001628280-26-068279_1694426
 
 BILL | $61.99 | price date 2026-12-04 | phase 2
-  weeks_to_months: 79.0/100 | data coverage 92% | candidate
-  months_to_18m: 64.2/100 | data coverage 86% | candidate
-  Components: technical 100/100 (100% covered); growth 32/100 (75% covered); quality 59/100 (75% covered); valuation 72/100 (100% covered); revisions 91/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 12.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:48.527749+00:00
+  weeks_to_months: 82.2/100 | data coverage 96% | candidate
+  months_to_18m: 70.5/100 | data coverage 94% | candidate
+  Components: technical 100/100 (100% covered); growth 32/100 (75% covered); quality 80/100 (100% covered); valuation 72/100 (100% covered); revisions 91/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 12.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:01.665327+00:00
   eps_yoy_change: N/A
-  fcf_margin: 22.05 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:48.527749+00:00
-  net_debt_to_ebitda: 1.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:48.527749+00:00
-  shares_yoy_change: N/A
-  forward_pe: 13.35 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 6.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 13.14 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 6.78 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 6.43 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 61.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  fcf_margin: 22.05 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:01.665327+00:00
+  net_debt_to_ebitda: 1.47 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:01.665327+00:00
+  shares_yoy_change: -0.94 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:01.665327+00:00
+  forward_pe: 13.33 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 6.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 13.14 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 6.78 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 6.43 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/BILL/analysis/
   Source: https://finance.yahoo.com/quote/BILL/calendar/
   Source: https://finance.yahoo.com/quote/BILL/financials/
   Source: https://finance.yahoo.com/quote/BILL/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 1 prior daily observations (20 required)
-  ev_ebitda history: 1 prior daily observations (20 required)
+  forward_pe history: 2 prior daily observations (20 required)
+  ev_ebitda history: 2 prior daily observations (20 required)
   Filing: DEFA14A | 2026-11-23 | https://finance.yahoo.com/sec-filing/BILL/0001628280-26-075502_1786352
   Filing: DEFA14A | 2026-11-20 | https://finance.yahoo.com/sec-filing/BILL/0001193125-26-469398_1786352
   Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/BILL/0001628280-26-070994_1786352
 
 ECO | $80.22 | price date 2026-12-04 | phase 1
-  weeks_to_months: 81.1/100 | data coverage 92% | watchlist
-  months_to_18m: 67.7/100 | data coverage 86% | candidate
-  Components: technical 97/100 (100% covered); growth 25/100 (75% covered); quality 63/100 (75% covered); valuation 90/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 453.52 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:50.526296+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 15.49 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:50.526296+00:00
-  net_debt_to_ebitda: 0.78 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:50.526296+00:00
-  shares_yoy_change: N/A
-  forward_pe: 6.40 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 5.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -55.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 111.47 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 111.47 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 74.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 84.8/100 | data coverage 100% | watchlist
+  months_to_18m: 73.9/100 | data coverage 100% | candidate
+  Components: technical 97/100 (100% covered); growth 50/100 (100% covered); quality 63/100 (100% covered); valuation 90/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 453.52 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:03.112642+00:00
+  eps_yoy_change: 922.67 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:03.112642+00:00
+  fcf_margin: 15.49 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:03.112642+00:00
+  net_debt_to_ebitda: 0.78 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:03.112642+00:00
+  shares_yoy_change: 21.28 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:03.112642+00:00
+  forward_pe: 6.40 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 5.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -55.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 111.47 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 111.47 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 73.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/ECO/analysis/
   Source: https://finance.yahoo.com/quote/ECO/calendar/
   Source: https://finance.yahoo.com/quote/ECO/financials/
   Source: https://finance.yahoo.com/quote/ECO/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=missing, filings=ok
-  forward_pe history: 49 prior daily observations (20 required)
-  ev_ebitda history: 49 prior daily observations (20 required)
+  forward_pe history: 50 prior daily observations (20 required)
+  ev_ebitda history: 50 prior daily observations (20 required)
   News (2026-12-04T15:27:00+00:00): Capital Link Shipping Sectors Webinar Series - December 2026 | https://finance.yahoo.com/energy/articles/capital-shipping-sectors-webinar-series-152700503.html
   News (2026-12-02T16:45:02+00:00): 3 Reasons Why Growth Investors Shouldn't Overlook Okeanis Eco Tankers Corp. (ECO) | https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502564.html
   Filing: 6-K | 2026-11-20 | https://finance.yahoo.com/sec-filing/ECO/0001104659-26-130324_1964954
@@ -623,26 +627,26 @@ ECO | $80.22 | price date 2026-12-04 | phase 1
   Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/ECO/0001104659-26-123365_1964954
 
 VIA | $44.63 | price date 2026-12-04 | phase 2
-  weeks_to_months: 42.1/100 | data coverage 77% | watchlist
-  months_to_18m: 26.9/100 | data coverage 66% | insufficient_data
-  Components: technical 100/100 (100% covered); growth 48/100 (50% covered); quality 0/100 (50% covered); valuation 0/100 (67% covered); revisions 0/100 (100% covered); catalysts 0/100 (0% covered)
-  revenue_yoy_change: 30.89 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:52.215980+00:00
+  weeks_to_months: 44.3/100 | data coverage 80% | watchlist
+  months_to_18m: 31.2/100 | data coverage 73% | watchlist
+  Components: technical 100/100 (100% covered); growth 48/100 (50% covered); quality 14/100 (75% covered); valuation 0/100 (67% covered); revisions 0/100 (100% covered); catalysts 0/100 (0% covered)
+  revenue_yoy_change: 30.89 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:04.640454+00:00
   eps_yoy_change: N/A
-  fcf_margin: -10.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:52.215980+00:00
+  fcf_margin: -10.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:04.640454+00:00
   net_debt_to_ebitda: N/A
-  shares_yoy_change: N/A
-  forward_pe: 127.89 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: -1.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
+  shares_yoy_change: 2.62 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:04.640454+00:00
+  forward_pe: 127.89 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: -1.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
   forward_eps_growth: N/A
-  eps_revision_30d: -9.19 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: -18.81 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 83.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  eps_revision_30d: -9.19 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: -18.81 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/VIA/analysis/
   Source: https://finance.yahoo.com/quote/VIA/calendar/
   Source: https://finance.yahoo.com/quote/VIA/financials/
   Source: https://finance.yahoo.com/quote/VIA/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
   News (2026-12-03T23:06:53+00:00): Via Transportation stock falls after CFO Clara Fain announces departure | https://finance.yahoo.com/markets/stocks/articles/via-transportation-stock-falls-cfo-230653792.html
   News (2026-12-03T22:56:50+00:00): Via Transportation Names Alex Lavoie CFO as Clara Fain Leaves Role | https://finance.yahoo.com/markets/stocks/articles/via-transportation-names-alex-lavoie-225650849.html
   News (2026-12-03T22:30:00+00:00): Via Announces CFO Transition Plan | https://finance.yahoo.com/markets/stocks/articles/via-announces-cfo-transition-plan-223000782.html
@@ -650,55 +654,55 @@ VIA | $44.63 | price date 2026-12-04 | phase 2
   Filing: 10-Q | 2026-11-09 | https://finance.yahoo.com/sec-filing/VIA/0001603015-26-000034_1603015
 
 ELF | $123.65 | price date 2026-12-04 | phase 2
-  weeks_to_months: 74.7/100 | data coverage 92% | watchlist
-  months_to_18m: 56.8/100 | data coverage 86% | watchlist
-  Components: technical 92/100 (100% covered); growth 40/100 (75% covered); quality 40/100 (75% covered); valuation 55/100 (100% covered); revisions 99/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 51.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:53.804915+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 14.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:53.804915+00:00
-  net_debt_to_ebitda: 2.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:53.804915+00:00
-  shares_yoy_change: N/A
-  forward_pe: 29.47 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.77 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 7.52 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 6.02 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 9.66 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 81.1/100 | data coverage 100% | watchlist
+  months_to_18m: 68.4/100 | data coverage 100% | candidate
+  Components: technical 92/100 (100% covered); growth 65/100 (100% covered); quality 57/100 (100% covered); valuation 55/100 (100% covered); revisions 99/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 51.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:06.265818+00:00
+  eps_yoy_change: 900.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:06.265818+00:00
+  fcf_margin: 14.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:06.265818+00:00
+  net_debt_to_ebitda: 2.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:06.265818+00:00
+  shares_yoy_change: 0.83 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:06.265818+00:00
+  forward_pe: 29.49 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.77 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 7.52 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 6.02 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 9.66 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 59.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/ELF/analysis/
   Source: https://finance.yahoo.com/quote/ELF/calendar/
   Source: https://finance.yahoo.com/quote/ELF/financials/
   Source: https://finance.yahoo.com/quote/ELF/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 48 prior daily observations (20 required)
-  ev_ebitda history: 48 prior daily observations (20 required)
+  forward_pe history: 49 prior daily observations (20 required)
+  ev_ebitda history: 49 prior daily observations (20 required)
+  News (2026-12-05T21:54:15+00:00): CAVA vs. e.l.f. Beauty: Which Stock Is a Better Buy for 2027? | https://finance.yahoo.com/markets/stocks/articles/cava-vs-e-l-f-215415075.html
   News (2026-12-04T19:18:55+00:00): Dutch Bros vs. e.l.f. Beauty: Which Stock Is a Better Buy for 2027? | https://finance.yahoo.com/markets/stocks/articles/dutch-bros-vs-e-l-191855246.html
   News (2026-12-04T15:30:23+00:00): Why Is e.l.f. Beauty (ELF) Up 14% Since Last Earnings Report? | https://finance.yahoo.com/markets/stocks/articles/why-e-l-f-beauty-153023925.html
-  News (2026-12-02T19:57:02+00:00): I'd Put $1,000 Into Each of These 2 Consumer Stocks Before 2027 and Never Look Back | https://finance.yahoo.com/markets/stocks/articles/id-put-1-000-2-195702114.html
   Filing: 8-K | 2026-11-16 | https://finance.yahoo.com/sec-filing/ELF/0001600033-26-000052_1600033
   Filing: 8-K | 2026-11-04 | https://finance.yahoo.com/sec-filing/ELF/0001600033-26-000048_1600033
 
 NDAQ | $111.24 | price date 2026-12-04 | phase 2
-  weeks_to_months: 64.7/100 | data coverage 89% | candidate
-  months_to_18m: 56.7/100 | data coverage 79% | watchlist
-  Components: technical 88/100 (100% covered); growth 39/100 (75% covered); quality 46/100 (50% covered); valuation 73/100 (100% covered); revisions 54/100 (100% covered); catalysts 62/100 (100% covered)
-  revenue_yoy_change: 20.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:55.602415+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 24.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:55.602415+00:00
-  net_debt_to_ebitda: 2.33 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:55.602415+00:00
-  shares_yoy_change: N/A
-  forward_pe: 23.42 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 14.59 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 0.02 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 1.50 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 54.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 74.4/100 | data coverage 100% | candidate
+  months_to_18m: 75.3/100 | data coverage 100% | candidate
+  Components: technical 88/100 (100% covered); growth 55/100 (100% covered); quality 95/100 (100% covered); valuation 73/100 (100% covered); revisions 54/100 (100% covered); catalysts 62/100 (100% covered)
+  revenue_yoy_change: 20.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:07.674794+00:00
+  eps_yoy_change: 31.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:07.674794+00:00
+  fcf_margin: 24.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:07.674794+00:00
+  net_debt_to_ebitda: 2.33 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:07.674794+00:00
+  shares_yoy_change: -2.71 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:07.674794+00:00
+  forward_pe: 23.42 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 14.59 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 0.02 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 1.50 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 53.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/NDAQ/analysis/
   Source: https://finance.yahoo.com/quote/NDAQ/calendar/
   Source: https://finance.yahoo.com/quote/NDAQ/financials/
   Source: https://finance.yahoo.com/quote/NDAQ/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 2 prior daily observations (20 required)
-  ev_ebitda history: 2 prior daily observations (20 required)
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
   News (2026-12-04T17:23:56+00:00): Update: Nasdaq Charged $8 Million Civil Penalty by US SEC for Not Complying With Listing Rules for Microcap IPOs | https://finance.yahoo.com/markets/stocks/articles/nasdaq-charged-8-million-civil-172356017.html
   News (2026-12-04T17:00:00+00:00): 5 Stocks to Watch as Tokenized Securities Gain Market Momentum | https://finance.yahoo.com/markets/stocks/articles/5-stocks-watch-tokenized-securities-170000043.html
   News (2026-12-04T15:51:10+00:00): Dear Nasdaq Stock Fans, Mark Your Calendars for December 6 | https://finance.yahoo.com/markets/stocks/articles/dear-nasdaq-stock-fans-mark-155110318.html
@@ -707,27 +711,27 @@ NDAQ | $111.24 | price date 2026-12-04 | phase 2
   Filing: 10-Q | 2026-10-22 | https://finance.yahoo.com/sec-filing/NDAQ/0001120193-26-000020_1120193
 
 EOG | $149.91 | price date 2026-12-04 | phase 1
-  weeks_to_months: 62.2/100 | data coverage 82% | watchlist
-  months_to_18m: 45.0/100 | data coverage 65% | insufficient_data
-  Components: technical 70/100 (100% covered); growth 25/100 (75% covered); quality 25/100 (25% covered); valuation 54/100 (67% covered); revisions 100/100 (100% covered); catalysts 97/100 (100% covered)
-  revenue_yoy_change: 42.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:57.168443+00:00
-  eps_yoy_change: N/A
-  fcf_margin: N/A
-  net_debt_to_ebitda: N/A
-  shares_yoy_change: N/A
-  forward_pe: 8.81 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: N/A
-  forward_eps_growth: -9.58 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 6.65 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 17.43 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 80.4/100 | data coverage 100% | watchlist
+  months_to_18m: 80.1/100 | data coverage 100% | candidate
+  Components: technical 70/100 (100% covered); growth 50/100 (100% covered); quality 99/100 (100% covered); valuation 87/100 (100% covered); revisions 100/100 (100% covered); catalysts 97/100 (100% covered)
+  revenue_yoy_change: 42.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:09.065312+00:00
+  eps_yoy_change: 97.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:09.065312+00:00
+  fcf_margin: 25.38 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:09.065312+00:00
+  net_debt_to_ebitda: 0.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:09.065312+00:00
+  shares_yoy_change: -4.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:09.065312+00:00
+  forward_pe: 8.81 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 9.50 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -9.58 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 6.65 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 17.43 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 79.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/EOG/analysis/
   Source: https://finance.yahoo.com/quote/EOG/calendar/
   Source: https://finance.yahoo.com/quote/EOG/financials/
   Source: https://finance.yahoo.com/quote/EOG/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 35 prior daily observations (20 required)
-  ev_ebitda history: 35 prior daily observations (20 required)
+  forward_pe history: 36 prior daily observations (20 required)
+  ev_ebitda history: 36 prior daily observations (20 required)
   News (2026-12-05T13:13:19+00:00): Top 3 Energy Stocks To Watch In December 2026 | https://finance.yahoo.com/energy/articles/top-3-energy-stocks-watch-131319068.html
   News (2026-12-04T20:22:53+00:00): How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends? | https://finance.yahoo.com/markets/stocks/articles/many-shares-eog-resources-devon-202253796.html
   News (2026-12-04T14:13:00+00:00): XOM's Strong Balance Sheet Offers a Cushion Against Oil Volatility | https://finance.yahoo.com/energy/articles/xoms-strong-balance-sheet-offers-141300422.html
@@ -736,113 +740,113 @@ EOG | $149.91 | price date 2026-12-04 | phase 1
   Filing: SD | 2026-09-28 | https://finance.yahoo.com/sec-filing/EOG/0000821189-26-000187_821189
 
 LTH | $49.56 | price date 2026-12-04 | phase 2
-  weeks_to_months: 59.1/100 | data coverage 92% | watchlist
-  months_to_18m: 42.3/100 | data coverage 86% | watchlist
-  Components: technical 87/100 (100% covered); growth 37/100 (75% covered); quality 17/100 (75% covered); valuation 48/100 (100% covered); revisions 55/100 (100% covered); catalysts 100/100 (100% covered)
+  weeks_to_months: 62.6/100 | data coverage 100% | candidate
+  months_to_18m: 49.0/100 | data coverage 100% | watchlist
+  Components: technical 87/100 (100% covered); growth 44/100 (100% covered); quality 33/100 (100% covered); valuation 48/100 (100% covered); revisions 55/100 (100% covered); catalysts 100/100 (100% covered)
   Review: Net debt exceeds 4x EBITDA
-  revenue_yoy_change: 14.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:58.757264+00:00
-  eps_yoy_change: N/A
-  fcf_margin: -6.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:58.757264+00:00
-  net_debt_to_ebitda: 4.48 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:58.757264+00:00
-  shares_yoy_change: N/A
-  forward_pe: 24.04 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: -1.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 15.96 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 0.41 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 1.00 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 14.17 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:10.412219+00:00
+  eps_yoy_change: 2.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:10.412219+00:00
+  fcf_margin: -6.26 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:10.412219+00:00
+  net_debt_to_ebitda: 4.48 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:10.412219+00:00
+  shares_yoy_change: 1.35 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:10.412219+00:00
+  forward_pe: 24.04 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: -1.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 15.96 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 0.41 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 1.00 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 79.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/LTH/analysis/
   Source: https://finance.yahoo.com/quote/LTH/calendar/
   Source: https://finance.yahoo.com/quote/LTH/financials/
   Source: https://finance.yahoo.com/quote/LTH/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 1 prior daily observations (20 required)
-  ev_ebitda history: 1 prior daily observations (20 required)
+  forward_pe history: 2 prior daily observations (20 required)
+  ev_ebitda history: 2 prior daily observations (20 required)
   News (2026-12-04T22:59:00+00:00): Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600 | https://finance.yahoo.com/markets/stocks/articles/cheniere-energy-roivant-sciences-set-225900999.html
   News (2026-12-04T09:32:38+00:00): Life Time Group Holdings Insider Sold Shares Worth $38,468,357, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/life-time-group-holdings-insider-093238836.html
   News (2026-11-28T17:08:36+00:00): Learn Why The Bull Case For Life Time Group Holdings (LTH) Could Change Following Colorado Club Opening | https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-life-170836266.html
   Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/LTH/0001869198-26-000053_1869198
 
 FEIM | $61.44 | price date 2026-12-04 | phase 1
-  weeks_to_months: 59.8/100 | data coverage 82% | watchlist
-  months_to_18m: 54.3/100 | data coverage 81% | watchlist
-  Components: technical 66/100 (100% covered); growth 75/100 (75% covered); quality 48/100 (75% covered); valuation 31/100 (100% covered); revisions 50/100 (50% covered); catalysts 100/100 (100% covered)
-  Review: Earnings within 4 days (provider estimate; verify date)
-  revenue_yoy_change: 69.79 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:48:00.602842+00:00
-  eps_yoy_change: N/A
-  fcf_margin: -0.25 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:48:00.602842+00:00
-  net_debt_to_ebitda: -29.29 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:48:00.602842+00:00
-  shares_yoy_change: N/A
-  forward_pe: 32.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: -0.03 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 56.10 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 64.9/100 | data coverage 90% | watchlist
+  months_to_18m: 63.3/100 | data coverage 95% | candidate
+  Components: technical 66/100 (100% covered); growth 100/100 (100% covered); quality 57/100 (100% covered); valuation 31/100 (100% covered); revisions 50/100 (50% covered); catalysts 100/100 (100% covered)
+  Review: Earnings within 3 days (provider estimate; verify date)
+  Review: Share count increased more than 5% YoY
+  revenue_yoy_change: 69.79 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:44:11.824137+00:00
+  eps_yoy_change: 485.71 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:44:11.824137+00:00
+  fcf_margin: -0.25 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:44:11.824137+00:00
+  net_debt_to_ebitda: -29.29 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:44:11.824137+00:00
+  shares_yoy_change: 5.24 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:44:11.824137+00:00
+  forward_pe: 32.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: -0.03 | Yahoo Finance | period 2026-07-31 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 56.10 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
   eps_revision_30d: N/A
-  eps_revision_90d: 23.08 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 4.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  eps_revision_90d: 23.08 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 3.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/FEIM/analysis/
   Source: https://finance.yahoo.com/quote/FEIM/calendar/
   Source: https://finance.yahoo.com/quote/FEIM/financials/
   Source: https://finance.yahoo.com/quote/FEIM/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 45 prior daily observations (20 required)
-  ev_ebitda history: 45 prior daily observations (20 required)
+  forward_pe history: 46 prior daily observations (20 required)
+  ev_ebitda history: 46 prior daily observations (20 required)
   News (2026-12-02T21:30:00+00:00): Frequency Electronics Announces Second Quarter Fiscal 2027 Financial Results Conference Call: Wednesday, December 9, 2026, at 4:30 PM ET | https://finance.yahoo.com/markets/stocks/articles/frequency-electronics-announces-second-quarter-213000254.html
   Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-005208_39020
   Filing: 8-K | 2026-10-21 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004889_39020
   Filing: 8-K | 2026-10-08 | https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004648_39020
 
 PBA | $51.87 | price date 2026-12-04 | phase 2
-  weeks_to_months: 60.5/100 | data coverage 89% | candidate
-  months_to_18m: 47.4/100 | data coverage 80% | watchlist
-  Components: technical 79/100 (100% covered); growth 25/100 (75% covered); quality 59/100 (75% covered); valuation 27/100 (67% covered); revisions 63/100 (100% covered); catalysts 100/100 (100% covered)
+  weeks_to_months: 67.1/100 | data coverage 97% | candidate
+  months_to_18m: 59.5/100 | data coverage 93% | watchlist
+  Components: technical 79/100 (100% covered); growth 50/100 (100% covered); quality 78/100 (100% covered); valuation 27/100 (67% covered); revisions 63/100 (100% covered); catalysts 100/100 (100% covered)
   Review: FCF yield omitted: quote/statement currency match unverified
-  revenue_yoy_change: 21.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:02.395493+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 25.75 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:02.395493+00:00
-  net_debt_to_ebitda: 3.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:02.395493+00:00
-  shares_yoy_change: N/A
-  forward_pe: 22.86 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 21.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:13.249715+00:00
+  eps_yoy_change: 113.95 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:13.249715+00:00
+  fcf_margin: 25.75 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:13.249715+00:00
+  net_debt_to_ebitda: 3.16 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:13.249715+00:00
+  shares_yoy_change: 0.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:13.249715+00:00
+  forward_pe: 22.86 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   fcf_yield: N/A
-  forward_eps_growth: -4.05 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.86 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 1.65 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_eps_growth: -4.05 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.86 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 1.65 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/PBA/analysis/
   Source: https://finance.yahoo.com/quote/PBA/calendar/
   Source: https://finance.yahoo.com/quote/PBA/financials/
   Source: https://finance.yahoo.com/quote/PBA/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 2 prior daily observations (20 required)
-  ev_ebitda history: 2 prior daily observations (20 required)
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
   News (2026-12-02T17:04:37+00:00): Can You Retire on $500,000? At 6.5% It Pays $2,708 a Month. Here’s What That Covers and What It Doesn’t | https://finance.yahoo.com/markets/articles/retire-500-000-6-5-170437610.html
   News (2026-11-29T20:14:33+00:00): How a Retired Couple Can Get a Dividend Check Every Month of the Year From $600,000 | https://finance.yahoo.com/markets/stocks/articles/retired-couple-dividend-check-every-201433787.html
-  News (2026-11-21T18:22:00+00:00): The RMD Mistake That Turns a $1.31 Million IRA’s $6,408 Monthly Paycheck Into a Bigger Tax Bill | https://finance.yahoo.com/markets/options/articles/rmd-mistake-turns-1-31-182200696.html
   Filing: 6-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/PBA/0001546066-26-000081_1546066
   Filing: 6-K | 2026-10-06 | https://finance.yahoo.com/sec-filing/PBA/0001546066-26-000074_1546066
   Filing: 6-K | 2026-10-01 | https://finance.yahoo.com/sec-filing/PBA/0001546066-26-000070_1546066
 
 IMAX | $50.16 | price date 2026-12-04 | phase 1
-  weeks_to_months: 62.9/100 | data coverage 85% | watchlist
-  months_to_18m: 50.5/100 | data coverage 72% | watchlist
-  Components: technical 75/100 (100% covered); growth 28/100 (75% covered); quality 49/100 (50% covered); valuation 51/100 (67% covered); revisions 76/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 63.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:04.140934+00:00
-  eps_yoy_change: N/A
+  weeks_to_months: 68.2/100 | data coverage 93% | watchlist
+  months_to_18m: 60.0/100 | data coverage 86% | candidate
+  Components: technical 75/100 (100% covered); growth 53/100 (100% covered); quality 60/100 (75% covered); valuation 51/100 (67% covered); revisions 76/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 63.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:14.785743+00:00
+  eps_yoy_change: 429.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:14.785743+00:00
   fcf_margin: N/A
-  net_debt_to_ebitda: 0.24 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:04.140934+00:00
-  shares_yoy_change: N/A
-  forward_pe: 22.07 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  net_debt_to_ebitda: 0.24 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:14.785743+00:00
+  shares_yoy_change: 4.39 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:14.785743+00:00
+  forward_pe: 22.07 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   fcf_yield: N/A
-  forward_eps_growth: -33.24 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 0.27 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 9.71 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_eps_growth: -33.24 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 0.27 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 9.71 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/IMAX/analysis/
   Source: https://finance.yahoo.com/quote/IMAX/calendar/
   Source: https://finance.yahoo.com/quote/IMAX/financials/
   Source: https://finance.yahoo.com/quote/IMAX/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 4 prior daily observations (20 required)
-  ev_ebitda history: 4 prior daily observations (20 required)
+  forward_pe history: 5 prior daily observations (20 required)
+  ev_ebitda history: 5 prior daily observations (20 required)
   News (2026-12-03T13:40:04+00:00): Are Consumer Discretionary Stocks Lagging  Callaway Golf Company (CALY) This Year? | https://finance.yahoo.com/markets/stocks/articles/consumer-discretionary-stocks-lagging-callaway-134004286.html
   News (2026-11-30T19:43:30+00:00): AppLovin, Take-Two, Imax Named Top Media, Entertainment Stocks for 2027 by Wedbush | https://finance.yahoo.com/media-advertising/articles/applovin-two-imax-named-top-194330791.html
   News (2026-11-30T17:12:00+00:00): Is Cinemark Worth Buying as Valuation Discounts Meet Earnings Risk? | https://finance.yahoo.com/markets/stocks/articles/cinemark-worth-buying-valuation-discounts-171200311.html
@@ -853,52 +857,52 @@ RAL | $75.94 | price date 2026-12-04 | phase 2
   weeks_to_months: 75.2/100 | data coverage 89% | candidate
   months_to_18m: 55.5/100 | data coverage 79% | watchlist
   Components: technical 97/100 (100% covered); growth 37/100 (75% covered); quality 31/100 (50% covered); valuation 63/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 17.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:05.825805+00:00
+  revenue_yoy_change: 17.20 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:16.171037+00:00
   eps_yoy_change: N/A
-  fcf_margin: 13.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:05.825805+00:00
+  fcf_margin: 13.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:16.171037+00:00
   net_debt_to_ebitda: N/A
   shares_yoy_change: N/A
-  forward_pe: 20.70 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 16.64 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 8.56 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 10.88 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_pe: 20.70 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 16.64 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 8.56 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 10.88 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 81.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/RAL/analysis/
   Source: https://finance.yahoo.com/quote/RAL/calendar/
   Source: https://finance.yahoo.com/quote/RAL/financials/
   Source: https://finance.yahoo.com/quote/RAL/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-12-04T16:20:03+00:00): Earnings Estimates Rising for Ralliant (RAL): Will It Gain? | https://finance.yahoo.com/markets/stocks/articles/earnings-estimates-rising-ralliant-ral-162003873.html
   News (2026-12-04T15:43:00+00:00): ABM Stock Rallies 30% in 6 Months: Key Takeaways for Investors | https://finance.yahoo.com/markets/stocks/articles/abm-stock-rallies-30-6-154300337.html
   News (2026-12-02T12:28:00+00:00): FCN Stock Rises 36.5% in Three Months: Here's What You Should Know | https://finance.yahoo.com/markets/stocks/articles/fcn-stock-rises-36-5-122800279.html
   Filing: 10-Q | 2026-11-04 | https://finance.yahoo.com/sec-filing/RAL/0002041385-26-000072_2041385
 
 IMO | $122.70 | price date 2026-12-04 | phase 1
-  weeks_to_months: 55.5/100 | data coverage 89% | watchlist
-  months_to_18m: 49.1/100 | data coverage 80% | watchlist
-  Components: technical 42/100 (100% covered); growth 26/100 (75% covered); quality 55/100 (75% covered); valuation 49/100 (67% covered); revisions 100/100 (100% covered); catalysts 73/100 (100% covered)
+  weeks_to_months: 63.0/100 | data coverage 97% | watchlist
+  months_to_18m: 62.8/100 | data coverage 93% | candidate
+  Components: technical 42/100 (100% covered); growth 51/100 (100% covered); quality 80/100 (100% covered); valuation 48/100 (67% covered); revisions 100/100 (100% covered); catalysts 73/100 (100% covered)
   Review: FCF yield omitted: quote/statement currency match unverified
-  revenue_yoy_change: 39.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:07.561783+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 11.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:07.561783+00:00
-  net_debt_to_ebitda: 0.12 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:07.561783+00:00
-  shares_yoy_change: N/A
-  forward_pe: 10.95 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 39.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:17.509674+00:00
+  eps_yoy_change: 377.57 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:17.509674+00:00
+  fcf_margin: 11.46 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:17.509674+00:00
+  net_debt_to_ebitda: 0.12 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:17.509674+00:00
+  shares_yoy_change: -4.93 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:17.509674+00:00
+  forward_pe: 10.95 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   fcf_yield: N/A
-  forward_eps_growth: -5.92 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 7.24 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 40.68 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 55.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  forward_eps_growth: -5.92 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 7.24 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 40.68 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 54.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/IMO/analysis/
   Source: https://finance.yahoo.com/quote/IMO/calendar/
   Source: https://finance.yahoo.com/quote/IMO/financials/
   Source: https://finance.yahoo.com/quote/IMO/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 3 prior daily observations (20 required)
-  ev_ebitda history: 3 prior daily observations (20 required)
+  forward_pe history: 4 prior daily observations (20 required)
+  ev_ebitda history: 4 prior daily observations (20 required)
   News (2026-11-25T18:53:00+00:00): Kehewin Cree Nation Opposes Pathways Project: Human Safety Cannot Be an Afterthought | https://finance.yahoo.com/energy/articles/kehewin-cree-nation-opposes-pathways-185300838.html
   News (2026-11-25T18:16:25+00:00): Sector Update: Energy | https://finance.yahoo.com/energy/articles/sector-energy-181625095.html
   News (2026-11-25T12:17:23+00:00): Imperial Oil Names Jim Burgess Finance Chief | https://finance.yahoo.com/markets/stocks/articles/imperial-oil-names-jim-burgess-121723003.html
@@ -907,56 +911,56 @@ IMO | $122.70 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-10-30 | https://finance.yahoo.com/sec-filing/IMO/0000049938-26-000049_49938
 
 AMGN | $485.35 | price date 2026-12-04 | phase 2
-  weeks_to_months: 67.2/100 | data coverage 92% | candidate
-  months_to_18m: 56.1/100 | data coverage 86% | watchlist
-  Components: technical 88/100 (100% covered); growth 17/100 (75% covered); quality 63/100 (75% covered); valuation 66/100 (100% covered); revisions 64/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 8.45 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:09.259300+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 24.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:09.259300+00:00
-  net_debt_to_ebitda: 2.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:09.259300+00:00
-  shares_yoy_change: N/A
-  forward_pe: 19.28 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 3.65 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 6.88 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.26 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 3.14 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 59.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 71.8/100 | data coverage 100% | candidate
+  months_to_18m: 64.6/100 | data coverage 100% | candidate
+  Components: technical 88/100 (100% covered); growth 30/100 (100% covered); quality 81/100 (100% covered); valuation 66/100 (100% covered); revisions 64/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 8.45 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:19.160762+00:00
+  eps_yoy_change: 19.39 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:19.160762+00:00
+  fcf_margin: 24.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:19.160762+00:00
+  net_debt_to_ebitda: 2.25 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:19.160762+00:00
+  shares_yoy_change: 0.74 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:19.160762+00:00
+  forward_pe: 19.28 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 3.65 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 6.88 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.26 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 3.14 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 58.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/AMGN/analysis/
   Source: https://finance.yahoo.com/quote/AMGN/calendar/
   Source: https://finance.yahoo.com/quote/AMGN/financials/
   Source: https://finance.yahoo.com/quote/AMGN/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 5 prior daily observations (20 required)
-  ev_ebitda history: 5 prior daily observations (20 required)
+  forward_pe history: 6 prior daily observations (20 required)
+  ev_ebitda history: 6 prior daily observations (20 required)
+  News (2026-12-05T18:50:32+00:00): How Many Shares of Gilead Sciences, Merck or Amgen Pay $1,000 a Month in Dividends? | https://finance.yahoo.com/markets/stocks/articles/many-shares-gilead-sciences-merck-185032777.html
   News (2026-12-05T12:57:18+00:00): 5 Most Popular GLP-1 and Weight Loss Drug Stocks Among Hedge Funds Heading Into 2027 | https://finance.yahoo.com/healthcare/articles/5-most-popular-glp-1-125718684.html
   News (2026-12-05T01:44:47+00:00): 5 Worst Dow Jones Stocks to Buy Right Now | https://finance.yahoo.com/markets/stocks/articles/5-worst-dow-jones-stocks-014447727.html
-  News (2026-12-04T21:29:13+00:00): Stocks to Watch Recap: Nvidia, CoreWeave, Strategy | https://finance.yahoo.com/m/4edec85d-a7d9-37e1-b2de-f6a955f50897/stocks-to-watch-recap%3A.html
   Filing: 8-K | 2026-11-24 | https://finance.yahoo.com/sec-filing/AMGN/0001193125-26-475833_318154
   Filing: 10-Q | 2026-11-04 | https://finance.yahoo.com/sec-filing/AMGN/0000318154-26-000155_318154
   Filing: 8-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/AMGN/0000318154-26-000153_318154
 
 LPG | $46.42 | price date 2026-12-04 | phase 1
-  weeks_to_months: 72.1/100 | data coverage 92% | watchlist
-  months_to_18m: 67.6/100 | data coverage 86% | candidate
-  Components: technical 64/100 (100% covered); growth 25/100 (75% covered); quality 75/100 (75% covered); valuation 96/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 78.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:10.924767+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 38.61 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:10.924767+00:00
-  net_debt_to_ebitda: 0.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:10.924767+00:00
-  shares_yoy_change: N/A
-  forward_pe: 8.33 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 13.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -42.95 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 35.69 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 29.97 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 61.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 78.5/100 | data coverage 100% | watchlist
+  months_to_18m: 79.2/100 | data coverage 100% | candidate
+  Components: technical 64/100 (100% covered); growth 50/100 (100% covered); quality 93/100 (100% covered); valuation 96/100 (100% covered); revisions 100/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 78.41 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:20.750539+00:00
+  eps_yoy_change: 283.08 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:20.750539+00:00
+  fcf_margin: 38.61 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:20.750539+00:00
+  net_debt_to_ebitda: 0.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:20.750539+00:00
+  shares_yoy_change: 0.73 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:20.750539+00:00
+  forward_pe: 8.33 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 13.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -42.95 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 35.69 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 29.97 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/LPG/analysis/
   Source: https://finance.yahoo.com/quote/LPG/calendar/
   Source: https://finance.yahoo.com/quote/LPG/financials/
   Source: https://finance.yahoo.com/quote/LPG/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 23 prior daily observations (20 required)
-  ev_ebitda history: 23 prior daily observations (20 required)
+  forward_pe history: 24 prior daily observations (20 required)
+  ev_ebitda history: 24 prior daily observations (20 required)
   News (2026-12-04T15:27:00+00:00): Capital Link Shipping Sectors Webinar Series - December 2026 | https://finance.yahoo.com/energy/articles/capital-shipping-sectors-webinar-series-152700503.html
   News (2026-12-04T07:15:15+00:00): Dorian (LPG) Stock May Be Overvalued As Earnings Durability Faces Scrutiny | https://finance.yahoo.com/markets/stocks/articles/dorian-lpg-stock-may-overvalued-071515524.html
   Insider cash purchase label: HADJIPATERAS JOHN C | 2026-11-13 | value 961,460 | Yahoo transaction label; Form 4 not independently verified | https://finance.yahoo.com/quote/LPG/insider-transactions/
@@ -965,27 +969,27 @@ LPG | $46.42 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-09-14 | https://finance.yahoo.com/sec-filing/LPG/0001596993-26-000046_1596993
 
 PCTY | $186.60 | price date 2026-12-04 | phase 2
-  weeks_to_months: 75.3/100 | data coverage 92% | candidate
-  months_to_18m: 61.1/100 | data coverage 86% | candidate
-  Components: technical 98/100 (100% covered); growth 24/100 (75% covered); quality 63/100 (75% covered); valuation 67/100 (100% covered); revisions 81/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 10.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:12.683242+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 22.96 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:12.683242+00:00
-  net_debt_to_ebitda: -0.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:12.683242+00:00
-  shares_yoy_change: N/A
-  forward_pe: 18.47 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 4.30 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 8.93 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 3.96 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 4.33 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 61.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 81.2/100 | data coverage 100% | candidate
+  months_to_18m: 72.1/100 | data coverage 100% | candidate
+  Components: technical 98/100 (100% covered); growth 38/100 (100% covered); quality 88/100 (100% covered); valuation 67/100 (100% covered); revisions 81/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 10.66 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:22.118808+00:00
+  eps_yoy_change: 24.42 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:22.118808+00:00
+  fcf_margin: 22.96 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:22.118808+00:00
+  net_debt_to_ebitda: -0.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:22.118808+00:00
+  shares_yoy_change: -3.83 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:22.118808+00:00
+  forward_pe: 18.47 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 4.30 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 8.93 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 3.96 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 4.33 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/PCTY/analysis/
   Source: https://finance.yahoo.com/quote/PCTY/calendar/
   Source: https://finance.yahoo.com/quote/PCTY/financials/
   Source: https://finance.yahoo.com/quote/PCTY/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-12-05T13:11:21+00:00): What Paylocity Doubters Overlooked | https://finance.yahoo.com/markets/stocks/articles/paylocity-doubters-overlooked-131121652.html
   News (2026-12-04T21:21:56+00:00): Paylocity Holding Insider Sold Shares Worth $1,664,207, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/paylocity-holding-insider-sold-shares-212156473.html
   News (2026-12-02T21:26:05+00:00): Paylocity Holding Insider Sold Shares Worth $1,077,662, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/paylocity-holding-insider-sold-shares-212605977.html
@@ -994,55 +998,55 @@ PCTY | $186.60 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-11-05 | https://finance.yahoo.com/sec-filing/PCTY/0001591698-26-000152_1591698
 
 MPC | $376.21 | price date 2026-12-04 | phase 1
-  weeks_to_months: 58.9/100 | data coverage 92% | watchlist
-  months_to_18m: 55.8/100 | data coverage 86% | watchlist
-  Components: technical 71/100 (100% covered); growth 25/100 (75% covered); quality 50/100 (75% covered); valuation 94/100 (100% covered); revisions 50/100 (100% covered); catalysts 68/100 (100% covered)
-  revenue_yoy_change: 60.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:14.512908+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 11.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:14.512908+00:00
-  net_debt_to_ebitda: 0.82 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:14.512908+00:00
-  shares_yoy_change: N/A
-  forward_pe: 6.56 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 20.35 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -14.36 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -7.66 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 69.56 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 59.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 66.4/100 | data coverage 100% | watchlist
+  months_to_18m: 69.5/100 | data coverage 100% | candidate
+  Components: technical 71/100 (100% covered); growth 50/100 (100% covered); quality 75/100 (100% covered); valuation 94/100 (100% covered); revisions 50/100 (100% covered); catalysts 68/100 (100% covered)
+  revenue_yoy_change: 60.97 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:23.585637+00:00
+  eps_yoy_change: 489.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:23.585637+00:00
+  fcf_margin: 11.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:23.585637+00:00
+  net_debt_to_ebitda: 0.82 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:23.585637+00:00
+  shares_yoy_change: -7.89 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:23.585637+00:00
+  forward_pe: 6.56 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 20.35 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -14.36 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -7.66 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 69.56 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 58.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/MPC/analysis/
   Source: https://finance.yahoo.com/quote/MPC/calendar/
   Source: https://finance.yahoo.com/quote/MPC/financials/
   Source: https://finance.yahoo.com/quote/MPC/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 27 prior daily observations (20 required)
-  ev_ebitda history: 26 prior daily observations (20 required)
+  forward_pe history: 28 prior daily observations (20 required)
+  ev_ebitda history: 27 prior daily observations (20 required)
+  News (2026-12-06T10:30:02+00:00): Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026 | https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html
   News (2026-12-05T13:47:18+00:00): Energy Transfer Has Raised Its Distribution for 20 Straight Quarters. These 4 Pipeline Stocks Pay Big Yields | https://finance.yahoo.com/energy/articles/energy-transfer-raised-distribution-20-134718723.html
   News (2026-12-05T13:27:52+00:00): 5 Oversold Dividend Stocks To Buy for 2027 | https://finance.yahoo.com/markets/stocks/articles/5-oversold-dividend-stocks-buy-132752264.html
-  News (2026-12-04T21:17:17+00:00): This Is the Year's Top Stock -- and It's Not Even Close | https://finance.yahoo.com/markets/stocks/articles/years-top-stock-not-even-211717755.html
   Filing: 8-K | 2026-11-03 | https://finance.yahoo.com/sec-filing/MPC/0001510295-26-000069_1510295
   Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/MPC/0001510295-26-000063_1510295
 
 LH | $381.83 | price date 2026-12-04 | phase 2
-  weeks_to_months: 57.4/100 | data coverage 92% | watchlist
-  months_to_18m: 45.1/100 | data coverage 86% | watchlist
-  Components: technical 90/100 (100% covered); growth 16/100 (75% covered); quality 31/100 (75% covered); valuation 69/100 (100% covered); revisions 43/100 (100% covered); catalysts 65/100 (100% covered)
-  revenue_yoy_change: 6.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:16.224661+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 8.82 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:16.224661+00:00
-  net_debt_to_ebitda: 3.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:16.224661+00:00
-  shares_yoy_change: N/A
-  forward_pe: 19.48 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 4.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 5.98 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -0.89 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: -1.01 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 80.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 62.1/100 | data coverage 100% | candidate
+  months_to_18m: 54.1/100 | data coverage 100% | watchlist
+  Components: technical 90/100 (100% covered); growth 23/100 (100% covered); quality 55/100 (100% covered); valuation 69/100 (100% covered); revisions 43/100 (100% covered); catalysts 65/100 (100% covered)
+  revenue_yoy_change: 6.92 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:24.850872+00:00
+  eps_yoy_change: 3.21 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:24.850872+00:00
+  fcf_margin: 8.82 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:24.850872+00:00
+  net_debt_to_ebitda: 3.01 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:24.850872+00:00
+  shares_yoy_change: -2.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:24.850872+00:00
+  forward_pe: 19.48 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 4.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 5.98 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -0.89 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: -1.01 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 79.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/LH/analysis/
   Source: https://finance.yahoo.com/quote/LH/calendar/
   Source: https://finance.yahoo.com/quote/LH/financials/
   Source: https://finance.yahoo.com/quote/LH/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 2 prior daily observations (20 required)
-  ev_ebitda history: 2 prior daily observations (20 required)
+  forward_pe history: 3 prior daily observations (20 required)
+  ev_ebitda history: 3 prior daily observations (20 required)
   News (2026-12-04T15:04:00+00:00): Drug Screening - Global Strategic Business Report 2026: Capitalize on $3.1 Billion in Growth by 2032 as LabCorp, Quest Diagnostics, Siemens Healthineers and Thermo Fisher Scientific Reshape Testing | https://finance.yahoo.com/healthcare/articles/drug-screening-global-strategic-business-150400005.html
   News (2026-12-02T14:15:00+00:00): Labcorp Stock Gains 39.9% Over the Past Year: What's Driving the Rise? | https://finance.yahoo.com/healthcare/articles/labcorp-stock-gains-39-9-141500263.html
   News (2026-12-01T20:59:00+00:00): Labcorp inks deal to buy select assets of Mako Medical | https://finance.yahoo.com/healthcare/articles/labcorp-inks-deal-buy-select-205900208.html
@@ -1051,27 +1055,27 @@ LH | $381.83 | price date 2026-12-04 | phase 2
   Filing: 8-K | 2026-10-21 | https://finance.yahoo.com/sec-filing/LH/0000920148-26-000210_920148
 
 NUE | $274.16 | price date 2026-12-04 | phase 1
-  weeks_to_months: 75.6/100 | data coverage 92% | watchlist
-  months_to_18m: 65.7/100 | data coverage 86% | candidate
-  Components: technical 88/100 (100% covered); growth 50/100 (75% covered); quality 46/100 (75% covered); valuation 81/100 (100% covered); revisions 100/100 (100% covered); catalysts 48/100 (100% covered)
-  revenue_yoy_change: 32.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:18.125317+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 6.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:18.125317+00:00
-  net_debt_to_ebitda: 0.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:18.125317+00:00
-  shares_yoy_change: N/A
-  forward_pe: 11.95 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 4.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 20.70 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 11.07 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 27.02 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 51.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 82.7/100 | data coverage 100% | watchlist
+  months_to_18m: 78.7/100 | data coverage 100% | candidate
+  Components: technical 88/100 (100% covered); growth 75/100 (100% covered); quality 68/100 (100% covered); valuation 82/100 (100% covered); revisions 100/100 (100% covered); catalysts 48/100 (100% covered)
+  revenue_yoy_change: 32.02 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:26.336751+00:00
+  eps_yoy_change: 120.53 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:26.336751+00:00
+  fcf_margin: 6.85 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:26.336751+00:00
+  net_debt_to_ebitda: 0.51 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:26.336751+00:00
+  shares_yoy_change: -1.52 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:26.336751+00:00
+  forward_pe: 11.55 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 4.31 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 20.70 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 11.07 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 27.02 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 50.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/NUE/analysis/
   Source: https://finance.yahoo.com/quote/NUE/calendar/
   Source: https://finance.yahoo.com/quote/NUE/financials/
   Source: https://finance.yahoo.com/quote/NUE/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 1 prior daily observations (20 required)
-  ev_ebitda history: 1 prior daily observations (20 required)
+  forward_pe history: 2 prior daily observations (20 required)
+  ev_ebitda history: 2 prior daily observations (20 required)
   News (2026-12-04T11:58:00+00:00): 3 Steel Producer Stocks to Watch Amid Industry Headwinds | https://finance.yahoo.com/markets/stocks/articles/3-steel-producer-stocks-watch-115800554.html
   News (2026-12-04T09:12:39+00:00): What Nucor (NUE)'s Earnings Preview Means For Shareholders | https://finance.yahoo.com/markets/stocks/articles/nucor-nue-earnings-preview-means-091239819.html
   News (2026-12-04T07:15:16+00:00): Nucor (NUE) Stock May Be 29% Undervalued As Cash Flow Builds | https://finance.yahoo.com/markets/stocks/articles/nucor-nue-stock-may-29-071516648.html
@@ -1079,28 +1083,28 @@ NUE | $274.16 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-10-26 | https://finance.yahoo.com/sec-filing/NUE/0001193125-26-432117_73309
 
 AMRX | $22.99 | price date 2026-12-04 | phase 2
-  weeks_to_months: 67.2/100 | data coverage 92% | candidate
-  months_to_18m: 43.2/100 | data coverage 86% | watchlist
-  Components: technical 100/100 (100% covered); growth 31/100 (75% covered); quality 5/100 (75% covered); valuation 53/100 (100% covered); revisions 83/100 (100% covered); catalysts 98/100 (100% covered)
+  weeks_to_months: 69.1/100 | data coverage 100% | candidate
+  months_to_18m: 47.0/100 | data coverage 100% | watchlist
+  Components: technical 100/100 (100% covered); growth 31/100 (100% covered); quality 18/100 (100% covered); valuation 53/100 (100% covered); revisions 83/100 (100% covered); catalysts 98/100 (100% covered)
   Review: Net debt exceeds 4x EBITDA
-  revenue_yoy_change: 9.96 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:19.852311+00:00
-  eps_yoy_change: N/A
-  fcf_margin: -1.91 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:19.852311+00:00
-  net_debt_to_ebitda: 4.90 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:19.852311+00:00
-  shares_yoy_change: N/A
-  forward_pe: 18.46 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: -0.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: 15.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 2.88 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 7.29 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 83.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  revenue_yoy_change: 9.96 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:27.688191+00:00
+  eps_yoy_change: -700.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:27.688191+00:00
+  fcf_margin: -1.91 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:27.688191+00:00
+  net_debt_to_ebitda: 4.90 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:27.688191+00:00
+  shares_yoy_change: 3.38 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:27.688191+00:00
+  forward_pe: 18.46 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: -0.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: 15.48 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 2.88 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 7.29 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 82.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/AMRX/analysis/
   Source: https://finance.yahoo.com/quote/AMRX/calendar/
   Source: https://finance.yahoo.com/quote/AMRX/financials/
   Source: https://finance.yahoo.com/quote/AMRX/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 1 prior daily observations (20 required)
-  ev_ebitda history: 1 prior daily observations (20 required)
+  forward_pe history: 2 prior daily observations (20 required)
+  ev_ebitda history: 2 prior daily observations (20 required)
   News (2026-12-03T15:30:08+00:00): Amneal (AMRX) Up 16.2% Since Last Earnings Report: Can It Continue? | https://finance.yahoo.com/markets/stocks/articles/amneal-amrx-16-2-since-153008445.html
   News (2026-12-02T21:48:21+00:00): Amneal Pharmaceuticals Insider Sold Shares Worth $2,081,450, According to a Recent SEC Filing | https://finance.yahoo.com/markets/stocks/articles/amneal-pharmaceuticals-insider-sold-shares-214821278.html
   News (2026-11-24T15:17:50+00:00): Is Amneal Pharmaceuticals (AMRX) Below Fair Value After Its Adcomfo EU Approval? | https://finance.yahoo.com/healthcare/articles/amneal-pharmaceuticals-amrx-below-fair-151750753.html
@@ -1109,27 +1113,27 @@ AMRX | $22.99 | price date 2026-12-04 | phase 2
   Filing: 8-K/A | 2026-10-23 | https://finance.yahoo.com/sec-filing/AMRX/0001140361-26-040656_1723128
 
 PBF | $61.94 | price date 2026-12-04 | phase 1
-  weeks_to_months: 52.5/100 | data coverage 92% | watchlist
-  months_to_18m: 53.0/100 | data coverage 86% | watchlist
-  Components: technical 47/100 (100% covered); growth 25/100 (75% covered); quality 49/100 (75% covered); valuation 100/100 (100% covered); revisions 50/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 58.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:21.373539+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 6.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:21.373539+00:00
-  net_debt_to_ebitda: 0.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:21.373539+00:00
-  shares_yoy_change: N/A
-  forward_pe: 3.41 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 34.93 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -34.88 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -6.25 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 58.16 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 68.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 58.0/100 | data coverage 100% | watchlist
+  months_to_18m: 62.7/100 | data coverage 100% | candidate
+  Components: technical 47/100 (100% covered); growth 50/100 (100% covered); quality 61/100 (100% covered); valuation 100/100 (100% covered); revisions 50/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 58.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:29.132360+00:00
+  eps_yoy_change: 764.83 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:29.132360+00:00
+  fcf_margin: 6.76 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:29.132360+00:00
+  net_debt_to_ebitda: 0.04 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:29.132360+00:00
+  shares_yoy_change: 4.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:29.132360+00:00
+  forward_pe: 3.41 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 34.93 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -34.88 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -6.25 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 58.16 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 67.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/PBF/analysis/
   Source: https://finance.yahoo.com/quote/PBF/calendar/
   Source: https://finance.yahoo.com/quote/PBF/financials/
   Source: https://finance.yahoo.com/quote/PBF/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 5 prior daily observations (20 required)
-  ev_ebitda history: 5 prior daily observations (20 required)
+  forward_pe history: 6 prior daily observations (20 required)
+  ev_ebitda history: 6 prior daily observations (20 required)
   News (2026-12-04T16:23:00+00:00): 4 top stock picks in tech, energy & consumer products | https://finance.yahoo.com/markets/stocks/articles/4-top-stock-picks-tech-162300731.html
   News (2026-12-03T16:14:00+00:00): Valero Energy Gains 101.5% in a Year: Should You Buy the Strength? | https://finance.yahoo.com/energy/articles/valero-energy-gains-101-5-161400920.html
   News (2026-11-30T09:39:00+00:00): Zacks.com featured highlights include SK Telecom, HF Sinclair, Par Pacific, Green Plains and PBF Energy | https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-sk-093900715.html
@@ -1138,55 +1142,55 @@ PBF | $61.94 | price date 2026-12-04 | phase 1
   Filing: 8-K | 2026-10-29 | https://finance.yahoo.com/sec-filing/PBF/0001534504-26-000039_1534504
 
 MAS | $87.93 | price date 2026-12-04 | phase 2
-  weeks_to_months: 63.5/100 | data coverage 92% | candidate
-  months_to_18m: 49.7/100 | data coverage 86% | watchlist
-  Components: technical 91/100 (100% covered); growth 4/100 (75% covered); quality 44/100 (75% covered); valuation 80/100 (100% covered); revisions 57/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 2.56 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:23.186910+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 13.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:23.186910+00:00
-  net_debt_to_ebitda: 2.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:23.186910+00:00
-  shares_yoy_change: N/A
-  forward_pe: 18.69 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 6.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -0.37 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: 1.05 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 0.83 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 66.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 69.6/100 | data coverage 100% | candidate
+  months_to_18m: 61.1/100 | data coverage 100% | candidate
+  Components: technical 91/100 (100% covered); growth 20/100 (100% covered); quality 69/100 (100% covered); valuation 80/100 (100% covered); revisions 57/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 2.56 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:30.757657+00:00
+  eps_yoy_change: 30.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:30.757657+00:00
+  fcf_margin: 13.60 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:30.757657+00:00
+  net_debt_to_ebitda: 2.07 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:30.757657+00:00
+  shares_yoy_change: -6.22 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:30.757657+00:00
+  forward_pe: 18.69 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 6.15 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -0.37 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: 1.05 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 0.83 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 65.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/MAS/analysis/
   Source: https://finance.yahoo.com/quote/MAS/calendar/
   Source: https://finance.yahoo.com/quote/MAS/financials/
   Source: https://finance.yahoo.com/quote/MAS/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 0 prior daily observations (20 required)
-  ev_ebitda history: 0 prior daily observations (20 required)
+  forward_pe history: 1 prior daily observations (20 required)
+  ev_ebitda history: 1 prior daily observations (20 required)
   News (2026-11-27T15:30:16+00:00): Why Is Masco (MAS) Up 8.4% Since Last Earnings Report? | https://finance.yahoo.com/markets/stocks/articles/why-masco-mas-8-4-153016779.html
   Filing: 8-K | 2026-10-28 | https://finance.yahoo.com/sec-filing/MAS/0000062996-26-000032_62996
 
 PSX | $251.83 | price date 2026-12-04 | phase 1
-  weeks_to_months: 65.1/100 | data coverage 92% | watchlist
-  months_to_18m: 56.2/100 | data coverage 86% | watchlist
-  Components: technical 75/100 (100% covered); growth 25/100 (75% covered); quality 45/100 (75% covered); valuation 90/100 (100% covered); revisions 71/100 (100% covered); catalysts 100/100 (100% covered)
-  revenue_yoy_change: 46.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:25.180137+00:00
-  eps_yoy_change: N/A
-  fcf_margin: 7.35 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:25.180137+00:00
-  net_debt_to_ebitda: 0.65 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:48:25.180137+00:00
-  shares_yoy_change: N/A
-  forward_pe: 8.09 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
-  fcf_yield: 12.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-05T18:47:16.290611+00:00
-  forward_eps_growth: -9.71 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_30d: -0.85 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  eps_revision_90d: 48.17 | Yahoo Finance | period +1y | fetched 2026-12-05T18:47:16.290611+00:00
-  days_to_earnings: 60.00 | Yahoo Finance | period None | fetched 2026-12-05T18:47:16.290611+00:00
+  weeks_to_months: 72.2/100 | data coverage 100% | watchlist
+  months_to_18m: 69.2/100 | data coverage 100% | candidate
+  Components: technical 75/100 (100% covered); growth 50/100 (100% covered); quality 68/100 (100% covered); valuation 90/100 (100% covered); revisions 71/100 (100% covered); catalysts 100/100 (100% covered)
+  revenue_yoy_change: 46.43 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:32.371542+00:00
+  eps_yoy_change: 4300.00 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:32.371542+00:00
+  fcf_margin: 7.35 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:32.371542+00:00
+  net_debt_to_ebitda: 0.65 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:32.371542+00:00
+  shares_yoy_change: -1.63 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:44:32.371542+00:00
+  forward_pe: 8.09 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
+  fcf_yield: 12.58 | Yahoo Finance | period 2026-09-30 | fetched 2026-12-06T18:43:33.050792+00:00
+  forward_eps_growth: -9.71 | Yahoo Finance | period +1y vs 0y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_30d: -0.85 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  eps_revision_90d: 48.17 | Yahoo Finance | period +1y | fetched 2026-12-06T18:43:33.050792+00:00
+  days_to_earnings: 59.00 | Yahoo Finance | period None | fetched 2026-12-06T18:43:33.050792+00:00
   Source: https://finance.yahoo.com/quote/PSX/analysis/
   Source: https://finance.yahoo.com/quote/PSX/calendar/
   Source: https://finance.yahoo.com/quote/PSX/financials/
   Source: https://finance.yahoo.com/quote/PSX/key-statistics/
   Provider status: income=ok, balance=ok, cashflow=ok, info=ok, estimates=ok, revenue_estimates=ok, revisions=ok, earnings_history=ok, calendar=ok, news=unavailable, news_search=ok, insiders=ok, filings=ok
-  forward_pe history: 21 prior daily observations (20 required)
-  ev_ebitda history: 20 prior daily observations (20 required)
-  News (2026-12-04T15:02:00+00:00): PSX: Midstream Strength and Tight Supply Support Business Outlook | https://finance.yahoo.com/energy/articles/psx-midstream-strength-tight-supply-150200769.html
-  News (2026-12-04T13:37:51+00:00): Refiners Ruled 2026, and These 4 Energy Dividend Stocks Cashed In | https://finance.yahoo.com/energy/articles/refiners-ruled-2026-4-energy-133751168.html
-  News (2026-12-04T03:40:41+00:00): 5 Best Stocks to Buy for 2027 According to Billionaire Singer | https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-034041586.html
+  forward_pe history: 22 prior daily observations (20 required)
+  ev_ebitda history: 21 prior daily observations (20 required)
+  News (2026-12-06T10:30:02+00:00): Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026 | https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html
+  News (2026-12-06T03:13:32+00:00): Is Phillips 66 (PSX) Still A Bargain After Strong Q3 Earnings? | https://finance.yahoo.com/markets/stocks/articles/phillips-66-psx-still-bargain-031332137.html
+  News (2026-12-06T02:11:43+00:00): Phillips 66 (PSX) Cut Bayway Refinery Operations After A Hydrocarbon Leak | https://finance.yahoo.com/energy/articles/phillips-66-psx-cut-bayway-021143368.html
   Filing: 8-K | 2026-10-28 | https://finance.yahoo.com/sec-filing/PSX/0001534701-26-000035_1534701
   Filing: 8-K | 2026-10-05 | https://finance.yahoo.com/sec-filing/PSX/0001193125-26-413219_1534701
 
@@ -2463,7 +2467,7 @@ Overall Assessment:
 
 
 ================================================================================
-🔴 TOP SELL SIGNALS (Score >= 60) - 755 Total
+🔴 TOP SELL SIGNALS (Score >= 60) - 754 Total
 ================================================================================
 
 
@@ -2948,7 +2952,7 @@ FUNDAMENTAL SNAPSHOT - FFIN
 No data available
 
 ================================================================================
-ADDITIONAL SELLS (725 more)
+ADDITIONAL SELLS (724 more)
 ================================================================================
 
 FNB, HBAN, IDCC, INFQ, IONQ, LINE, MATW, MTDR, WAFD, YPF
@@ -3020,10 +3024,10 @@ MT, MTH, MTSI, NBR, NFG, NGS, NGVT, NMFC, NN, NOA
 NOK, NPKI, NRDS, NREF, NSSC, NTR, NVMI, NVT, NXRT, OFRM
 OII, OLED, OMF, ORIC, OSS, OTTR, PAGS, PAX, PDFS, PKE
 PSIX, QURE, RAIL, RAPP, RDDT, RMBS, ROCK, RVLV, RYAM, SANM
-SFM, SHAZ, SIMO, SITM, SKYW, SNDX, SON, SPXC, STNE, STRL
-STX, SVCO, TCOM, TDAY, TER, TFII, TGS, TH, TRIP, TRMB
-TRS, TSEM, TTMI, USAR, VCYT, VECO, VIAV, VMI, VPG, VRT
-VST, WDC, WYFI, XPEL, ZG
+SFM, SHAZ, SIMO, SKYW, SNDX, SON, SPXC, STNE, STRL, STX
+SVCO, TCOM, TDAY, TER, TFII, TGS, TH, TRIP, TRMB, TRS
+TSEM, TTMI, USAR, VCYT, VECO, VIAV, VMI, VPG, VRT, VST
+WDC, WYFI, XPEL, ZG
 
 
 ================================================================================
