@@ -1,17 +1,13 @@
 {
   "schema_version": 1,
   "ticker": "EXPD",
-  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
   "metrics": {
     "revenue_yoy_change": 41.899907798632775,
     "revenue_qoq_change": 17.28315538062464,
-    "eps_yoy_change": 61.585365853658544,
-    "eps_qoq_change": 30.541871921182274,
-    "latest_eps": 2.65,
     "gross_margin": 13.161324154035556,
     "operating_margin": 10.84352630908824,
     "net_margin": 8.387084680312267,
-    "shares_yoy_change": -3.8200835273681455,
     "free_cash_flow_ttm": 927871000.0,
     "operating_cash_flow_ttm": 983736000.0,
     "revenue_ttm": 13248900000.0,
@@ -26,12 +22,12 @@
     "net_debt": -516629000.0,
     "net_debt_to_ebitda": -0.37018680271426424,
     "debt_to_assets": 9.952136554785964,
-    "market_cap": 26703314944.0,
-    "enterprise_value": 26332950528.0,
-    "forward_pe": 22.52765,
-    "trailing_pe": 26.280178,
-    "ev_ebitda": 18.531,
-    "fcf_yield": 3.4747408774747814,
+    "market_cap": 26798211072.0,
+    "enterprise_value": 26207711232.0,
+    "forward_pe": 21.639002,
+    "trailing_pe": 26.373571,
+    "ev_ebitda": 18.443,
+    "fcf_yield": 3.462436345124105,
     "eps_fy0": 9.11683,
     "revenue_fy0": 14387005170.0,
     "analysts_fy0": 15.0,
@@ -43,253 +39,229 @@
     "eps_revision_30d": 17.350874624899348,
     "eps_revision_90d": 19.19910193552221,
     "eps_surprise_pct": 18.941821739871976,
-    "days_to_earnings": 74.0
+    "days_to_earnings": 71.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/financials/",
-      "retrieved_at": "2026-12-04T18:34:12.903067+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.661585+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/EXPD/calendar/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
       "period": null
     }
   },
@@ -305,10 +277,46 @@
     "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "ok",
-    "filings": "ok"
+    "insiders": "missing",
+    "filings": "missing"
   },
   "news": [
+    {
+      "title": "Old Dominion Expands Service Portfolio With OD Critical Launch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/old-dominion-expands-portfolio-od-170800549.html",
+      "published_at": "2026-12-07T17:08:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "CNI Sets New Monthly Record for Grain Shipments in November 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cni-sets-monthly-record-grain-123100936.html",
+      "published_at": "2026-12-07T12:31:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "UAL Brings Holiday Cheer to Children With Fantasy Flights",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ual-brings-holiday-cheer-children-122900438.html",
+      "published_at": "2026-12-07T12:29:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Expeditors International Of Washington (EXPD) Stock May Trade At A Discount Despite AI Demand News",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/expeditors-international-washington-expd-stock-041509377.html",
+      "published_at": "2026-12-05T04:15:09+00:00",
+      "categories": []
+    },
+    {
+      "title": "Expeditors International Of Washington (EXPD) Draws Fresh Valuation Focus, Is The Upside Already Priced In?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/expeditors-international-washington-expd-draws-221124777.html",
+      "published_at": "2026-12-04T22:11:24+00:00",
+      "categories": []
+    },
+    {
+      "title": "Why Is Expeditors International Of Washington (EXPD) Seeing More AI Driven Growth?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-expeditors-international-washington-expd-211513325.html",
+      "published_at": "2026-12-04T21:15:13+00:00",
+      "categories": []
+    },
     {
       "title": "Volaris Reports a Decrease in Consolidated Load Factor for November",
       "url": "https://finance.yahoo.com/markets/stocks/articles/volaris-reports-decrease-consolidated-load-163000599.html",
@@ -322,93 +330,29 @@
       "categories": [
         "earnings/guidance"
       ]
-    },
-    {
-      "title": "CP Sets Fourth Consecutive Monthly Grain Transportation Record",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/cp-sets-fourth-consecutive-monthly-150700681.html",
-      "published_at": "2026-12-04T15:07:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Here's Why Investors Should Give United Airlines Stock a Miss Now",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-investors-united-airlines-133100917.html",
-      "published_at": "2026-12-04T13:31:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Expeditors International (EXPD) Up 4.9% Since Last Earnings Report: Can It Continue?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/expeditors-international-expd-4-9-153012131.html",
-      "published_at": "2026-12-03T15:30:12+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Old Dominion Unveils Solid LTL Unit Performance for November",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/old-dominion-unveils-solid-ltl-145800873.html",
-      "published_at": "2026-12-03T14:58:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Bet on Winning DuPont Analysis & Pick 5 Top Stocks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bet-winning-dupont-analysis-pick-140100899.html",
-      "published_at": "2026-12-03T14:01:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Dane Technologies Launches Dane AiR\u2122 DC 2.0, a Next-generation Autonomous Inventory Robot Powered by NVIDIA, Improving Inventory Efficiency by 25x",
-      "url": "https://finance.yahoo.com/technology/ai/articles/dane-technologies-launches-dane-air-200700004.html",
-      "published_at": "2026-12-02T20:07:00+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
-  "filings": [
-    {
-      "date": "2026-11-18",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/EXPD/0001193125-26-466274_746515"
-    },
-    {
-      "date": "2026-11-12",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/EXPD/0001193125-26-457594_746515"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "10-Q",
-      "url": "https://finance.yahoo.com/sec-filing/EXPD/0001193125-26-446859_746515"
-    },
-    {
-      "date": "2026-11-03",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/EXPD/0001193125-26-445448_746515"
-    },
-    {
-      "date": "2026-09-16",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/EXPD/0001193125-26-392952_746515"
-    }
-  ],
+  "filings": [],
   "warnings": [],
   "sector": "Industrials",
   "industry": "Integrated Freight & Logistics",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:34:12.903067+00:00",
+    "fetch_date": "2026-12-07T23:27:45.661585+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 41.899907798632775,
     "revenue_qoq_change": 17.28315538062464,
-    "eps_yoy_change": 61.585365853658544,
-    "eps_qoq_change": 30.541871921182274,
-    "latest_eps": 2.65,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 13.161324154035556,
     "operating_margin": 10.84352630908824,
     "net_margin": 8.387084680312267,
     "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "shares_yoy_change": -3.8200835273681455,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 927871000.0,
     "operating_cash_flow_ttm": 983736000.0,
     "revenue_ttm": 13248900000.0,
@@ -425,13 +369,7 @@
       "2026-06-30": 3502335000.0,
       "2026-09-30": 4107649000.0
     },
-    "quarterly_eps": {
-      "2025-09-30": 1.64,
-      "2025-12-31": 1.49,
-      "2026-03-31": 1.71,
-      "2026-06-30": 2.03,
-      "2026-09-30": 2.65
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {},
     "margin_change": 0.8645564262196839,
     "operating_margin_yoy_change": 0.8930331578638349,
@@ -451,11 +389,11 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 2,
+      "prior_observations": 3,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 2,
+      "prior_observations": 3,
       "required": 20
     }
   }

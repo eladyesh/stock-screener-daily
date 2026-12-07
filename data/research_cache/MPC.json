@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
   "ticker": "MPC",
-  "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
+  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
   "metrics": {
     "revenue_yoy_change": 60.96986411560228,
     "revenue_qoq_change": 7.766280724699004,
-    "eps_yoy_change": 489.5787139689579,
-    "eps_qoq_change": 49.97179921037789,
-    "latest_eps": 26.59,
     "gross_margin": 20.347301541976016,
     "operating_margin": 17.838021130782412,
     "net_margin": 13.290619645916617,
     "inventory_yoy_change": 3.7338488147319104,
     "inventory_qoq_change": 2.2360373007119128,
-    "shares_yoy_change": -7.8947368421052655,
     "free_cash_flow_ttm": 20842000000.0,
     "operating_cash_flow_ttm": 25249000000.0,
     "revenue_ttm": 174800000000.0,
     "net_income_ttm": 14631000000.0,
-    "ebitda_ttm": 25416000000.0,
+    "ebitda_ttm": 25249000000.0,
     "total_debt": 34454000000.0,
     "cash": 13609000000.0,
     "total_assets": 102514000000.0,
@@ -27,311 +23,156 @@
     "inventory_to_sales_ratio": 0.18196744717304397,
     "fcf_margin": 11.923340961098399,
     "net_debt": 20845000000.0,
-    "net_debt_to_ebitda": 0.8201526597418949,
+    "net_debt_to_ebitda": 0.8255772505841815,
     "debt_to_assets": 33.609068029732526,
-    "market_cap": 102435307520.0,
-    "enterprise_value": 129923317760.0,
-    "forward_pe": 6.5590463,
-    "trailing_pe": 7.4541306,
-    "ev_ebitda": 5.471,
-    "fcf_yield": 20.346500151747676,
-    "eps_fy0": 66.97306,
-    "revenue_fy0": 184462052790.0,
-    "analysts_fy0": 15.0,
-    "eps_fy1": 57.35742,
-    "revenue_fy1": 153068249590.0,
-    "analysts_fy1": 18.0,
-    "forward_eps_growth": -14.35747448302348,
-    "forward_revenue_growth": -17.019111912269636,
-    "eps_revision_30d": -7.655785948848093,
-    "eps_revision_90d": 69.55860455505271,
-    "eps_surprise_pct": 3.562464163657153,
-    "days_to_earnings": 58.0,
-    "forward_pe_historical_relative": 0.8894416267540635,
-    "ev_ebitda_historical_relative": 0.5329242158581726
+    "market_cap": null,
+    "enterprise_value": null,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "ev_ebitda": null,
+    "eps_fy0": null,
+    "revenue_fy0": null,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": null,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/MPC/financials/",
-      "retrieved_at": "2026-12-06T18:44:23.585637+00:00",
+      "retrieved_at": "2026-12-07T23:29:05.902444+00:00",
       "period": "2026-09-30"
-    },
-    "market_cap": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "enterprise_value": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "forward_pe": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "trailing_pe": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "ev_ebitda": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "fcf_yield": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_fy0": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "0y"
-    },
-    "revenue_fy0": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "0y"
-    },
-    "analysts_fy0": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "0y"
-    },
-    "eps_fy1": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y"
-    },
-    "revenue_fy1": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y"
-    },
-    "analysts_fy1": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y"
-    },
-    "forward_eps_growth": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y vs 0y"
-    },
-    "forward_revenue_growth": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y vs 0y"
-    },
-    "eps_revision_30d": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y"
-    },
-    "eps_revision_90d": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "+1y"
-    },
-    "eps_surprise_pct": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/analysis/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": "2026-09-30 00:00:00"
-    },
-    "days_to_earnings": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MPC/calendar/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": null
-    },
-    "forward_pe_historical_relative": {
-      "provider": "Derived from archived daily Yahoo observations",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": [
-        "2026-10-15",
-        "2026-12-05"
-      ]
-    },
-    "ev_ebitda_historical_relative": {
-      "provider": "Derived from archived daily Yahoo observations",
-      "url": "https://finance.yahoo.com/quote/MPC/key-statistics/",
-      "retrieved_at": "2026-12-06T18:43:33.050792+00:00",
-      "period": [
-        "2026-10-15",
-        "2026-12-05"
-      ]
     }
   },
   "status": {
@@ -339,107 +180,46 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "ok",
-    "revenue_estimates": "ok",
-    "revisions": "ok",
-    "earnings_history": "ok",
-    "calendar": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "missing",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "missing",
     "news": "unavailable",
-    "news_search": "ok",
-    "insiders": "ok",
-    "filings": "ok"
+    "news_search": "missing",
+    "insiders": "missing",
+    "filings": "missing",
+    "fmp_estimates": "not_configured"
   },
-  "news": [
-    {
-      "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html",
-      "published_at": "2026-12-06T10:30:02+00:00",
-      "categories": []
-    },
-    {
-      "title": "Energy Transfer Has Raised Its Distribution for 20 Straight Quarters. These 4 Pipeline Stocks Pay Big Yields",
-      "url": "https://finance.yahoo.com/energy/articles/energy-transfer-raised-distribution-20-134718723.html",
-      "published_at": "2026-12-05T13:47:18+00:00",
-      "categories": []
-    },
-    {
-      "title": "5 Oversold Dividend Stocks To Buy for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-oversold-dividend-stocks-buy-132752264.html",
-      "published_at": "2026-12-05T13:27:52+00:00",
-      "categories": []
-    },
-    {
-      "title": "This Is the Year's Top Stock -- and It's Not Even Close",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/years-top-stock-not-even-211717755.html",
-      "published_at": "2026-12-04T21:17:17+00:00",
-      "categories": []
-    },
-    {
-      "title": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
-      "url": "https://finance.yahoo.com/energy/articles/marathon-petroleum-corporation-mpc-balancing-154626329.html",
-      "published_at": "2026-12-04T15:46:26+00:00",
-      "categories": []
-    },
-    {
-      "title": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html",
-      "published_at": "2026-12-03T21:14:34+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Valero Energy Gains 101.5% in a Year: Should You Buy the Strength?",
-      "url": "https://finance.yahoo.com/energy/articles/valero-energy-gains-101-5-161400920.html",
-      "published_at": "2026-12-03T16:14:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Marathon Petroleum (MPC) Down 3.6% Since Last Earnings Report: Can It Rebound?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-down-3-153016945.html",
-      "published_at": "2026-12-03T15:30:16+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    }
-  ],
+  "news": [],
   "insider_purchases": [],
-  "filings": [
-    {
-      "date": "2026-11-03",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/MPC/0001510295-26-000069_1510295"
-    },
-    {
-      "date": "2026-10-29",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/MPC/0001510295-26-000063_1510295"
-    }
+  "filings": [],
+  "warnings": [
+    "FCF yield omitted: quote/statement currency match unverified"
   ],
-  "warnings": [],
-  "sector": "Energy",
-  "industry": "Oil & Gas Refining & Marketing",
+  "sector": "Unknown",
+  "industry": "Unknown",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-06T18:44:23.585637+00:00",
+    "fetch_date": "2026-12-07T23:29:05.902444+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 60.96986411560228,
     "revenue_qoq_change": 7.766280724699004,
-    "eps_yoy_change": 489.5787139689579,
-    "eps_qoq_change": 49.97179921037789,
-    "latest_eps": 26.59,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 20.347301541976016,
     "operating_margin": 17.838021130782412,
     "net_margin": 13.290619645916617,
     "inventory_yoy_change": 3.7338488147319104,
     "inventory_qoq_change": 2.2360373007119128,
-    "shares_yoy_change": -7.8947368421052655,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 20842000000.0,
     "operating_cash_flow_ttm": 25249000000.0,
     "revenue_ttm": 174800000000.0,
     "net_income_ttm": 14631000000.0,
-    "ebitda_ttm": 25416000000.0,
+    "ebitda_ttm": 25249000000.0,
     "total_debt": 34454000000.0,
     "cash": 13609000000.0,
     "total_assets": 102514000000.0,
@@ -453,15 +233,7 @@
       "2026-06-30": 51994000000.0,
       "2026-09-30": 56032000000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 4.51,
-      "2025-12-31": 5.12,
-      "2026-03-31": 1.73,
-      "2026-06-30": 17.73,
-      "2026-09-30": 26.59
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -476,27 +248,13 @@
     "inventory_to_sales_ratio": 0.18196744717304397,
     "fcf_margin": 11.923340961098399,
     "net_debt": 20845000000.0,
-    "net_debt_to_ebitda": 0.8201526597418949,
+    "net_debt_to_ebitda": 0.8255772505841815,
     "debt_to_assets": 33.609068029732526
   },
-  "currency": "USD",
-  "financial_currency": "USD",
-  "earnings_dates": [
-    "2027-02-02"
-  ],
-  "earnings_date_status": "provider_estimate",
+  "currency": null,
+  "financial_currency": null,
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
   "insider_source": "https://finance.yahoo.com/quote/MPC/insider-transactions/",
-  "fmp_configured": false,
-  "valuation_history": {
-    "forward_pe": {
-      "prior_observations": 28,
-      "required": 20,
-      "median": 7.3743415
-    },
-    "ev_ebitda": {
-      "prior_observations": 27,
-      "required": 20,
-      "median": 10.266
-    }
-  }
+  "fmp_configured": false
 }
