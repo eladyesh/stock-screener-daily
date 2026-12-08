@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "CRAI",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 15.614526792582751,
     "revenue_qoq_change": 1.94578184664278,
@@ -22,136 +22,247 @@
     "net_debt": 207100000.0,
     "net_debt_to_ebitda": 1.806193910745589,
     "debt_to_assets": 33.42206708506688,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
-    "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "market_cap": 1484224512.0,
+    "enterprise_value": 1671991040.0,
+    "forward_pe": 24.587513,
+    "trailing_pe": 29.704773,
+    "ev_ebitda": 16.766,
+    "fcf_yield": 0.6447137830317682,
+    "eps_fy0": 8.61667,
+    "revenue_fy0": 834469670.0,
+    "analysts_fy0": 3.0,
+    "eps_fy1": 9.61667,
+    "revenue_fy1": 874284670.0,
+    "analysts_fy1": 3.0,
+    "forward_eps_growth": 11.605411371214181,
+    "forward_revenue_growth": 4.771293844628288,
+    "eps_revision_30d": 0.5577555098485343,
+    "eps_revision_90d": 0.5577555098485343,
+    "eps_surprise_pct": 5.627179464918752,
+    "days_to_earnings": 79.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRAI/financials/",
-      "retrieved_at": "2026-12-07T23:28:48.328989+00:00",
+      "retrieved_at": "2026-12-08T22:01:53.744830+00:00",
       "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRAI/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
     }
   },
   "status": {
@@ -159,18 +270,23 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
+    {
+      "title": "Sidoti Events, LLC's December Year-End Virtual Investor Conference",
+      "url": "https://finance.yahoo.com/small-business/articles/sidoti-events-llcs-december-end-162000783.html",
+      "published_at": "2026-12-08T16:20:00+00:00",
+      "categories": []
+    },
     {
       "title": "CRA International: 3 Key Takeaways for Long-Term Investors",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cra-international-3-key-takeaways-000457433.html",
@@ -200,25 +316,23 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/charles-river-associates-cra-participate-133000685.html",
       "published_at": "2026-11-24T13:30:00+00:00",
       "categories": []
-    },
-    {
-      "title": "FCN's Global Presence Across 84 Cities: A Growth Catalyst?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fcns-global-presence-across-84-164700528.html",
-      "published_at": "2026-11-23T16:47:00+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
-  "filings": [],
-  "warnings": [
-    "FCF yield omitted: quote/statement currency match unverified"
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/CRAI/0001053706-26-000046_1053706"
+    }
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "warnings": [],
+  "sector": "Industrials",
+  "industry": "Consulting Services",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:28:48.328989+00:00",
+    "fetch_date": "2026-12-08T22:01:53.744830+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 15.614526792582751,
     "revenue_qoq_change": 1.94578184664278,
@@ -259,10 +373,22 @@
     "net_debt_to_ebitda": 1.806193910745589,
     "debt_to_assets": 33.42206708506688
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/CRAI/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 1,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 1,
+      "required": 20
+    }
+  }
 }

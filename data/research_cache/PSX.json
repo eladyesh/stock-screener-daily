@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "PSX",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 46.42908880197017,
     "revenue_qoq_change": -0.9097325699945147,
@@ -25,154 +25,285 @@
     "net_debt": 12682000000.0,
     "net_debt_to_ebitda": 0.7235693501454898,
     "debt_to_assets": 21.55779186783782,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
-    "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "market_cap": 96390782976.0,
+    "enterprise_value": 111430598656.0,
+    "forward_pe": 7.938313,
+    "trailing_pe": 7.9252725,
+    "ev_ebitda": 7.245,
+    "fcf_yield": 12.82072789374164,
+    "eps_fy0": 34.34318,
+    "revenue_fy0": 179220157870.0,
+    "analysts_fy0": 18.0,
+    "eps_fy1": 31.12878,
+    "revenue_fy1": 155255474280.0,
+    "analysts_fy1": 20.0,
+    "forward_eps_growth": -9.359645787023796,
+    "forward_revenue_growth": -13.371645173632274,
+    "eps_revision_30d": -3.560949359304233,
+    "eps_revision_90d": 43.89840827237943,
+    "eps_surprise_pct": 19.389114392239026,
+    "days_to_earnings": 57.0,
+    "forward_pe_historical_relative": 0.8508177088290346,
+    "ev_ebitda_historical_relative": 0.550322825674136
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/PSX/financials/",
-      "retrieved_at": "2026-12-07T23:29:21.131200+00:00",
+      "retrieved_at": "2026-12-08T22:02:02.834733+00:00",
       "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/PSX/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
+    },
+    "ev_ebitda_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/PSX/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
     }
   },
   "status": {
@@ -180,18 +311,35 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
+    {
+      "title": "3 Dividend Stocks For Reliable Passive Income In 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-reliable-passive-171447006.html",
+      "published_at": "2026-12-08T17:14:47+00:00",
+      "categories": []
+    },
+    {
+      "title": "HF Sinclair Trades at Steep Discount: Is Now the Right Time to Buy?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/hf-sinclair-trades-steep-discount-143200608.html",
+      "published_at": "2026-12-08T14:32:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Phillips 66 Stock Surges 79% in a Year: Time to Take a Position?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/phillips-66-stock-surges-79-134000602.html",
+      "published_at": "2026-12-08T13:40:00+00:00",
+      "categories": []
+    },
     {
       "title": "Is Phillips 66 Stock Outperforming the S&P 500?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/phillips-66-stock-outperforming-p-142037344.html",
@@ -221,39 +369,28 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-weekly-hottest-analyst-103002419.html",
       "published_at": "2026-12-06T10:30:02+00:00",
       "categories": []
-    },
-    {
-      "title": "Is Phillips 66 (PSX) Still A Bargain After Strong Q3 Earnings?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/phillips-66-psx-still-bargain-031332137.html",
-      "published_at": "2026-12-06T03:13:32+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Phillips 66 (PSX) Cut Bayway Refinery Operations After A Hydrocarbon Leak",
-      "url": "https://finance.yahoo.com/energy/articles/phillips-66-psx-cut-bayway-021143368.html",
-      "published_at": "2026-12-06T02:11:43+00:00",
-      "categories": []
-    },
-    {
-      "title": "Phillips 66 (PSX) Sees Strong Refining Margins Through 2027, But Is The Value Case Priced In",
-      "url": "https://finance.yahoo.com/energy/articles/phillips-66-psx-sees-strong-010902885.html",
-      "published_at": "2026-12-06T01:09:02+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
-  "filings": [],
-  "warnings": [
-    "FCF yield omitted: quote/statement currency match unverified"
+  "filings": [
+    {
+      "date": "2026-10-28",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/PSX/0001534701-26-000035_1534701"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/PSX/0001193125-26-413219_1534701"
+    }
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "warnings": [],
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:29:21.131200+00:00",
+    "fetch_date": "2026-12-08T22:02:02.834733+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 46.42908880197017,
     "revenue_qoq_change": -0.9097325699945147,
@@ -301,10 +438,24 @@
     "net_debt_to_ebitda": 0.7235693501454898,
     "debt_to_assets": 21.55779186783782
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-03"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/PSX/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 23,
+      "required": 20,
+      "median": 9.330216
+    },
+    "ev_ebitda": {
+      "prior_observations": 22,
+      "required": 20,
+      "median": 13.165
+    }
+  }
 }

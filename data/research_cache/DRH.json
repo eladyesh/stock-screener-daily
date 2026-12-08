@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "DRH",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 4.334062369640912,
     "revenue_qoq_change": -7.221033874272398,
@@ -22,136 +22,247 @@
     "net_debt": 1055428000.0,
     "net_debt_to_ebitda": 3.4099744113313863,
     "debt_to_assets": 38.60019787836164,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
-    "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "market_cap": 3110902528.0,
+    "enterprise_value": 4125894144.0,
+    "forward_pe": 22.954544,
+    "trailing_pe": 18.703703,
+    "ev_ebitda": 13.485,
+    "fcf_yield": 5.217553380058844,
+    "eps_fy0": 0.79826,
+    "revenue_fy0": 1158389510.0,
+    "analysts_fy0": 5.0,
+    "eps_fy1": 0.66,
+    "revenue_fy1": 1203454640.0,
+    "analysts_fy1": 2.0,
+    "forward_eps_growth": -17.320171372735693,
+    "forward_revenue_growth": 3.890326147722112,
+    "eps_revision_30d": 11.86440677966103,
+    "eps_revision_90d": 11.86440677966103,
+    "eps_surprise_pct": 15.500000000000004,
+    "days_to_earnings": 79.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DRH/financials/",
-      "retrieved_at": "2026-12-07T23:28:34.083287+00:00",
+      "retrieved_at": "2026-12-08T22:01:40.243729+00:00",
       "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DRH/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
     }
   },
   "status": {
@@ -159,18 +270,23 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
+    {
+      "title": "Diamondrock Hospitality Insider Sold Shares Worth $594,595, According to a Recent SEC Filing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/diamondrock-hospitality-insider-sold-shares-214902567.html",
+      "published_at": "2026-12-08T21:49:02+00:00",
+      "categories": []
+    },
     {
       "title": "DRH or RHP: Which Is the Better Value Stock Right Now?",
       "url": "https://finance.yahoo.com/markets/stocks/articles/drh-rhp-better-value-stock-154003295.html",
@@ -203,16 +319,35 @@
     }
   ],
   "insider_purchases": [],
-  "filings": [],
-  "warnings": [
-    "FCF yield omitted: quote/statement currency match unverified"
+  "filings": [
+    {
+      "date": "2026-11-16",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/DRH/0001298946-26-000052_1298946"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/DRH/0001298946-26-000049_1298946"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/DRH/0001298946-26-000043_1298946"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/DRH/0001298946-26-000041_1298946"
+    }
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "warnings": [],
+  "sector": "Real Estate",
+  "industry": "REIT - Hotel & Motel",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:28:34.083287+00:00",
+    "fetch_date": "2026-12-08T22:01:40.243729+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 4.334062369640912,
     "revenue_qoq_change": -7.221033874272398,
@@ -253,10 +388,22 @@
     "net_debt_to_ebitda": 3.4099744113313863,
     "debt_to_assets": 38.60019787836164
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/DRH/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 2,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 2,
+      "required": 20
+    }
+  }
 }

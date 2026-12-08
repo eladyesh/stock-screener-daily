@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "CNQ",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 41.309846431797645,
     "revenue_qoq_change": -9.126292552573489,
@@ -25,154 +25,278 @@
     "net_debt": 12117000000.0,
     "net_debt_to_ebitda": 0.5183299824613937,
     "debt_to_assets": 16.844397184667578,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
-    "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "market_cap": 96261644288.0,
+    "enterprise_value": 110711111680.0,
+    "forward_pe": 11.249781,
+    "trailing_pe": 9.692622,
+    "ev_ebitda": 4.96,
+    "eps_fy0": 6.87003,
+    "revenue_fy0": 51110129120.0,
+    "analysts_fy0": 10.0,
+    "eps_fy1": 5.90457,
+    "revenue_fy1": 46298313910.0,
+    "analysts_fy1": 10.0,
+    "forward_eps_growth": -14.053213741424708,
+    "forward_revenue_growth": -9.414601944562651,
+    "eps_revision_30d": -4.559032234079352,
+    "eps_revision_90d": 10.36661956351075,
+    "eps_surprise_pct": 17.444409646100834,
+    "days_to_earnings": 86.0,
+    "forward_pe_historical_relative": 1.0088384940088624,
+    "ev_ebitda_historical_relative": 0.9520153550863724
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CNQ/financials/",
-      "retrieved_at": "2026-12-07T23:28:02.110871+00:00",
+      "retrieved_at": "2026-12-08T22:01:28.255424+00:00",
       "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CNQ/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
+    },
+    "ev_ebitda_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/CNQ/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
     }
   },
   "status": {
@@ -180,18 +304,41 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
+    {
+      "title": "Want $6,000 In Passive Income? Invest $50,000 In Each of These 3 Canadian Energy Stocks",
+      "url": "https://finance.yahoo.com/energy/articles/want-6-000-passive-income-141719908.html",
+      "published_at": "2026-12-08T14:17:19+00:00",
+      "categories": []
+    },
+    {
+      "title": "Equinor to Sell 30% Bay du Nord Stake to PETRONAS, Retain Control",
+      "url": "https://finance.yahoo.com/energy/articles/equinor-sell-30-bay-du-141000838.html",
+      "published_at": "2026-12-08T14:10:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Ovintiv to Acquire CSV Midstream: What's in Store for Investors?",
+      "url": "https://finance.yahoo.com/energy/articles/ovintiv-acquire-csv-midstream-whats-131500251.html",
+      "published_at": "2026-12-08T13:15:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "SM Energy to Exit South Texas With $2 Billion Sale, Target Lower Debt",
+      "url": "https://finance.yahoo.com/energy/articles/sm-energy-exit-south-texas-125700831.html",
+      "published_at": "2026-12-08T12:57:00+00:00",
+      "categories": []
+    },
     {
       "title": "CVE Wraps Up Athabasca Oil Deal: What It Means for Upstream Growth?",
       "url": "https://finance.yahoo.com/energy/articles/cve-wraps-athabasca-oil-deal-153700642.html",
@@ -217,43 +364,25 @@
       "url": "https://finance.yahoo.com/news/13-99-million-barrels-day-134600008.html",
       "published_at": "2026-12-02T13:46:00+00:00",
       "categories": []
-    },
-    {
-      "title": "Halliburton and Aramco Unveil Breakthrough Drilling Technology",
-      "url": "https://finance.yahoo.com/energy/articles/halliburton-aramco-unveil-breakthrough-drilling-121800193.html",
-      "published_at": "2026-12-02T12:18:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Oil Slumps 21% in November: 3 Energy Dividend Stocks to Watch",
-      "url": "https://finance.yahoo.com/energy/articles/oil-slumps-21-november-3-123100967.html",
-      "published_at": "2026-12-01T12:31:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Cheniere Inks Expanded Enel LNG Deal, Advances Sabine Pass Project",
-      "url": "https://finance.yahoo.com/energy/articles/cheniere-inks-expanded-enel-lng-122900318.html",
-      "published_at": "2026-12-01T12:29:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "3 Canadian Dividend Stocks With Yields Over 3%",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-canadian-dividend-stocks-yields-010831183.html",
-      "published_at": "2026-12-01T01:08:31+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
-  "filings": [],
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "6-K",
+      "url": "https://finance.yahoo.com/sec-filing/CNQ/0001017413-26-000052_1017413"
+    }
+  ],
   "warnings": [
     "FCF yield omitted: quote/statement currency match unverified"
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "sector": "Energy",
+  "industry": "Oil & Gas E&P",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:28:02.110871+00:00",
+    "fetch_date": "2026-12-08T22:01:28.255424+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 41.309846431797645,
     "revenue_qoq_change": -9.126292552573489,
@@ -301,10 +430,24 @@
     "net_debt_to_ebitda": 0.5183299824613937,
     "debt_to_assets": 16.844397184667578
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "CAD",
+  "earnings_dates": [
+    "2027-03-04"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/CNQ/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 51,
+      "required": 20,
+      "median": 11.151221
+    },
+    "ev_ebitda": {
+      "prior_observations": 51,
+      "required": 20,
+      "median": 5.21
+    }
+  }
 }

@@ -1,26 +1,26 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-07T21:55:27.953972+00:00",
+  "fetched_at": "2026-12-08T20:29:02.578510+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5602
+      "rows": 5600
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7704
+      "rows": 7711
     }
   },
   "complete": true,
-  "included": 5535,
-  "excluded": 7771,
+  "included": 5536,
+  "excluded": 7775,
   "reason_counts": {
-    "exchange_traded_fund": 5856,
-    "common_equity": 5496,
-    "unit": 311,
-    "warrant": 445,
-    "right": 139,
+    "exchange_traded_fund": 5863,
+    "common_equity": 5497,
+    "unit": 310,
+    "warrant": 444,
+    "right": 138,
     "preferred": 461,
     "debt": 185,
     "fund_by_name": 281,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 39,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 64,
+    "calls": 0,
+    "cache_hits": 87,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -1364,33 +1364,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "AFJK",
-      "symbol": "AFJK",
-      "name": "Aimei Health Technology Co., Ltd - Ordinary Share",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "AFJKR",
-      "symbol": "AFJKR",
-      "name": "Aimei Health Technology Co., Ltd - Right",
-      "included": false,
-      "reason": "right",
-      "directory_reason": "right"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "AFJKU",
-      "symbol": "AFJKU",
-      "name": "Aimei Health Technology Co., Ltd - Unit",
-      "included": false,
-      "reason": "unit",
-      "directory_reason": "unit"
     },
     {
       "source": "nasdaqlisted",
@@ -5786,15 +5759,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "BFLR",
-      "symbol": "BFLR",
-      "name": "BlueFlare, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "BFLX",
       "symbol": "BFLX",
       "name": "iShares Flexible Equity Active ETF",
@@ -9183,7 +9147,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -15530,6 +15494,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "EZAI",
+      "symbol": "EZAI",
+      "name": "AlphaDroid NextGen Defensive Momentum ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "EZGO",
       "symbol": "EZGO",
       "name": "EZGO Technologies Ltd. - Ordinary Shares",
@@ -15560,6 +15533,15 @@
       "directory_symbol": "EZRO",
       "symbol": "EZRO",
       "name": "AlphaDroid Defensive Sector Rotation ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "EZSX",
+      "symbol": "EZSX",
+      "name": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -24269,15 +24251,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "JBDI",
-      "symbol": "JBDI",
-      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "JBHT",
       "symbol": "JBHT",
       "name": "J.B. Hunt Transport Services, Inc. - Common Stock",
@@ -25423,7 +25396,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "KRSA",
       "symbol": "KRSA",
-      "name": "Korsana Biosciences, Inc. - Common Stock",
+      "name": "Korsana Biosciences, Inc. - Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -28905,7 +28878,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -32912,18 +32885,18 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "OMH",
-      "symbol": "OMH",
-      "name": "Ohmyhome Limited - Class A Ordinary Shares",
+      "directory_symbol": "OMSE",
+      "symbol": "OMSE",
+      "name": "OMS Energy Technologies Inc. - Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "OMSE",
-      "symbol": "OMSE",
-      "name": "OMS Energy Technologies Inc. - Ordinary Shares",
+      "directory_symbol": "OMSW",
+      "symbol": "OMSW",
+      "name": "Ohmyswift Limited - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -38570,6 +38543,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "RITR",
+      "symbol": "RITR",
+      "name": "Reitar Logtech Holdings Limited - Class A Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "RIVN",
       "symbol": "RIVN",
       "name": "Rivian Automotive, Inc. - Class A Common Stock",
@@ -41105,15 +41087,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "SLDPW",
-      "symbol": "SLDPW",
-      "name": "Solid Power, Inc. - Warrant",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -48096,7 +48069,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -50567,6 +50540,15 @@
       "directory_symbol": "ZYME",
       "symbol": "ZYME",
       "name": "Zymeworks Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "ZYMX",
+      "symbol": "ZYMX",
+      "name": "JBDI Holdings Limited - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -60165,7 +60147,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -62142,7 +62124,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65949,7 +65931,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74604,7 +74586,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75987,7 +75969,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79620,7 +79602,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -79661,6 +79643,15 @@
       "directory_symbol": "HF",
       "symbol": "HF",
       "name": "DGA Core Plus Absolute Return ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "HFA",
+      "symbol": "HFA",
+      "name": "NAA Allocation ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -80130,7 +80121,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -86256,7 +86247,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -88170,7 +88161,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -93230,6 +93221,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "MYND",
+      "symbol": "MYND",
+      "name": "Mynd.ai, Inc. American Depositary Shares, each representing seventy-five (75) Class A Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "MYO",
       "symbol": "MYO",
       "name": "Myomo Inc. Common Stock",
@@ -95019,7 +95019,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95853,7 +95853,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -97404,7 +97404,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97563,7 +97563,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97686,7 +97686,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -101346,7 +101346,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -105219,7 +105219,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -105653,6 +105653,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "SCFL",
+      "symbol": "SCFL",
+      "name": "Sterling Capital Large Cap Value Focused Factor ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "SCHA",
       "symbol": "SCHA",
       "name": "Schwab U.S. Small-Cap ETF",
@@ -105968,6 +105977,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "SCNC",
+      "symbol": "SCNC",
+      "name": "Sterling Capital North Carolina Intermediate Tax-Free ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "SCNM",
       "symbol": "SCNM",
       "name": "Sterling Capital National Municipal Bond ETF",
@@ -106022,6 +106040,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "SCSV",
+      "symbol": "SCSV",
+      "name": "Sterling Capital Small Cap Value ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "SCUB",
       "symbol": "SCUB",
       "name": "Sterling Capital Ultra Short Bond ETF",
@@ -106034,6 +106061,15 @@
       "directory_symbol": "SCUS",
       "symbol": "SCUS",
       "name": "Schwab Ultra-Short Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SCVA",
+      "symbol": "SCVA",
+      "name": "Sterling Capital Virginia Intermediate Tax-Free ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -107819,6 +107855,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "SMDS",
+      "symbol": "SMDS",
+      "name": "DS Smith plc American Depositary Shares, each representing five (5) ordinary shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "SMDV",
       "symbol": "SMDV",
       "name": "ProShares Russell 2000 Dividend Growers ETF",
@@ -108516,7 +108561,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -111483,7 +111528,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112359,7 +112404,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -116346,7 +116391,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-07T21:54:57.232312+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -121885,6 +121930,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5535,
+  "scan_requested_count": 5536,
   "test_mode": false
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "FEIM",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 69.78714161598609,
     "revenue_qoq_change": 52.29899987011299,
@@ -25,154 +25,279 @@
     "net_debt": -54445000.0,
     "net_debt_to_ebitda": -40.539836187639615,
     "debt_to_assets": 4.533230887437572,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
+    "market_cap": 649228608.0,
+    "enterprise_value": 609438848.0,
+    "forward_pe": 29.994793,
+    "trailing_pe": 230.36,
+    "ev_ebitda": 78.739,
+    "fcf_yield": -0.02834132657321225,
+    "eps_fy0": 1.23,
+    "revenue_fy0": 82700500.0,
+    "analysts_fy0": 1.0,
+    "eps_fy1": 1.92,
+    "revenue_fy1": 104350000.0,
+    "analysts_fy1": 1.0,
+    "forward_eps_growth": 56.09756097560976,
+    "forward_revenue_growth": 26.178197229762823,
     "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "eps_revision_90d": 23.076923076923062,
+    "eps_surprise_pct": 173.33333333333334,
+    "days_to_earnings": 1.0,
+    "forward_pe_historical_relative": 0.9189405227381523,
+    "ev_ebitda_historical_relative": 0.9172015329598007
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/FEIM/financials/",
-      "retrieved_at": "2026-12-07T23:28:45.696773+00:00",
+      "retrieved_at": "2026-12-08T22:01:48.212070+00:00",
       "period": "2026-07-31"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-07-31"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-07-31 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/FEIM/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
+    },
+    "ev_ebitda_historical_relative": {
+      "provider": "Derived from archived daily Yahoo observations",
+      "url": "https://finance.yahoo.com/quote/FEIM/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": [
+        "2026-10-15",
+        "2026-12-06"
+      ]
     }
   },
   "status": {
@@ -180,16 +305,15 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
     {
@@ -202,16 +326,45 @@
     }
   ],
   "insider_purchases": [],
-  "filings": [],
-  "warnings": [
-    "FCF yield omitted: quote/statement currency match unverified"
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-005208_39020"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004889_39020"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-004648_39020"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-003983_39020"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-003916_39020"
+    },
+    {
+      "date": "2026-09-09",
+      "type": "ARS",
+      "url": "https://finance.yahoo.com/sec-filing/FEIM/0001185185-26-003899_39020"
+    }
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "warnings": [],
+  "sector": "Technology",
+  "industry": "Communication Equipment",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:28:45.696773+00:00",
+    "fetch_date": "2026-12-08T22:01:48.212070+00:00",
     "report_period": "2026-07-31",
     "revenue_yoy_change": 69.78714161598609,
     "revenue_qoq_change": 52.29899987011299,
@@ -258,10 +411,24 @@
     "net_debt_to_ebitda": -40.539836187639615,
     "debt_to_assets": 4.533230887437572
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2026-12-09"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/FEIM/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 47,
+      "required": 20,
+      "median": 32.640625
+    },
+    "ev_ebitda": {
+      "prior_observations": 47,
+      "required": 20,
+      "median": 85.847
+    }
+  }
 }

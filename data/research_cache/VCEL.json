@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "ticker": "VCEL",
-  "retrieved_at": "2026-12-07T23:27:45.056841+00:00",
+  "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
   "metrics": {
     "revenue_yoy_change": 26.46993466957024,
     "revenue_qoq_change": 10.217281846702031,
@@ -25,154 +25,265 @@
     "net_debt": -79579000.0,
     "net_debt_to_ebitda": -1.643820619280742,
     "debt_to_assets": 17.537661232619755,
-    "market_cap": null,
-    "enterprise_value": null,
-    "forward_pe": null,
-    "trailing_pe": null,
-    "ev_ebitda": null,
-    "eps_fy0": null,
-    "revenue_fy0": null,
-    "analysts_fy0": null,
-    "eps_fy1": null,
-    "revenue_fy1": null,
-    "analysts_fy1": null,
-    "forward_eps_growth": null,
-    "forward_revenue_growth": null,
-    "eps_revision_30d": null,
-    "eps_revision_90d": null
+    "market_cap": 3210282752.0,
+    "enterprise_value": 3091868928.0,
+    "forward_pe": 66.78344,
+    "trailing_pe": 98.296875,
+    "ev_ebitda": 76.205,
+    "fcf_yield": 1.8033614006097365,
+    "eps_fy0": 0.746,
+    "revenue_fy0": 345271890.0,
+    "analysts_fy0": 5.0,
+    "eps_fy1": 0.942,
+    "revenue_fy1": 398336810.0,
+    "analysts_fy1": 5.0,
+    "forward_eps_growth": 26.27345844504021,
+    "forward_revenue_growth": 15.369024104452865,
+    "eps_revision_30d": 11.347517730496449,
+    "eps_revision_90d": 11.347517730496449,
+    "eps_surprise_pct": 382.1428571428572,
+    "days_to_earnings": 79.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/VCEL/financials/",
-      "retrieved_at": "2026-12-07T23:27:49.899486+00:00",
+      "retrieved_at": "2026-12-08T22:01:27.114638+00:00",
       "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/key-statistics/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/analysis/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/VCEL/calendar/",
+      "retrieved_at": "2026-12-08T22:01:20.329535+00:00",
+      "period": null
     }
   },
   "status": {
@@ -180,18 +291,23 @@
     "balance": "ok",
     "cashflow": "ok",
     "info": "ok",
-    "estimates": "missing",
-    "revenue_estimates": "missing",
-    "revisions": "missing",
-    "earnings_history": "missing",
-    "calendar": "missing",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
     "news": "unavailable",
     "news_search": "ok",
-    "insiders": "missing",
-    "filings": "missing",
-    "fmp_estimates": "not_configured"
+    "insiders": "ok",
+    "filings": "ok"
   },
   "news": [
+    {
+      "title": "CORT's Lifyorli Combo Gets EU Nod in Platinum-Resistant Ovarian Cancer",
+      "url": "https://finance.yahoo.com/healthcare/articles/corts-lifyorli-combo-gets-eu-145400350.html",
+      "published_at": "2026-12-08T14:54:00+00:00",
+      "categories": []
+    },
     {
       "title": "Vericel Corporation (VCEL) Is Up 6.69% in One Week: What You Should Know",
       "url": "https://finance.yahoo.com/markets/stocks/articles/vericel-corporation-vcel-6-69-160005195.html",
@@ -233,25 +349,23 @@
       "url": "https://finance.yahoo.com/healthcare/articles/azns-orpathys-tagrisso-combo-gets-145200799.html",
       "published_at": "2026-11-30T14:52:00+00:00",
       "categories": []
-    },
-    {
-      "title": "FDA Accepts GSK's sNDA for Jideytro in First-Line ROS1-positive NSCLC",
-      "url": "https://finance.yahoo.com/healthcare/articles/fda-accepts-gsks-snda-jideytro-142000766.html",
-      "published_at": "2026-11-30T14:20:00+00:00",
-      "categories": []
     }
   ],
   "insider_purchases": [],
-  "filings": [],
-  "warnings": [
-    "FCF yield omitted: quote/statement currency match unverified"
+  "filings": [
+    {
+      "date": "2026-11-05",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/VCEL/0001628280-26-070657_887359"
+    }
   ],
-  "sector": "Unknown",
-  "industry": "Unknown",
+  "warnings": [],
+  "sector": "Healthcare",
+  "industry": "Biotechnology",
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-07T23:27:49.899486+00:00",
+    "fetch_date": "2026-12-08T22:01:27.114638+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 26.46993466957024,
     "revenue_qoq_change": 10.217281846702031,
@@ -299,10 +413,22 @@
     "net_debt_to_ebitda": -1.643820619280742,
     "debt_to_assets": 17.537661232619755
   },
-  "currency": null,
-  "financial_currency": null,
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/VCEL/insider-transactions/",
-  "fmp_configured": false
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 11,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 11,
+      "required": 20
+    }
+  }
 }
