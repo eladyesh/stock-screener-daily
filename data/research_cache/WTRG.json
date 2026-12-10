@@ -1,0 +1,490 @@
+{
+  "schema_version": 1,
+  "ticker": "WTRG",
+  "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+  "metrics": {
+    "revenue_yoy_change": 6.559308637212746,
+    "revenue_qoq_change": -4.256725954782292,
+    "gross_margin": 65.06904971303888,
+    "operating_margin": 37.913693269349956,
+    "net_margin": 20.429625169943552,
+    "inventory_yoy_change": 2.678658082883123,
+    "inventory_qoq_change": 32.6423787782224,
+    "free_cash_flow_ttm": -520328000.0,
+    "operating_cash_flow_ttm": 1024341000.0,
+    "revenue_ttm": 2599981000.0,
+    "net_income_ttm": 566628000.0,
+    "ebitda_ttm": 1371297000.0,
+    "total_debt": 8717576000.0,
+    "cash": 9320000.0,
+    "total_assets": 20294598000.0,
+    "margin_change": 2.713298414188344,
+    "operating_margin_yoy_change": 2.320124687612285,
+    "inventory_to_sales_ratio": 0.24978701719799234,
+    "fcf_margin": -20.012761631719616,
+    "net_debt": 8708256000.0,
+    "net_debt_to_ebitda": 6.350379239508291,
+    "debt_to_assets": 42.955154864363415,
+    "market_cap": 13562769408.0,
+    "enterprise_value": 22287966208.0,
+    "forward_pe": 19.897738,
+    "trailing_pe": 23.919191,
+    "ev_ebitda": 16.085,
+    "fcf_yield": -3.8364436078451982,
+    "eps_fy0": 2.2275,
+    "revenue_fy0": 2563200000.0,
+    "analysts_fy0": 4.0,
+    "eps_fy1": 2.38017,
+    "revenue_fy1": 2702933330.0,
+    "analysts_fy1": 6.0,
+    "forward_eps_growth": 6.853872053872068,
+    "forward_revenue_growth": 5.451518804619226,
+    "eps_revision_30d": 0.029838702898987712,
+    "eps_revision_90d": -0.11079355886537412,
+    "eps_surprise_pct": 10.29838616045513,
+    "days_to_earnings": 77.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/financials/",
+      "retrieved_at": "2026-12-10T01:02:20.525263+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/key-statistics/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/analysis/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/WTRG/calendar/",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Essential Utilities (WTRG) Stock Could Be 14% Overvalued On Dividends",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-wtrg-stock-could-221202304.html",
+      "published_at": "2026-12-09T22:12:02+00:00",
+      "categories": []
+    },
+    {
+      "title": "Essential Utilities (WTRG) Pushes Bill Aid Recertification, Is The Stock Above Fair Value?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-wtrg-pushes-bill-211430412.html",
+      "published_at": "2026-12-09T21:14:30+00:00",
+      "categories": []
+    },
+    {
+      "title": "Will CWT's Expanding Customer Base Support Long-Term Growth?",
+      "url": "https://finance.yahoo.com/real-estate/articles/cwts-expanding-customer-support-long-172100345.html",
+      "published_at": "2026-12-09T17:21:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Can SBS' New Tariff Decision Strengthen Its Investment Recovery Path?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/sbs-tariff-decision-strengthen-investment-174300176.html",
+      "published_at": "2026-12-08T17:43:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Should You Buy SBS for Its Discount Despite Rising Financing Costs?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-sbs-discount-despite-rising-172700461.html",
+      "published_at": "2026-12-08T17:27:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "4 High-Yield Utility Stocks With Dividends Safe Enough for Retirees",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/4-high-yield-utility-stocks-144718158.html",
+      "published_at": "2026-12-08T14:47:18+00:00",
+      "categories": []
+    },
+    {
+      "title": "Essential Utilities or TXNM Energy: I Can Only Pick One Dividend Stock for the Next 10 Years. Here\u2019s Mine",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-txnm-energy-only-152256519.html",
+      "published_at": "2026-12-07T15:22:56+00:00",
+      "categories": []
+    },
+    {
+      "title": "Essential Utilities or UGI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/essential-utilities-ugi-only-pick-152230491.html",
+      "published_at": "2026-12-07T15:22:30+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-24",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000569_78128"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000564_78128"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001410636-26-000164_78128"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000544_78128"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000537_78128"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001193125-26-434246_78128"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000526_78128"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001193125-26-422896_78128"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000521_78128"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001552781-26-000503_78128"
+    },
+    {
+      "date": "2026-09-18",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001193125-26-395563_78128"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "425",
+      "url": "https://finance.yahoo.com/sec-filing/WTRG/0001410636-26-000144_78128"
+    }
+  ],
+  "warnings": [],
+  "sector": "Utilities",
+  "industry": "Utilities - Regulated Water",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-10T01:02:20.525263+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 6.559308637212746,
+    "revenue_qoq_change": -4.256725954782292,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 65.06904971303888,
+    "operating_margin": 37.913693269349956,
+    "net_margin": 20.429625169943552,
+    "inventory_yoy_change": 2.678658082883123,
+    "inventory_qoq_change": 32.6423787782224,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -520328000.0,
+    "operating_cash_flow_ttm": 1024341000.0,
+    "revenue_ttm": 2599981000.0,
+    "net_income_ttm": 566628000.0,
+    "ebitda_ttm": 1371297000.0,
+    "total_debt": 8717576000.0,
+    "cash": 9320000.0,
+    "total_assets": 20294598000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 476971000.0,
+      "2025-12-31": 699111000.0,
+      "2026-03-31": 861759000.0,
+      "2026-06-30": 530854000.0,
+      "2026-09-30": 508257000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 123644000.0,
+      "2025-12-31": 112453000.0,
+      "2026-03-31": 72196000.0,
+      "2026-06-30": 95713000.0,
+      "2026-09-30": 126956000.0
+    },
+    "margin_change": 2.713298414188344,
+    "operating_margin_yoy_change": 2.320124687612285,
+    "inventory_to_sales_ratio": 0.24978701719799234,
+    "fcf_margin": -20.012761631719616,
+    "net_debt": 8708256000.0,
+    "net_debt_to_ebitda": 6.350379239508291,
+    "debt_to_assets": 42.955154864363415
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/WTRG/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

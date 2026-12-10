@@ -1,15 +1,11 @@
 {
   "schema_version": 1,
   "ticker": "IBN",
-  "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+  "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
   "metrics": {
     "revenue_yoy_change": 16.033292423869817,
     "revenue_qoq_change": 4.658922257201348,
-    "eps_yoy_change": 22.095548317046678,
-    "eps_qoq_change": 5.636449037106628,
-    "latest_eps": 44.98,
     "net_margin": 40.6771868821316,
-    "shares_yoy_change": 0.15209578182000527,
     "revenue_ttm": 1495538500000.0,
     "net_income_ttm": 590662800000.0,
     "total_debt": 2955614200000.0,
@@ -17,203 +13,179 @@
     "total_assets": 32929529900000.0,
     "net_debt": 202993800000.0,
     "debt_to_assets": 8.975573623357436,
-    "market_cap": 134110699520.0,
-    "enterprise_value": 531343638528.0,
-    "forward_pe": 18.554327,
-    "trailing_pe": 20.736113,
+    "market_cap": 134787768320.0,
+    "enterprise_value": 534393552896.0,
+    "forward_pe": 18.24718,
+    "trailing_pe": 21.073032,
     "ev_ebitda": null,
-    "eps_fy0": 1.73226,
-    "revenue_fy0": 1383038546340.0,
+    "eps_fy0": 1.75576,
+    "revenue_fy0": 1383176459630.0,
     "analysts_fy0": 2.0,
-    "eps_fy1": 2.01166,
-    "revenue_fy1": 1639777493750.0,
+    "eps_fy1": 2.05566,
+    "revenue_fy1": 1640339501360.0,
     "analysts_fy1": 2.0,
-    "forward_eps_growth": 16.129218477595742,
-    "forward_revenue_growth": 18.563397823540086,
-    "eps_revision_30d": 8.110170630122271,
-    "eps_revision_90d": 8.797187669010276,
+    "forward_eps_growth": 17.080922221715955,
+    "forward_revenue_growth": 18.592207808307503,
+    "eps_revision_30d": 2.187248342165171,
+    "eps_revision_90d": 9.343617021276597,
     "eps_surprise_pct": 13.407894736842096,
-    "days_to_earnings": 41.0
+    "days_to_earnings": 35.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/financials/",
-      "retrieved_at": "2026-12-04T18:34:54.819584+00:00",
+      "retrieved_at": "2026-12-10T01:02:17.102678+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/key-statistics/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": null
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/analysis/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/IBN/calendar/",
-      "retrieved_at": "2026-12-04T18:34:11.918480+00:00",
+      "retrieved_at": "2026-12-10T01:01:15.216286+00:00",
       "period": null
     }
   },
@@ -234,53 +206,51 @@
   },
   "news": [
     {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153840509.html",
+      "published_at": "2026-12-09T15:38:40+00:00",
+      "categories": []
+    },
+    {
+      "title": "AM Best Upgrades Credit Ratings of ICICI Lombard General Insurance Company Limited",
+      "url": "https://finance.yahoo.com/healthcare/articles/am-best-upgrades-credit-ratings-153000942.html",
+      "published_at": "2026-12-09T15:30:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "ICICI Life Insurance Launched Global Wealth Accelerator, enabling NRI customers to build wealth in US Dollars through globally diversified investments with life insurance protection.",
+      "url": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-launched-global-101300274.html",
+      "published_at": "2026-12-09T10:13:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Tuesday Trading",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154246654.html",
+      "published_at": "2026-12-08T15:42:46+00:00",
+      "categories": []
+    },
+    {
+      "title": "The Zacks Analyst Blog Highlights ICICI Bank, ParkerHannifin and Quanta Services",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-icici-140000928.html",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "ICICI Life Insurance disbursed over \u20b9660 crore as loan against traditional polices first seven months of FY2027, up by 21% YoY",
+      "url": "https://finance.yahoo.com/healthcare/articles/icici-life-insurance-disbursed-over-085300821.html",
+      "published_at": "2026-12-07T08:53:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who\u2019s Right?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/9-big-funds-bought-hdfc-133550205.html",
+      "published_at": "2026-12-06T13:35:50+00:00",
+      "categories": []
+    },
+    {
       "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Friday Trading",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154744930.html",
       "published_at": "2026-12-04T15:47:44+00:00",
-      "categories": []
-    },
-    {
-      "title": "3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-indian-bank-stocks-facing-111417182.html",
-      "published_at": "2026-12-04T11:14:17+00:00",
-      "categories": []
-    },
-    {
-      "title": "Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154230636.html",
-      "published_at": "2026-12-02T15:42:30+00:00",
-      "categories": []
-    },
-    {
-      "title": "Tradeweb Markets Adds Indian Government Bond Trading to Platform",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/tradeweb-markets-adds-indian-government-101148031.html",
-      "published_at": "2026-12-01T10:11:48+00:00",
-      "categories": []
-    },
-    {
-      "title": "Tradeweb Expands Local Currency Cash Coverage with Indian Government Bonds",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/tradeweb-expands-local-currency-cash-070000114.html",
-      "published_at": "2026-12-01T07:00:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Asian Equities Traded in the US as American Depositary Receipts Rise in Monday Trading",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154045924.html",
-      "published_at": "2026-11-30T15:40:45+00:00",
-      "categories": []
-    },
-    {
-      "title": "Why Is UBS (UBS) Down 5.7% Since Last Earnings Report?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-ubs-ubs-down-5-153020515.html",
-      "published_at": "2026-11-27T15:30:20+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "SBI, HDFC, and ICICI retain systemically important bank status",
-      "url": "https://finance.yahoo.com/news/sbi-hdfc-icici-retain-systemically-115304861.html",
-      "published_at": "2026-11-24T11:53:04+00:00",
       "categories": []
     }
   ],
@@ -355,16 +325,6 @@
       "date": "2026-09-22",
       "type": "6-K",
       "url": "https://finance.yahoo.com/sec-filing/IBN/0000950103-26-014340_1103838"
-    },
-    {
-      "date": "2026-09-10",
-      "type": "6-K",
-      "url": "https://finance.yahoo.com/sec-filing/IBN/0000950103-26-013741_1103838"
-    },
-    {
-      "date": "2026-09-08",
-      "type": "6-K",
-      "url": "https://finance.yahoo.com/sec-filing/IBN/0000950103-26-013641_1103838"
     }
   ],
   "warnings": [
@@ -375,19 +335,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:34:54.819584+00:00",
+    "fetch_date": "2026-12-10T01:02:17.102678+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 16.033292423869817,
     "revenue_qoq_change": 4.658922257201348,
-    "eps_yoy_change": 22.095548317046678,
-    "eps_qoq_change": 5.636449037106628,
-    "latest_eps": 44.98,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": null,
     "operating_margin": null,
     "net_margin": 40.6771868821316,
     "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "shares_yoy_change": 0.15209578182000527,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": null,
     "operating_cash_flow_ttm": null,
     "revenue_ttm": 1495538500000.0,
@@ -406,15 +366,7 @@
       "2026-06-30": 383657400000.0,
       "2026-09-30": 401531700000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 36.84,
-      "2025-12-31": 34.58,
-      "2026-03-31": 40.72,
-      "2026-06-30": 42.58,
-      "2026-09-30": 44.98
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {},
     "margin_change": null,
     "operating_margin_yoy_change": null,
@@ -432,7 +384,7 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 3,
+      "prior_observations": 4,
       "required": 20
     }
   }
