@@ -1,29 +1,53 @@
 {
   "data": {
-    "ticker": "ASTS",
-    "fetch_date": "2026-07-22T14:21:07.657596",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:43:28.636024+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 187.1361693466314,
+    "revenue_qoq_change": 34.26713197969544,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 40.185723399730634,
+    "operating_margin": -398.52082890290876,
+    "net_margin": -312.79979206540486,
+    "inventory_yoy_change": 625.6591639871383,
+    "inventory_qoq_change": 177.96037583136854,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -1888544000.0,
+    "operating_cash_flow_ttm": -249508000.0,
+    "revenue_ttm": 142881000.0,
+    "net_income_ttm": -628267000.0,
+    "ebitda_ttm": -635922000.0,
+    "total_debt": 4118731000.0,
+    "cash": 2798911000.0,
+    "total_assets": 6770248000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-03-31 00:00:00": 718000.0,
-      "2025-06-30 00:00:00": 1156000.0,
-      "2025-09-30 00:00:00": 14739000.0,
-      "2025-12-31 00:00:00": 54305000.0,
-      "2026-03-31 00:00:00": 14735000.0
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 14739000.0,
+      "2025-12-31": 54305000.0,
+      "2026-03-31": 14735000.0,
+      "2026-06-30": 31520000.0,
+      "2026-09-30": 42321000.0
     },
-    "revenue_qoq_change": -72.86621858024122,
-    "revenue_yoy_change": 1952.2284122562673,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -0.2,
-      "2025-06-30 00:00:00": -0.41,
-      "2025-09-30 00:00:00": -0.45,
-      "2025-12-31 00:00:00": -0.26,
-      "2026-03-31 00:00:00": -0.66
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-09-30": 10885000.0,
+      "2025-12-31": 12007000.0,
+      "2026-03-31": 16756000.0,
+      "2026-06-30": 28417000.0,
+      "2026-09-30": 78988000.0
     },
-    "eps_qoq_change": -153.84615384615387,
-    "eps_yoy_change": -229.99999999999997,
-    "gross_margin": 20.94,
-    "margin_change": -24.89,
-    "operating_margin": -1013.99,
-    "inventory_breakdown_available": false
+    "margin_change": 14.954124414959058,
+    "operating_margin_yoy_change": 142.0585862541575,
+    "inventory_to_sales_ratio": 1.8664020226365161,
+    "fcf_margin": -1321.7600660689666,
+    "net_debt": 1319820000.0,
+    "debt_to_assets": 60.83574781898684,
+    "ticker": "ASTS"
   },
-  "fetched_at": "2026-07-22T14:21:07.658947"
+  "fetched_at": "2026-12-11T01:43:28.640249"
 }

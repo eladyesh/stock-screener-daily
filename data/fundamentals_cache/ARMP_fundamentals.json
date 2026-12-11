@@ -1,31 +1,46 @@
 {
   "data": {
-    "ticker": "ARMP",
-    "fetch_date": "2026-06-29T16:05:59.469004",
-    "quarterly_revenue": {
-      "2024-09-30 00:00:00": NaN,
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:42:44.561470+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-09-30 00:00:00": NaN,
-      "2024-12-31 00:00:00": -0.23,
-      "2025-03-31 00:00:00": -0.2,
-      "2025-06-30 00:00:00": -0.45,
-      "2025-09-30 00:00:00": -0.74,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -3.16
-    },
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -1480.0,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -26861000.0,
+    "operating_cash_flow_ttm": -26638000.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -110646000.0,
+    "ebitda_ttm": -84020000.0,
+    "total_debt": 251583000.0,
+    "cash": 18317000.0,
+    "total_assets": 84478000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": 233266000.0,
+    "debt_to_assets": 297.8088969909325,
+    "ticker": "ARMP"
   },
-  "fetched_at": "2026-06-29T16:05:59.469991"
+  "fetched_at": "2026-12-11T01:42:44.565587"
 }

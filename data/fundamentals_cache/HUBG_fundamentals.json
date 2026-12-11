@@ -1,25 +1,42 @@
 {
   "data": {
-    "ticker": "HUBG",
-    "fetch_date": "2026-08-13T13:54:44.493728",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:16:10.251346+00:00",
+    "report_period": "2025-09-30",
+    "revenue_yoy_change": null,
+    "revenue_qoq_change": 3.185343533028284,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 8.171677567373214,
+    "operating_margin": 4.16245762421669,
+    "net_margin": 3.055550799575386,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 498759000.0,
+    "cash": 119699000.0,
+    "total_assets": 2900721000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-12-31 00:00:00": 973510000.0,
-      "2025-03-31 00:00:00": 915216000.0,
-      "2025-06-30 00:00:00": 905648000.0,
-      "2025-09-30 00:00:00": 934496000.0
+      "2025-03-31": 915216000.0,
+      "2025-06-30": 905648000.0,
+      "2025-09-30": 934496000.0
     },
-    "revenue_qoq_change": 3.185343533028285,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": 0.4,
-      "2025-03-31 00:00:00": 0.44,
-      "2025-06-30 00:00:00": 0.42,
-      "2025-09-30 00:00:00": 0.47
-    },
-    "eps_qoq_change": 11.904761904761903,
-    "gross_margin": 8.17,
-    "margin_change": -0.0,
-    "operating_margin": 4.16,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": -0.004457089800434133,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": 379060000.0,
+    "debt_to_assets": 17.194311345351725,
+    "ticker": "HUBG"
   },
-  "fetched_at": "2026-08-13T13:54:44.494993"
+  "fetched_at": "2026-12-11T02:16:10.252714"
 }

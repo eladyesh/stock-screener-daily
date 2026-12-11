@@ -1,26 +1,46 @@
 {
   "data": {
-    "ticker": "NBHC",
-    "fetch_date": "2026-08-14T14:00:00.552138",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:32:10.453189+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 15.708616885163828,
+    "revenue_qoq_change": -2.3022968170218094,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": -7.01997580147595,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 160776000.0,
+    "operating_cash_flow_ttm": 182424000.0,
+    "revenue_ttm": 477794000.0,
+    "net_income_ttm": 54558000.0,
+    "ebitda_ttm": null,
+    "total_debt": 326884000.0,
+    "cash": 364798000.0,
+    "total_assets": 12727140000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": 103207000.0,
-      "2025-09-30 00:00:00": 107858000.0,
-      "2025-12-31 00:00:00": 99548000.0,
-      "2026-03-31 00:00:00": 125703000.0,
-      "2026-06-30 00:00:00": 127742000.0
+      "2025-06-30": null,
+      "2025-09-30": 107858000.0,
+      "2025-12-31": 99548000.0,
+      "2026-03-31": 125703000.0,
+      "2026-06-30": 127742000.0,
+      "2026-09-30": 124801000.0
     },
-    "revenue_qoq_change": 1.62207743649714,
-    "revenue_yoy_change": 23.77261232280756,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.88,
-      "2025-09-30 00:00:00": 0.92,
-      "2025-12-31 00:00:00": 0.42,
-      "2026-03-31 00:00:00": 0.46,
-      "2026-06-30 00:00:00": 0.58
-    },
-    "eps_qoq_change": 26.08695652173912,
-    "eps_yoy_change": -34.09090909090909,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 33.64964817473639,
+    "net_debt": -37914000.0,
+    "debt_to_assets": 2.568401070468306,
+    "ticker": "NBHC"
   },
-  "fetched_at": "2026-08-14T14:00:00.552839"
+  "fetched_at": "2026-12-11T02:32:10.456561"
 }

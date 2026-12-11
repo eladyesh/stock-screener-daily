@@ -1,26 +1,46 @@
 {
   "data": {
-    "ticker": "MBI",
-    "fetch_date": "2026-07-15T14:36:56.074746",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 14000000.0,
-      "2025-06-30 00:00:00": 23000000.0,
-      "2025-09-30 00:00:00": 15000000.0,
-      "2025-12-31 00:00:00": 28000000.0,
-      "2026-03-31 00:00:00": 24000000.0
-    },
-    "revenue_qoq_change": -14.285714285714285,
-    "revenue_yoy_change": 71.42857142857143,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -1.28,
-      "2025-06-30 00:00:00": -1.12,
-      "2025-09-30 00:00:00": -0.17,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.8
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:27:21.262041+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 73.33333333333334,
+    "revenue_qoq_change": -3.703703703703709,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 37.5,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": -92.3076923076923,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -120000000.0,
+    "operating_cash_flow_ttm": -120000000.0,
+    "revenue_ttm": 105000000.0,
+    "net_income_ttm": -163000000.0,
+    "ebitda_ttm": null,
+    "total_debt": 3429000000.0,
+    "cash": 1337000000.0,
+    "total_assets": 1830000000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 15000000.0,
+      "2025-12-31": 28000000.0,
+      "2026-03-31": 24000000.0,
+      "2026-06-30": 27000000.0,
+      "2026-09-30": 26000000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -114.28571428571428,
+    "net_debt": 2092000000.0,
+    "debt_to_assets": 187.37704918032787,
+    "ticker": "MBI"
   },
-  "fetched_at": "2026-07-15T14:36:56.075388"
+  "fetched_at": "2026-12-11T02:27:21.265193"
 }

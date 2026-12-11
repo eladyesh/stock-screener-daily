@@ -1,16 +1,44 @@
 {
   "data": {
-    "ticker": "HOS",
-    "fetch_date": "2026-09-09T16:53:01.125009",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:15:19.000085+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 47.321661744912525,
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 59.63775946765028,
+    "operating_margin": -21.030813967362217,
+    "net_margin": -29.211395611251067,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 1051279000.0,
+    "cash": 471551000.0,
+    "total_assets": 3706910000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-12-31 00:00:00": 160869000.0,
-      "2025-09-30 00:00:00": 199116000.0
+      "2025-09-30": 199116000.0,
+      "2026-09-30": 293341000.0
     },
-    "revenue_qoq_change": 23.775245696809204,
-    "gross_margin": 82.81,
-    "margin_change": 0.06,
-    "operating_margin": 30.34,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-09-30": null,
+      "2026-09-30": 21615000.0
+    },
+    "margin_change": null,
+    "operating_margin_yoy_change": -51.37141944356704,
+    "inventory_to_sales_ratio": 0.07368557412703985,
+    "net_debt": 579728000.0,
+    "debt_to_assets": 28.35998176378709,
+    "ticker": "HOS"
   },
-  "fetched_at": "2026-09-09T16:53:01.125854"
+  "fetched_at": "2026-12-11T02:15:19.001344"
 }

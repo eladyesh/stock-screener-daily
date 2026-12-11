@@ -1,31 +1,45 @@
 {
   "data": {
-    "ticker": "IDN",
-    "fetch_date": "2026-08-18T13:27:19.649371",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 4894000.0,
-      "2025-06-30 00:00:00": 5123000.0,
-      "2025-09-30 00:00:00": 6014000.0,
-      "2025-12-31 00:00:00": 6635000.0,
-      "2026-03-31 00:00:00": 5524000.0
-    },
-    "revenue_qoq_change": -16.74453654860588,
-    "revenue_yoy_change": 12.872905598692277,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.02,
-      "2025-06-30 00:00:00": -0.01,
-      "2025-09-30 00:00:00": 0.01,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.03
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:17:18.239703+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -2.6042553191489404,
+    "revenue_qoq_change": -3.458748101906528,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 250.0,
-    "gross_margin": 90.97,
-    "margin_change": -0.44,
-    "operating_margin": 9.81,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": 91.17441454037049,
+    "operating_margin": 6.413841314225794,
+    "net_margin": 8.231387626703949,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 5600000.0,
+    "operating_cash_flow_ttm": 5678000.0,
+    "revenue_ttm": 23795000.0,
+    "net_income_ttm": 3322000.0,
+    "ebitda_ttm": 3734000.0,
+    "total_debt": null,
+    "cash": 13172000.0,
+    "total_assets": 26954000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 5875000.0,
+      "2025-12-31": 6626000.0,
+      "2026-03-31": 5520000.0,
+      "2026-06-30": 5927000.0,
+      "2026-09-30": 5722000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": -0.33899865348811886,
+    "operating_margin_yoy_change": 2.3627774844385607,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 23.53435595713385,
+    "ticker": "IDN"
   },
-  "fetched_at": "2026-08-18T13:27:19.650536"
+  "fetched_at": "2026-12-11T02:17:18.243853"
 }

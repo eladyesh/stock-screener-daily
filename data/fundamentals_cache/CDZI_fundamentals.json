@@ -1,41 +1,53 @@
 {
   "data": {
-    "ticker": "CDZI",
-    "fetch_date": "2026-08-18T13:10:16.897439",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 2954000.0,
-      "2025-06-30 00:00:00": 4126000.0,
-      "2025-09-30 00:00:00": 4149000.0,
-      "2025-12-31 00:00:00": 5084000.0,
-      "2026-03-31 00:00:00": 1632000.0
-    },
-    "revenue_qoq_change": -67.89929189614476,
-    "revenue_yoy_change": -44.75287745429925,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.14,
-      "2025-06-30 00:00:00": -0.11,
-      "2025-09-30 00:00:00": -0.1,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.12
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:52:40.781530+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -62.11135213304411,
+    "revenue_qoq_change": 60.57201225740552,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 14.285714285714295,
-    "gross_margin": 26.04,
-    "margin_change": -6.98,
-    "operating_margin": -418.81,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 3052000.0,
-      "2025-06-30 00:00:00": 3011000.0,
-      "2025-09-30 00:00:00": 2795000.0,
-      "2025-12-31 00:00:00": 1138000.0,
-      "2026-03-31 00:00:00": 1468000.0
+    "latest_eps": null,
+    "gross_margin": 19.338422391857506,
+    "operating_margin": -591.3486005089059,
+    "net_margin": -910.2417302798981,
+    "inventory_yoy_change": -16.63685152057245,
+    "inventory_qoq_change": 18.094272681196145,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -31865000.0,
+    "operating_cash_flow_ttm": -27121000.0,
+    "revenue_ttm": 9267000.0,
+    "net_income_ttm": -44075000.0,
+    "ebitda_ttm": -30086000.0,
+    "total_debt": 132607000.0,
+    "cash": 5909000.0,
+    "total_assets": 140712000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 4149000.0,
+      "2025-12-31": 5084000.0,
+      "2026-03-31": 1632000.0,
+      "2026-06-30": 979000.0,
+      "2026-09-30": 1572000.0
     },
-    "inventory_qoq_change": 29.0,
-    "inventory_to_sales_ratio": 0.9,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 2795000.0,
+      "2025-12-31": 1138000.0,
+      "2026-03-31": 1468000.0,
+      "2026-06-30": 1973000.0,
+      "2026-09-30": 2330000.0
+    },
+    "margin_change": 21.789903495024003,
+    "operating_margin_yoy_change": -473.3442621141119,
+    "inventory_to_sales_ratio": 1.4821882951653944,
+    "fcf_margin": -343.85453760656094,
+    "net_debt": 126698000.0,
+    "debt_to_assets": 94.24000795952016,
+    "ticker": "CDZI"
   },
-  "fetched_at": "2026-08-18T13:10:16.898892"
+  "fetched_at": "2026-12-11T01:52:40.785792"
 }

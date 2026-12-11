@@ -1,29 +1,46 @@
 {
   "data": {
-    "ticker": "ALMS",
-    "fetch_date": "2026-08-14T13:24:15.748799",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 17389000.0,
-      "2025-06-30 00:00:00": 2666000.0,
-      "2025-09-30 00:00:00": 2066000.0,
-      "2025-12-31 00:00:00": 1929000.0,
-      "2026-03-31 00:00:00": 1741000.0
-    },
-    "revenue_qoq_change": -9.745982374287196,
-    "revenue_yoy_change": -89.98792339985047,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -1.818928,
-      "2025-06-30 00:00:00": 0.570161,
-      "2025-09-30 00:00:00": -1.06,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.74
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:40:05.630291+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -7.6960309777347575,
+    "revenue_qoq_change": 14.741275571600475,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 59.31669642778604,
-    "operating_margin": -5652.44,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": -5195.3854221289985,
+    "net_margin": -4975.406397482958,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -320925000.0,
+    "operating_cash_flow_ttm": -320060000.0,
+    "revenue_ttm": 7239000.0,
+    "net_income_ttm": -423086000.0,
+    "ebitda_ttm": -355642000.0,
+    "total_debt": 35306000.0,
+    "cash": 431338000.0,
+    "total_assets": 488711000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 2066000.0,
+      "2025-12-31": 1929000.0,
+      "2026-03-31": 1741000.0,
+      "2026-06-30": 1662000.0,
+      "2026-09-30": 1907000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": 385.0598828080783,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -4433.27807708247,
+    "net_debt": -396032000.0,
+    "debt_to_assets": 7.224310482064042,
+    "ticker": "ALMS"
   },
-  "fetched_at": "2026-08-14T13:24:15.749794"
+  "fetched_at": "2026-12-11T01:40:05.634497"
 }

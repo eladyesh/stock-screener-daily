@@ -1,41 +1,55 @@
 {
   "data": {
-    "ticker": "AMPG",
-    "fetch_date": "2026-08-12T13:28:31.014337",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 3599099.0,
-      "2025-06-30 00:00:00": 11025927.0,
-      "2025-09-30 00:00:00": 6093832.0,
-      "2025-12-31 00:00:00": 4477072.0,
-      "2026-03-31 00:00:00": 5349446.0
-    },
-    "revenue_qoq_change": 19.485369009030904,
-    "revenue_yoy_change": 48.63292173957982,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.09,
-      "2025-06-30 00:00:00": -0.09,
-      "2025-09-30 00:00:00": -0.01,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.06
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:40:52.579157+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 8.0221279483911,
+    "revenue_qoq_change": -18.43397937073339,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 33.33333333333333,
-    "gross_margin": 47.98,
-    "margin_change": 25.21,
-    "operating_margin": -30.27,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 7146080.0,
-      "2025-06-30 00:00:00": 7855671.0,
-      "2025-09-30 00:00:00": 8875881.0,
-      "2025-12-31 00:00:00": 8908504.0,
-      "2026-03-31 00:00:00": 9861891.0
+    "latest_eps": null,
+    "gross_margin": 34.1648326891435,
+    "operating_margin": -30.236178630398197,
+    "net_margin": -28.66826267145924,
+    "inventory_yoy_change": 19.392993213856748,
+    "inventory_qoq_change": 10.9000078173916,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -12552986.0,
+    "operating_cash_flow_ttm": -11902868.0,
+    "revenue_ttm": 24479584.0,
+    "net_income_ttm": -9703997.0,
+    "ebitda_ttm": -8183463.0,
+    "total_debt": 3794772.0,
+    "cash": 30268333.0,
+    "total_assets": 76132104.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 6093832.0,
+      "2025-12-31": 4477072.0,
+      "2026-03-31": 5349446.0,
+      "2026-06-30": 8070379.0,
+      "2026-09-30": 6582687.0
     },
-    "inventory_qoq_change": 10.7,
-    "inventory_to_sales_ratio": 1.844,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 8875881.0,
+      "2025-12-31": 8908504.0,
+      "2026-03-31": 9861891.0,
+      "2026-06-30": 9555617.0,
+      "2026-09-30": 10597180.0
+    },
+    "margin_change": 6.235388483363327,
+    "operating_margin_yoy_change": -26.605359795878307,
+    "inventory_to_sales_ratio": 1.6098562790544348,
+    "fcf_margin": -51.27940899649275,
+    "net_debt": -26473561.0,
+    "debt_to_assets": 4.984457016976702,
+    "ticker": "AMPG"
   },
-  "fetched_at": "2026-08-12T13:28:31.016069"
+  "fetched_at": "2026-12-11T01:40:52.583450"
 }

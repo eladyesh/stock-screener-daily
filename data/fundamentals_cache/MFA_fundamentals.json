@@ -1,28 +1,46 @@
 {
   "data": {
-    "ticker": "MFA",
-    "fetch_date": "2026-08-14T13:57:28.339732",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:28:23.533772+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -213.38526820837575,
+    "revenue_qoq_change": -212.4325361299399,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 468610000.0,
+    "operating_cash_flow_ttm": 468610000.0,
+    "revenue_ttm": 104987000.0,
+    "net_income_ttm": -11557000.0,
+    "ebitda_ttm": null,
+    "total_debt": 6173086000.0,
+    "cash": 119548000.0,
+    "total_assets": 13541288000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 64942000.0,
-      "2025-09-30 00:00:00": 77533000.0,
-      "2025-12-31 00:00:00": 81321000.0,
-      "2026-03-31 00:00:00": 33387000.0,
-      "2026-06-30 00:00:00": 78190000.0
+      "2025-06-30": null,
+      "2025-09-30": 77533000.0,
+      "2025-12-31": 81321000.0,
+      "2026-03-31": 33387000.0,
+      "2026-06-30": 78190000.0,
+      "2026-09-30": -87911000.0
     },
-    "revenue_qoq_change": 134.19294935154403,
-    "revenue_yoy_change": 20.399741307628343,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.21,
-      "2025-09-30 00:00:00": 0.35,
-      "2025-12-31 00:00:00": 0.42,
-      "2026-03-31 00:00:00": -0.11,
-      "2026-06-30 00:00:00": 0.34
-    },
-    "eps_qoq_change": 409.09090909090907,
-    "eps_yoy_change": 61.90476190476192,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 446.35050053816184,
+    "net_debt": 6053538000.0,
+    "debt_to_assets": 45.58714060287323,
+    "ticker": "MFA"
   },
-  "fetched_at": "2026-08-14T13:57:28.340403"
+  "fetched_at": "2026-12-11T02:28:23.536982"
 }

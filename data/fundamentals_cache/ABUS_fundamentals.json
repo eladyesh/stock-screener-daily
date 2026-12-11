@@ -1,27 +1,46 @@
 {
   "data": {
-    "ticker": "ABUS",
-    "fetch_date": "2026-07-08T14:32:16.477707",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 1764000.0,
-      "2025-06-30 00:00:00": 10739000.0,
-      "2025-09-30 00:00:00": 529000.0,
-      "2025-12-31 00:00:00": 1051000.0,
-      "2026-03-31 00:00:00": 179126000.0
-    },
-    "revenue_qoq_change": 16943.38725023787,
-    "revenue_yoy_change": 10054.535147392291,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -0.13,
-      "2025-06-30 00:00:00": 0.01,
-      "2025-09-30 00:00:00": -0.04,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.87
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:36:48.416037+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -43.47826086956522,
+    "revenue_qoq_change": -70.51282051282051,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 769.2307692307692,
-    "operating_margin": 94.41,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": -3435.7859531772574,
+    "net_margin": 19770.903010033446,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 221004000.0,
+    "operating_cash_flow_ttm": 221004000.0,
+    "revenue_ttm": 181490000.0,
+    "net_income_ttm": 219911000.0,
+    "ebitda_ttm": 150396000.0,
+    "total_debt": 328000.0,
+    "cash": 337490000.0,
+    "total_assets": 339698000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 529000.0,
+      "2025-12-31": 1051000.0,
+      "2026-03-31": 179126000.0,
+      "2026-06-30": 1014000.0,
+      "2026-09-30": 299000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": -1868.1110949541949,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 121.77199845721528,
+    "net_debt": -337162000.0,
+    "net_debt_to_ebitda": -2.241828240112769,
+    "debt_to_assets": 0.09655635299589635,
+    "ticker": "ABUS"
   },
-  "fetched_at": "2026-07-08T14:32:16.478802"
+  "fetched_at": "2026-12-11T01:36:48.420218"
 }

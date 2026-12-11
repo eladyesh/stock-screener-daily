@@ -1,27 +1,44 @@
 {
   "data": {
-    "ticker": "COYA",
-    "fetch_date": "2026-08-18T13:12:51.824640",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 257884.0,
-      "2025-06-30 00:00:00": 163616.0,
-      "2025-09-30 00:00:00": 3564254.0,
-      "2025-12-31 00:00:00": 3959999.0,
-      "2026-03-31 00:00:00": 251147.0
-    },
-    "revenue_qoq_change": -93.65790243886426,
-    "revenue_yoy_change": -2.612414884211506,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -0.44,
-      "2025-06-30 00:00:00": -0.36,
-      "2025-09-30 00:00:00": -0.13,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.32
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:56:21.914191+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -93.4310517712823,
+    "revenue_qoq_change": -3.9430552421588105,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": 27.27272727272727,
-    "operating_margin": -3042.13,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": -4676.211485730393,
+    "net_margin": -4534.899245731077,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -22220658.0,
+    "operating_cash_flow_ttm": -21826758.0,
+    "revenue_ttm": 4689025.0,
+    "net_income_ttm": -30171533.0,
+    "ebitda_ttm": -31651432.0,
+    "total_debt": null,
+    "cash": 35802136.0,
+    "total_assets": 39317729.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 3564254.0,
+      "2025-12-31": 3959999.0,
+      "2026-03-31": 251147.0,
+      "2026-06-30": 243745.0,
+      "2026-09-30": 234134.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": -4607.953247120014,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -473.88653291462515,
+    "ticker": "COYA"
   },
-  "fetched_at": "2026-08-18T13:12:51.825524"
+  "fetched_at": "2026-12-11T01:56:21.918248"
 }

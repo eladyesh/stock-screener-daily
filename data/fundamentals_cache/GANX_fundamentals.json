@@ -1,29 +1,45 @@
 {
   "data": {
-    "ticker": "GANX",
-    "fetch_date": "2026-09-23T13:09:39.293390",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:09:58.023901+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -0.16,
-      "2025-06-30 00:00:00": -0.19,
-      "2025-09-30 00:00:00": -0.15,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.13,
-      "2026-06-30 00:00:00": -0.11
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -17073206.0,
+    "operating_cash_flow_ttm": -17073206.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -17982292.0,
+    "ebitda_ttm": -17480772.0,
+    "total_debt": 676706.0,
+    "cash": 11697570.0,
+    "total_assets": 13231887.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": 15.384615384615389,
-    "eps_yoy_change": 42.10526315789473,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -11020864.0,
+    "debt_to_assets": 5.114206310861028,
+    "ticker": "GANX"
   },
-  "fetched_at": "2026-09-23T13:09:39.294377"
+  "fetched_at": "2026-12-11T02:09:58.028040"
 }

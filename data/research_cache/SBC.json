@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
   "ticker": "SBC",
-  "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+  "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
   "metrics": {
     "revenue_yoy_change": 35.126063833529386,
     "revenue_qoq_change": 19.097013527752303,
-    "eps_yoy_change": 25.0,
-    "eps_qoq_change": 49.99999999999998,
-    "latest_eps": 0.15,
     "gross_margin": 72.0005558066776,
     "operating_margin": 45.09488145749717,
     "net_margin": 26.787870987301115,
     "inventory_yoy_change": 75.79270749635805,
     "inventory_qoq_change": -1.0269083548055669,
-    "shares_yoy_change": -0.06399972159716327,
     "free_cash_flow_ttm": 98846810.0,
     "operating_cash_flow_ttm": 102211310.0,
     "revenue_ttm": 190396856.0,
     "net_income_ttm": 51893926.0,
-    "ebitda_ttm": 87441832.0,
+    "ebitda_ttm": 84638229.0,
     "total_debt": 44049927.0,
     "cash": 202746572.0,
     "total_assets": 424823059.0,
@@ -27,14 +23,14 @@
     "inventory_to_sales_ratio": 0.05034382856573199,
     "fcf_margin": 51.91619865823834,
     "net_debt": -158696645.0,
-    "net_debt_to_ebitda": -1.814882435217048,
+    "net_debt_to_ebitda": -1.8749995938596493,
     "debt_to_assets": 10.369005652303821,
-    "market_cap": 601100928.0,
-    "enterprise_value": 460610816.0,
-    "forward_pe": 10.191305,
-    "trailing_pe": 11.490196,
-    "ev_ebitda": 5.787,
-    "fcf_yield": 16.444295025277352,
+    "market_cap": 626745152.0,
+    "enterprise_value": 486322528.0,
+    "forward_pe": 10.225942,
+    "trailing_pe": 12.22,
+    "ev_ebitda": 6.11,
+    "fcf_yield": 15.771451870759744,
     "eps_fy0": 0.495,
     "revenue_fy0": 203488310.0,
     "analysts_fy0": 4.0,
@@ -45,266 +41,249 @@
     "forward_revenue_growth": 11.045012856021064,
     "eps_revision_30d": 10.64814814814814,
     "eps_revision_90d": 10.64814814814814,
-    "eps_surprise_pct": 27.65957446808511
+    "eps_surprise_pct": 27.65957446808511,
+    "days_to_earnings": 104.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/financials/",
-      "retrieved_at": "2026-11-29T18:30:23.075610+00:00",
+      "retrieved_at": "2026-12-11T03:09:18.129958+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SBC/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
       "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/SBC/calendar/",
+      "retrieved_at": "2026-12-11T03:08:29.061937+00:00",
+      "period": null
     }
   },
   "status": {
@@ -324,42 +303,22 @@
   },
   "news": [
     {
-      "title": "SBC: Takeaways From Recent Virtual Meeting With Management, Including on Cybersecurity Incident",
-      "url": "https://finance.yahoo.com/healthcare/articles/sbc-takeaways-recent-virtual-meeting-110900812.html",
-      "published_at": "2026-11-25T11:09:00+00:00",
+      "title": "Presenting on Emerging Growth Conference 98 Day 2 on December 10; Register to live stream",
+      "url": "https://finance.yahoo.com/small-business/articles/presenting-emerging-growth-conference-98-120000692.html",
+      "published_at": "2026-12-09T12:00:00+00:00",
       "categories": []
     },
     {
-      "title": "SBC Medical Group (SBC) Stock Is Up 12.6% Today Without Company News",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sbc-medical-group-sbc-stock-190027261.html",
-      "published_at": "2026-11-23T19:00:27+00:00",
+      "title": "Sidoti Events, LLC's December Year-End Virtual Investor Conference",
+      "url": "https://finance.yahoo.com/small-business/articles/sidoti-events-llcs-december-end-162000783.html",
+      "published_at": "2026-12-08T16:20:00+00:00",
       "categories": []
     },
     {
-      "title": "Emerging Growth Research Releases Q3:26 Quarterly Update on SBC Medical Group",
-      "url": "https://finance.yahoo.com/healthcare/articles/emerging-growth-research-releases-q3-182000418.html",
-      "published_at": "2026-11-23T18:20:00+00:00",
+      "title": "SBC Medical to Participate in Several Upcoming Investor Conferences in December 2026",
+      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-participate-several-upcoming-140000872.html",
+      "published_at": "2026-12-01T14:00:00+00:00",
       "categories": []
-    },
-    {
-      "title": "SBC Medical Flags Cybersecurity Incidents in Japan",
-      "url": "https://finance.yahoo.com/technology/articles/sbc-medical-flags-cybersecurity-incidents-102316671.html",
-      "published_at": "2026-11-19T10:23:16+00:00",
-      "categories": []
-    },
-    {
-      "title": "SBC Medical Group Reports Cybersecurity Incidents in Japan",
-      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-group-reports-cybersecurity-043900377.html",
-      "published_at": "2026-11-19T04:39:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "SBC Medical Group Holdings Inc (SBC) (Q3 2026) Earnings Call Highlights: Revenue Jumps 35% as ...",
-      "url": "https://finance.yahoo.com/healthcare/articles/sbc-medical-group-holdings-inc-170330329.html",
-      "published_at": "2026-11-16T17:03:30+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
     }
   ],
   "insider_purchases": [],
@@ -381,24 +340,24 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-29T18:30:23.075610+00:00",
+    "fetch_date": "2026-12-11T03:09:18.129958+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 35.126063833529386,
     "revenue_qoq_change": 19.097013527752303,
-    "eps_yoy_change": 25.0,
-    "eps_qoq_change": 49.99999999999998,
-    "latest_eps": 0.15,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 72.0005558066776,
     "operating_margin": 45.09488145749717,
     "net_margin": 26.787870987301115,
     "inventory_yoy_change": 75.79270749635805,
     "inventory_qoq_change": -1.0269083548055669,
-    "shares_yoy_change": -0.06399972159716327,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 98846810.0,
     "operating_cash_flow_ttm": 102211310.0,
     "revenue_ttm": 190396856.0,
     "net_income_ttm": 51893926.0,
-    "ebitda_ttm": 87441832.0,
+    "ebitda_ttm": 84638229.0,
     "total_debt": 44049927.0,
     "cash": 202746572.0,
     "total_assets": 424823059.0,
@@ -412,15 +371,7 @@
       "2026-06-30": 49188068.0,
       "2026-09-30": 58581520.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 0.12,
-      "2025-12-31": 0.14,
-      "2026-03-31": 0.11,
-      "2026-06-30": 0.1,
-      "2026-09-30": 0.15
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -435,22 +386,24 @@
     "inventory_to_sales_ratio": 0.05034382856573199,
     "fcf_margin": 51.91619865823834,
     "net_debt": -158696645.0,
-    "net_debt_to_ebitda": -1.814882435217048,
+    "net_debt_to_ebitda": -1.8749995938596493,
     "debt_to_assets": 10.369005652303821
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-03-25"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/SBC/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 2,
+      "prior_observations": 3,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 2,
+      "prior_observations": 3,
       "required": 20
     }
   }

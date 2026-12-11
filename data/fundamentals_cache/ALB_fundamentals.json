@@ -1,39 +1,55 @@
 {
   "data": {
-    "ticker": "ALB",
-    "fetch_date": "2026-07-22T14:16:46.093765",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 1076881000.0,
-      "2025-06-30 00:00:00": 1329992000.0,
-      "2025-09-30 00:00:00": 1307829000.0,
-      "2025-12-31 00:00:00": 1428031000.0,
-      "2026-03-31 00:00:00": 1428731000.0
-    },
-    "revenue_qoq_change": 0.04901854371508742,
-    "revenue_yoy_change": 32.67306229750548,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": -0.16,
-      "2025-09-30 00:00:00": -1.72,
-      "2025-12-31 00:00:00": -3.87,
-      "2026-03-31 00:00:00": 2.34
-    },
-    "eps_qoq_change": 160.46511627906978,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:39:39.586033+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 18.753827908694486,
+    "revenue_qoq_change": -10.911178887554907,
     "eps_yoy_change": null,
-    "gross_margin": 35.06,
-    "margin_change": 21.2,
-    "operating_margin": 24.8,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 1656365000.0,
-      "2025-06-30 00:00:00": 1640925000.0,
-      "2025-09-30 00:00:00": 1532622000.0,
-      "2025-12-31 00:00:00": 1179271000.0,
-      "2026-03-31 00:00:00": 1346960000.0
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 19.36286014331365,
+    "operating_margin": 10.057195397325474,
+    "net_margin": 19.107306240370047,
+    "inventory_yoy_change": -9.136434163153083,
+    "inventory_qoq_change": 0.5801108364155372,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 1444356000.0,
+    "operating_cash_flow_ttm": 1850522000.0,
+    "revenue_ttm": 6153172000.0,
+    "net_income_ttm": 681626000.0,
+    "ebitda_ttm": 1723314000.0,
+    "total_debt": 1881352000.0,
+    "cash": 1845999000.0,
+    "total_assets": 16083315000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-09-30": 1307829000.0,
+      "2025-12-31": 1428031000.0,
+      "2026-03-31": 1428731000.0,
+      "2026-06-30": 1743313000.0,
+      "2026-09-30": 1553097000.0
     },
-    "inventory_qoq_change": 14.22,
-    "inventory_to_sales_ratio": 0.943,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 1532622000.0,
+      "2025-12-31": 1179271000.0,
+      "2026-03-31": 1346960000.0,
+      "2026-06-30": 1384563000.0,
+      "2026-09-30": 1392595000.0
+    },
+    "margin_change": -14.49801280377044,
+    "operating_margin_yoy_change": 12.629473577423942,
+    "inventory_to_sales_ratio": 0.8966568089436784,
+    "fcf_margin": 23.473356506205253,
+    "net_debt": 35353000.0,
+    "net_debt_to_ebitda": 0.020514543490043023,
+    "debt_to_assets": 11.697538722583,
+    "ticker": "ALB"
   },
-  "fetched_at": "2026-07-22T14:16:46.095555"
+  "fetched_at": "2026-12-11T01:39:39.590454"
 }

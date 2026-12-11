@@ -1,26 +1,45 @@
 {
   "data": {
-    "ticker": "BCML",
-    "fetch_date": "2026-06-29T16:08:19.399419",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:46:12.697013+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -23.015161554351636,
+    "revenue_qoq_change": -21.662568414372963,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": 5.7968813284730665,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 32863000.0,
+    "operating_cash_flow_ttm": 33799000.0,
+    "revenue_ttm": 97597000.0,
+    "net_income_ttm": 9221000.0,
+    "ebitda_ttm": null,
+    "total_debt": 20764000.0,
+    "cash": 22552000.0,
+    "total_assets": 2676391000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-03-31 00:00:00": 24332000.0,
-      "2025-06-30 00:00:00": 24814000.0,
-      "2025-09-30 00:00:00": 26002000.0,
-      "2025-12-31 00:00:00": 26218000.0,
-      "2026-03-31 00:00:00": 27087000.0
+      "2025-09-30": 25657000.0,
+      "2025-12-31": 25890000.0,
+      "2026-03-31": 26741000.0,
+      "2026-06-30": 25214000.0,
+      "2026-09-30": 19752000.0
     },
-    "revenue_qoq_change": 3.3145167442215273,
-    "revenue_yoy_change": 11.3225382212724,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 0.51,
-      "2025-06-30 00:00:00": 0.58,
-      "2025-09-30 00:00:00": 0.46,
-      "2025-12-31 00:00:00": 0.63,
-      "2026-03-31 00:00:00": 0.75
-    },
-    "eps_qoq_change": 19.047619047619047,
-    "eps_yoy_change": 47.05882352941176,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 33.67214156172833,
+    "net_debt": -1788000.0,
+    "debt_to_assets": 0.7758208722118705,
+    "ticker": "BCML"
   },
-  "fetched_at": "2026-06-29T16:08:19.400082"
+  "fetched_at": "2026-12-11T01:46:12.700148"
 }

@@ -1,29 +1,45 @@
 {
   "data": {
-    "ticker": "ELDN",
-    "fetch_date": "2026-08-18T13:17:43.755702",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:03:11.047514+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.08,
-      "2025-06-30 00:00:00": -0.13,
-      "2025-09-30 00:00:00": -0.21,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.33
-    },
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -312.5,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -78360000.0,
+    "operating_cash_flow_ttm": -78360000.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -85035000.0,
+    "ebitda_ttm": -86097000.0,
+    "total_debt": 376000.0,
+    "cash": 69672000.0,
+    "total_assets": 106639000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -69296000.0,
+    "debt_to_assets": 0.3525914534082278,
+    "ticker": "ELDN"
   },
-  "fetched_at": "2026-08-18T13:17:43.756590"
+  "fetched_at": "2026-12-11T02:03:11.051605"
 }

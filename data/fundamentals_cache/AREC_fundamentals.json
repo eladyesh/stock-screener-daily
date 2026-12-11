@@ -1,38 +1,48 @@
 {
   "data": {
-    "ticker": "AREC",
-    "fetch_date": "2026-08-12T13:29:45.130569",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": 49677.0,
-      "2025-03-31 00:00:00": 31927.0,
-      "2025-06-30 00:00:00": 13256.0,
-      "2025-09-30 00:00:00": 165.0,
-      "2025-12-31 00:00:00": -95349.0
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:42:33.645126+00:00",
+    "report_period": "2025-12-31",
+    "revenue_yoy_change": null,
     "revenue_qoq_change": -57887.27272727273,
-    "revenue_yoy_change": -291.9379189564587,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.08,
-      "2025-06-30 00:00:00": -0.1,
-      "2025-09-30 00:00:00": -0.05,
-      "2025-12-31 00:00:00": NaN
-    },
-    "eps_qoq_change": null,
     "eps_yoy_change": null,
-    "gross_margin": -75.26,
-    "margin_change": 42646.55,
-    "operating_margin": -5546.94,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": 959989.0,
-      "2025-03-31 00:00:00": 1078289.0,
-      "2025-06-30 00:00:00": 1078289.0,
-      "2025-09-30 00:00:00": 1078289.0,
-      "2025-12-31 00:00:00": NaN
-    },
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": NaN,
-    "inventory_breakdown_available": false
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -10055053.0,
+    "operating_cash_flow_ttm": -9143706.0,
+    "revenue_ttm": -50001.0,
+    "net_income_ttm": 57306122.0,
+    "ebitda_ttm": -11059737.0,
+    "total_debt": 3727945.0,
+    "cash": 72172067.0,
+    "total_assets": 168907706.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": 31927.0,
+      "2025-06-30": 13256.0,
+      "2025-09-30": 165.0,
+      "2025-12-31": -95349.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": 1078289.0,
+      "2025-06-30": 1078289.0,
+      "2025-09-30": 1078289.0,
+      "2025-12-31": null
+    },
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -68444122.0,
+    "debt_to_assets": 2.2070899476901307,
+    "ticker": "AREC"
   },
-  "fetched_at": "2026-08-12T13:29:45.132350"
+  "fetched_at": "2026-12-11T01:42:33.649275"
 }

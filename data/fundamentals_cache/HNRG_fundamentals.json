@@ -1,41 +1,55 @@
 {
   "data": {
-    "ticker": "HNRG",
-    "fetch_date": "2026-08-18T13:25:51.722194",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 117724000.0,
-      "2025-06-30 00:00:00": 102889000.0,
-      "2025-09-30 00:00:00": 146846000.0,
-      "2025-12-31 00:00:00": 101944000.0,
-      "2026-03-31 00:00:00": 101807000.0
-    },
-    "revenue_qoq_change": -0.13438750686651496,
-    "revenue_yoy_change": -13.520607522680168,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.23,
-      "2025-06-30 00:00:00": 0.19,
-      "2025-09-30 00:00:00": 0.55,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.2
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:15:08.076939+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -10.739077174356881,
+    "revenue_qoq_change": 28.83228448706423,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -186.95652173913044,
-    "gross_margin": 42.06,
-    "margin_change": -15.01,
-    "operating_margin": -5.75,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 76455000.0,
-      "2025-06-30 00:00:00": 86325000.0,
-      "2025-09-30 00:00:00": 72008000.0,
-      "2025-12-31 00:00:00": 88388000.0,
-      "2026-03-31 00:00:00": 95057000.0
+    "latest_eps": null,
+    "gross_margin": 45.6184967512832,
+    "operating_margin": 6.344689627366757,
+    "net_margin": -3.4867492672941833,
+    "inventory_yoy_change": 31.864515053882904,
+    "inventory_qoq_change": -4.24939748101687,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -133006000.0,
+    "operating_cash_flow_ttm": -16988000.0,
+    "revenue_ttm": 429910000.0,
+    "net_income_ttm": -29293000.0,
+    "ebitda_ttm": 35862000.0,
+    "total_debt": 528770000.0,
+    "cash": 103155000.0,
+    "total_assets": 908741000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 144491000.0,
+      "2025-12-31": 100650000.0,
+      "2026-03-31": 100176000.0,
+      "2026-06-30": 100110000.0,
+      "2026-09-30": 128974000.0
     },
-    "inventory_qoq_change": 7.55,
-    "inventory_to_sales_ratio": 0.934,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 72008000.0,
+      "2025-12-31": 88388000.0,
+      "2026-03-31": 95057000.0,
+      "2026-06-30": 99167000.0,
+      "2026-09-30": 94953000.0
+    },
+    "margin_change": 7.3715683724998655,
+    "operating_margin_yoy_change": -11.951259601304924,
+    "inventory_to_sales_ratio": 0.7362181524958519,
+    "fcf_margin": -30.938103323951527,
+    "net_debt": 425615000.0,
+    "net_debt_to_ebitda": 11.86813340025654,
+    "debt_to_assets": 58.18709621333251,
+    "ticker": "HNRG"
   },
-  "fetched_at": "2026-08-18T13:25:51.723712"
+  "fetched_at": "2026-12-11T02:15:08.081131"
 }

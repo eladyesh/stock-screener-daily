@@ -1,39 +1,50 @@
 {
   "data": {
-    "ticker": "HIHO",
-    "fetch_date": "2026-08-18T13:25:29.108412",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:14:37.337793+00:00",
+    "report_period": "2026-06-30",
+    "revenue_yoy_change": 29.21784098254687,
+    "revenue_qoq_change": 114.7153598281418,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 41.770885442721365,
+    "operating_margin": 2.9514757378689347,
+    "net_margin": 5.452726363181591,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": 11.776859504132231,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": 5257000.0,
+    "net_income_ttm": -1476000.0,
+    "ebitda_ttm": -1873000.0,
+    "total_debt": 2915000.0,
+    "cash": 3856000.0,
+    "total_assets": 10465000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": 1547000.0,
-      "2025-09-30 00:00:00": 1180000.0,
-      "2025-12-31 00:00:00": 1147000.0,
-      "2026-03-31 00:00:00": 931000.0,
-      "2026-06-30 00:00:00": 1999000.0
+      "2025-06-30": 1547000.0,
+      "2025-09-30": 1180000.0,
+      "2025-12-31": 1147000.0,
+      "2026-03-31": 931000.0,
+      "2026-06-30": 1999000.0
     },
-    "revenue_qoq_change": 114.71535982814179,
-    "revenue_yoy_change": 29.217840982546868,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.01,
-      "2025-09-30 00:00:00": -0.08,
-      "2025-12-31 00:00:00": -0.02,
-      "2026-03-31 00:00:00": -0.24,
-      "2026-06-30 00:00:00": 0.02
-    },
-    "eps_qoq_change": 108.33333333333334,
-    "eps_yoy_change": 100.0,
-    "gross_margin": 41.77,
-    "margin_change": 15.35,
-    "operating_margin": 2.95,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 1146000.0,
-      "2025-09-30 00:00:00": 728000.0,
-      "2025-12-31 00:00:00": 668000.0,
-      "2026-03-31 00:00:00": 1452000.0,
-      "2026-06-30 00:00:00": 1623000.0
+      "2025-03-31": 1146000.0,
+      "2025-09-30": 728000.0,
+      "2025-12-31": 668000.0,
+      "2026-03-31": 1452000.0,
+      "2026-06-30": 1623000.0
     },
-    "inventory_qoq_change": 11.78,
-    "inventory_to_sales_ratio": 0.812,
-    "inventory_breakdown_available": false
+    "margin_change": 15.34768458343028,
+    "operating_margin_yoy_change": 11.871967011301384,
+    "inventory_to_sales_ratio": 0.8119059529764883,
+    "net_debt": -941000.0,
+    "debt_to_assets": 27.854753941710463,
+    "ticker": "HIHO"
   },
-  "fetched_at": "2026-08-18T13:25:29.109929"
+  "fetched_at": "2026-12-11T02:14:37.340850"
 }

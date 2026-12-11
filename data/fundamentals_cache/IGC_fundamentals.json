@@ -1,41 +1,55 @@
 {
   "data": {
-    "ticker": "IGC",
-    "fetch_date": "2026-08-18T13:27:29.666994",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 330000.0,
-      "2025-06-30 00:00:00": 328000.0,
-      "2025-09-30 00:00:00": 191000.0,
-      "2025-12-31 00:00:00": 350000.0,
-      "2026-03-31 00:00:00": 317000.0
-    },
-    "revenue_qoq_change": -9.428571428571429,
-    "revenue_yoy_change": -3.939393939393939,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": -0.02,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": -0.02,
-      "2025-09-30 00:00:00": -0.02,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.02
-    },
-    "eps_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:17:32.185012+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 71.72774869109948,
+    "revenue_qoq_change": 23.77358490566037,
     "eps_yoy_change": null,
-    "gross_margin": 17.35,
-    "margin_change": 4.78,
-    "operating_margin": -775.39,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 1360000.0,
-      "2025-06-30 00:00:00": 1349000.0,
-      "2025-09-30 00:00:00": 658000.0,
-      "2025-12-31 00:00:00": 640000.0,
-      "2026-03-31 00:00:00": 638000.0
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 18.597560975609756,
+    "operating_margin": -588.7195121951219,
+    "net_margin": -623.7804878048781,
+    "inventory_yoy_change": -2.2796352583586588,
+    "inventory_qoq_change": 0.46874999999999556,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -6035000.0,
+    "operating_cash_flow_ttm": -5213000.0,
+    "revenue_ttm": 1260000.0,
+    "net_income_ttm": -8110000.0,
+    "ebitda_ttm": -9878000.0,
+    "total_debt": 869000.0,
+    "cash": 413000.0,
+    "total_assets": 9729000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 191000.0,
+      "2025-12-31": 350000.0,
+      "2026-03-31": 317000.0,
+      "2026-06-30": 265000.0,
+      "2026-09-30": 328000.0
     },
-    "inventory_qoq_change": -0.31,
-    "inventory_to_sales_ratio": 2.013,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 658000.0,
+      "2025-12-31": 640000.0,
+      "2026-03-31": 638000.0,
+      "2026-06-30": 640000.0,
+      "2026-09-30": 643000.0
+    },
+    "margin_change": 0.48435342843994533,
+    "operating_margin_yoy_change": 929.081534925297,
+    "inventory_to_sales_ratio": 1.9603658536585367,
+    "fcf_margin": -478.968253968254,
+    "net_debt": 456000.0,
+    "debt_to_assets": 8.932058793298387,
+    "ticker": "IGC"
   },
-  "fetched_at": "2026-08-18T13:27:29.668475"
+  "fetched_at": "2026-12-11T02:17:32.189233"
 }

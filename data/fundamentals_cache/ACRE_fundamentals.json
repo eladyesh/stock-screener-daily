@@ -1,26 +1,45 @@
 {
   "data": {
-    "ticker": "ACRE",
-    "fetch_date": "2026-08-12T13:26:03.045858",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:37:20.515198+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 65.26239768897449,
+    "revenue_qoq_change": 43.45918083031486,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": 48.77882981306143,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 10975000.0,
+    "operating_cash_flow_ttm": 13644000.0,
+    "revenue_ttm": 61043000.0,
+    "net_income_ttm": 959000.0,
+    "ebitda_ttm": null,
+    "total_debt": 1196930000.0,
+    "cash": 21687000.0,
+    "total_assets": 1751311000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": -20435000.0,
-      "2025-09-30 00:00:00": 12462000.0,
-      "2025-12-31 00:00:00": 15972000.0,
-      "2026-03-31 00:00:00": 10120000.0,
-      "2026-06-30 00:00:00": 14356000.0
+      "2025-09-30": 12462000.0,
+      "2025-12-31": 15972000.0,
+      "2026-03-31": 10120000.0,
+      "2026-06-30": 14356000.0,
+      "2026-09-30": 20595000.0
     },
-    "revenue_qoq_change": 41.85770750988142,
-    "revenue_yoy_change": -170.25201859554687,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": -0.2,
-      "2025-09-30 00:00:00": 0.08,
-      "2025-12-31 00:00:00": -0.07,
-      "2026-03-31 00:00:00": -0.17,
-      "2026-06-30 00:00:00": 0.08
-    },
-    "eps_qoq_change": 147.05882352941174,
-    "eps_yoy_change": 140.0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 17.97912946611405,
+    "net_debt": 1175243000.0,
+    "debt_to_assets": 68.34479998127118,
+    "ticker": "ACRE"
   },
-  "fetched_at": "2026-08-12T13:26:03.046576"
+  "fetched_at": "2026-12-11T01:37:20.518396"
 }

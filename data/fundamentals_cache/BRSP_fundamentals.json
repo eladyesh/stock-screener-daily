@@ -1,31 +1,47 @@
 {
   "data": {
-    "ticker": "BRSP",
-    "fetch_date": "2026-07-29T14:34:21.395396",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 74944000.0,
-      "2025-06-30 00:00:00": 84331000.0,
-      "2025-09-30 00:00:00": 81425000.0,
-      "2025-12-31 00:00:00": 81836000.0,
-      "2026-03-31 00:00:00": 82169000.0
-    },
-    "revenue_qoq_change": 0.406911383743096,
-    "revenue_yoy_change": 9.640531596925705,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.04,
-      "2025-06-30 00:00:00": -0.19,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.03
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:49:34.765733+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 6.852932146146751,
+    "revenue_qoq_change": 5.449102522149096,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -25.000000000000007,
-    "gross_margin": 34.92,
-    "margin_change": -2.28,
-    "operating_margin": 7.51,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": 34.41066605367508,
+    "operating_margin": -1.6504798574794552,
+    "net_margin": 53.94402620539049,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 72214000.0,
+    "operating_cash_flow_ttm": 72214000.0,
+    "revenue_ttm": 333519000.0,
+    "net_income_ttm": 19090000.0,
+    "ebitda_ttm": 90842000.0,
+    "total_debt": 2646620000.0,
+    "cash": 63601000.0,
+    "total_assets": 3667573000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 81425000.0,
+      "2025-12-31": 81836000.0,
+      "2026-03-31": 82169000.0,
+      "2026-06-30": 82509000.0,
+      "2026-09-30": 87005000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": -0.9188131546537122,
+    "operating_margin_yoy_change": -6.6231540975777055,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 21.652139758154707,
+    "net_debt": 2583019000.0,
+    "net_debt_to_ebitda": 28.43419343475485,
+    "debt_to_assets": 72.16270814514122,
+    "ticker": "BRSP"
   },
-  "fetched_at": "2026-07-29T14:34:21.396393"
+  "fetched_at": "2026-12-11T01:49:34.769848"
 }

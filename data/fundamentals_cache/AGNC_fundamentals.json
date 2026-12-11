@@ -1,26 +1,43 @@
 {
   "data": {
-    "ticker": "AGNC",
-    "fetch_date": "2026-08-14T13:23:18.760284",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:38:39.463277+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -258.9712918660287,
+    "revenue_qoq_change": -294.2982456140351,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 1137000000.0,
+    "operating_cash_flow_ttm": 1137000000.0,
+    "revenue_ttm": 236000000.0,
+    "net_income_ttm": 103000000.0,
+    "ebitda_ttm": null,
+    "total_debt": null,
+    "cash": 468000000.0,
+    "total_assets": 133432000000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": -112000000.0,
-      "2025-09-30 00:00:00": 836000000.0,
-      "2025-12-31 00:00:00": 995000000.0,
-      "2026-03-31 00:00:00": -114000000.0,
-      "2026-06-30 00:00:00": 684000000.0
+      "2025-09-30": 836000000.0,
+      "2025-12-31": 995000000.0,
+      "2026-03-31": -114000000.0,
+      "2026-06-30": 684000000.0,
+      "2026-09-30": -1329000000.0
     },
-    "revenue_qoq_change": -700.0,
-    "revenue_yoy_change": -710.7142857142857,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": -0.17,
-      "2025-09-30 00:00:00": 0.72,
-      "2025-12-31 00:00:00": 0.83,
-      "2026-03-31 00:00:00": -0.17,
-      "2026-06-30 00:00:00": 0.52
-    },
-    "eps_qoq_change": 405.88235294117646,
-    "eps_yoy_change": 405.88235294117646,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 481.77966101694915,
+    "ticker": "AGNC"
   },
-  "fetched_at": "2026-08-14T13:23:18.760946"
+  "fetched_at": "2026-12-11T01:38:39.466381"
 }

@@ -1,42 +1,54 @@
 {
   "data": {
-    "ticker": "IFRX",
-    "fetch_date": "2026-08-18T13:27:28.587436",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 39432.0,
-      "2025-09-30 00:00:00": 23830.0,
-      "2025-12-31 00:00:00": -33931.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 0.0
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:17:29.166850+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -100.0,
     "revenue_qoq_change": null,
-    "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": -0.13,
-      "2025-06-30 00:00:00": -0.21,
-      "2025-09-30 00:00:00": -0.18,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.08,
-      "2026-06-30 00:00:00": -0.09
-    },
-    "eps_qoq_change": -12.499999999999993,
-    "eps_yoy_change": 57.14285714285714,
-    "gross_margin": 0,
-    "margin_change": 0,
-    "operating_margin": 0,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": 6897666.0,
-      "2025-03-31 00:00:00": 6895371.0,
-      "2025-06-30 00:00:00": 5038415.0,
-      "2025-09-30 00:00:00": 5071345.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": NaN,
-      "2026-06-30 00:00:00": NaN
-    },
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0,
-    "inventory_breakdown_available": false
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -18803884.0,
+    "operating_cash_flow_ttm": -18701113.0,
+    "revenue_ttm": -33931.0,
+    "net_income_ttm": -29323486.0,
+    "ebitda_ttm": -32549851.0,
+    "total_debt": 810238.0,
+    "cash": 115403591.0,
+    "total_assets": 161318630.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 23830.0,
+      "2025-12-31": -33931.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": 6895371.0,
+      "2025-06-30": 5038415.0,
+      "2025-09-30": 5071345.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": null,
+      "2026-06-30": null,
+      "2026-09-30": null
+    },
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -114593353.0,
+    "debt_to_assets": 0.5022594104599079,
+    "ticker": "IFRX"
   },
-  "fetched_at": "2026-08-18T13:27:28.588842"
+  "fetched_at": "2026-12-11T02:17:29.171135"
 }

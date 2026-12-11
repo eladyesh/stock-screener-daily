@@ -1,43 +1,54 @@
 {
   "data": {
-    "ticker": "CPSH",
-    "fetch_date": "2026-08-18T13:13:03.673932",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 7505921.0,
-      "2025-06-30 00:00:00": 8078657.0,
-      "2025-09-30 00:00:00": 8803695.0,
-      "2025-12-31 00:00:00": 8208042.0,
-      "2026-03-31 00:00:00": 7028748.0,
-      "2026-06-30 00:00:00": NaN
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.01,
-      "2025-09-30 00:00:00": 0.01,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": -0.02,
-      "2026-06-30 00:00:00": 0.0
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:56:38.907326+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 1.0988340691039378,
+    "revenue_qoq_change": 7.113816612977986,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -100.0,
-    "gross_margin": NaN,
-    "margin_change": NaN,
-    "operating_margin": NaN,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 4812833.0,
-      "2025-06-30 00:00:00": 5198246.0,
-      "2025-09-30 00:00:00": 5383680.0,
-      "2025-12-31 00:00:00": 5598407.0,
-      "2026-03-31 00:00:00": 7143727.0
+    "latest_eps": null,
+    "gross_margin": 20.858367227751728,
+    "operating_margin": 4.019433661261199,
+    "net_margin": 3.8959565225646884,
+    "inventory_yoy_change": 91.69798353542558,
+    "inventory_qoq_change": 19.318818091859626,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -3965289.0,
+    "operating_cash_flow_ttm": -2835097.0,
+    "revenue_ttm": 32446546.0,
+    "net_income_ttm": 102920.0,
+    "ebitda_ttm": 164877.0,
+    "total_debt": 8917046.0,
+    "cash": 18403749.0,
+    "total_assets": 48182028.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 8803695.0,
+      "2025-12-31": 8208042.0,
+      "2026-03-31": 7028748.0,
+      "2026-06-30": 8309323.0,
+      "2026-09-30": 8900433.0
     },
-    "inventory_qoq_change": 27.6,
-    "inventory_to_sales_ratio": NaN,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 5383680.0,
+      "2025-12-31": 5598407.0,
+      "2026-03-31": 7143727.0,
+      "2026-06-30": 8649437.0,
+      "2026-09-30": 10320406.0
+    },
+    "margin_change": 6.070291231668776,
+    "operating_margin_yoy_change": 0.8834549614084666,
+    "inventory_to_sales_ratio": 1.1595397662113742,
+    "fcf_margin": -12.220989562340472,
+    "net_debt": -9486703.0,
+    "net_debt_to_ebitda": -57.53806170660553,
+    "debt_to_assets": 18.506996011043785,
+    "ticker": "CPSH"
   },
-  "fetched_at": "2026-08-18T13:13:03.675407"
+  "fetched_at": "2026-12-11T01:56:38.911585"
 }

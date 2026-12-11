@@ -1,41 +1,51 @@
 {
   "data": {
-    "ticker": "GLOO",
-    "fetch_date": "2026-09-23T13:10:39.104913",
-    "quarterly_revenue": {
-      "2025-01-31 00:00:00": NaN,
-      "2025-07-31 00:00:00": 16173000.0,
-      "2025-10-31 00:00:00": 32552000.0,
-      "2026-01-31 00:00:00": 33633000.0,
-      "2026-04-30 00:00:00": 41530000.0,
-      "2026-07-31 00:00:00": 46573000.0
-    },
-    "revenue_qoq_change": 12.143029135564651,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:11:30.979230+00:00",
+    "report_period": "2026-07-31",
     "revenue_yoy_change": 187.96760032152352,
-    "quarterly_eps": {
-      "2025-01-31 00:00:00": NaN,
-      "2025-07-31 00:00:00": -0.673344,
-      "2025-10-31 00:00:00": -0.483707,
-      "2026-01-31 00:00:00": -0.77,
-      "2026-04-30 00:00:00": -0.21,
-      "2026-07-31 00:00:00": -0.25
+    "revenue_qoq_change": 12.143029135564642,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 36.02301762823954,
+    "operating_margin": -44.0190668413029,
+    "net_margin": -45.74968329289503,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": -7.239057239057233,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -78543000.0,
+    "operating_cash_flow_ttm": -64232000.0,
+    "revenue_ttm": 154288000.0,
+    "net_income_ttm": -125509000.0,
+    "ebitda_ttm": -84358000.0,
+    "total_debt": 45064000.0,
+    "cash": 39282000.0,
+    "total_assets": 271134000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-07-31": 16173000.0,
+      "2025-10-31": 32552000.0,
+      "2026-01-31": 33633000.0,
+      "2026-04-30": 41530000.0,
+      "2026-07-31": 46573000.0
     },
-    "eps_qoq_change": -19.04761904761905,
-    "eps_yoy_change": 62.87187529702501,
-    "gross_margin": 36.02,
-    "margin_change": 3.69,
-    "operating_margin": -44.02,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2025-01-31 00:00:00": NaN,
-      "2025-07-31 00:00:00": NaN,
-      "2025-10-31 00:00:00": 1303000.0,
-      "2026-01-31 00:00:00": 1397000.0,
-      "2026-04-30 00:00:00": 1188000.0,
-      "2026-07-31 00:00:00": 1102000.0
+      "2025-07-31": null,
+      "2025-10-31": 1303000.0,
+      "2026-01-31": 1397000.0,
+      "2026-04-30": 1188000.0,
+      "2026-07-31": 1102000.0
     },
-    "inventory_qoq_change": -7.24,
-    "inventory_to_sales_ratio": 0.024,
-    "inventory_breakdown_available": false
+    "margin_change": 3.687356660264591,
+    "operating_margin_yoy_change": 106.69508637702393,
+    "inventory_to_sales_ratio": 0.02366177828355485,
+    "fcf_margin": -50.90674582598776,
+    "net_debt": 5782000.0,
+    "debt_to_assets": 16.620564001563803,
+    "ticker": "GLOO"
   },
-  "fetched_at": "2026-09-23T13:10:39.106565"
+  "fetched_at": "2026-12-11T02:11:30.983475"
 }

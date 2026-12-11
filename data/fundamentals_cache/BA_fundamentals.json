@@ -1,41 +1,52 @@
 {
   "data": {
-    "ticker": "BA",
-    "fetch_date": "2026-08-13T13:33:15.914204",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 19496000000.0,
-      "2025-06-30 00:00:00": 22749000000.0,
-      "2025-09-30 00:00:00": 23270000000.0,
-      "2025-12-31 00:00:00": 23948000000.0,
-      "2026-03-31 00:00:00": 22217000000.0,
-      "2026-06-30 00:00:00": NaN
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:45:15.767764+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 3.944993553932097,
     "revenue_qoq_change": null,
-    "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": -0.92,
-      "2025-09-30 00:00:00": -7.14,
-      "2025-12-31 00:00:00": 10.23,
-      "2026-03-31 00:00:00": -0.11,
-      "2026-06-30 00:00:00": -0.67
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 8.95898792789813,
+    "operating_margin": 0.5746651232015876,
+    "net_margin": -0.47957664957830326,
+    "inventory_yoy_change": 10.340309372156508,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 45920000000.0,
+    "cash": 20714000000.0,
+    "total_assets": 170739000000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": 22749000000.0,
+      "2025-09-30": 23270000000.0,
+      "2025-12-31": 23948000000.0,
+      "2026-03-31": 22217000000.0,
+      "2026-09-30": 24188000000.0
     },
-    "eps_qoq_change": -509.0909090909092,
-    "eps_yoy_change": 27.173913043478258,
-    "gross_margin": NaN,
-    "margin_change": NaN,
-    "operating_margin": NaN,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 89077000000.0,
-      "2025-06-30 00:00:00": 87853000000.0,
-      "2025-09-30 00:00:00": 82425000000.0,
-      "2025-12-31 00:00:00": 84679000000.0,
-      "2026-03-31 00:00:00": 87225000000.0
+      "2025-03-31": null,
+      "2025-06-30": 87853000000.0,
+      "2025-09-30": 82425000000.0,
+      "2025-12-31": 84679000000.0,
+      "2026-03-31": 87225000000.0,
+      "2026-09-30": 90948000000.0
     },
-    "inventory_qoq_change": 3.01,
-    "inventory_to_sales_ratio": NaN,
-    "inventory_breakdown_available": false
+    "margin_change": null,
+    "operating_margin_yoy_change": 21.17629812706923,
+    "inventory_to_sales_ratio": 3.760046303952373,
+    "net_debt": 25206000000.0,
+    "debt_to_assets": 26.894851205641356,
+    "ticker": "BA"
   },
-  "fetched_at": "2026-08-13T13:33:15.916877"
+  "fetched_at": "2026-12-11T01:45:15.771799"
 }

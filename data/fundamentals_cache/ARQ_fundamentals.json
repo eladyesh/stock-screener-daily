@@ -1,41 +1,56 @@
 {
   "data": {
-    "ticker": "ARQ",
-    "fetch_date": "2026-08-18T13:03:32.839556",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 27247000.0,
-      "2025-06-30 00:00:00": 28584000.0,
-      "2025-09-30 00:00:00": 35074000.0,
-      "2025-12-31 00:00:00": 29431000.0,
-      "2026-03-31 00:00:00": 29053000.0
-    },
-    "revenue_qoq_change": -1.284360028541334,
-    "revenue_yoy_change": 6.628252651668073,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": -0.05,
-      "2025-09-30 00:00:00": -0.02,
-      "2025-12-31 00:00:00": -1.2,
-      "2026-03-31 00:00:00": -0.02
-    },
-    "eps_qoq_change": 98.33333333333333,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T01:42:47.509031+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 8.938244853737821,
+    "revenue_qoq_change": 27.861995114279026,
     "eps_yoy_change": null,
-    "gross_margin": 34.21,
-    "margin_change": 20.65,
-    "operating_margin": -3.38,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 21749000.0,
-      "2025-06-30 00:00:00": 20778000.0,
-      "2025-09-30 00:00:00": 15744000.0,
-      "2025-12-31 00:00:00": 15895000.0,
-      "2026-03-31 00:00:00": 19913000.0
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 39.700070663979695,
+    "operating_margin": 8.244130963909027,
+    "net_margin": 6.548195451333455,
+    "inventory_yoy_change": 9.610010162601634,
+    "inventory_qoq_change": -11.078476838254236,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 1391000.0,
+    "operating_cash_flow_ttm": 4927000.0,
+    "revenue_ttm": 126576000.0,
+    "net_income_ttm": -49100000.0,
+    "ebitda_ttm": 12572000.0,
+    "total_debt": 35793000.0,
+    "cash": 7752000.0,
+    "total_assets": 233406000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 35074000.0,
+      "2025-12-31": 29431000.0,
+      "2026-03-31": 29053000.0,
+      "2026-06-30": 29883000.0,
+      "2026-09-30": 38209000.0
     },
-    "inventory_qoq_change": 25.28,
-    "inventory_to_sales_ratio": 0.685,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 15744000.0,
+      "2025-12-31": 15895000.0,
+      "2026-03-31": 19913000.0,
+      "2026-06-30": 19407000.0,
+      "2026-09-30": 17257000.0
+    },
+    "margin_change": 1.1798417712982356,
+    "operating_margin_yoy_change": 11.309079358731402,
+    "inventory_to_sales_ratio": 0.4516475176005653,
+    "fcf_margin": 1.0989445076475792,
+    "net_debt": 28041000.0,
+    "net_debt_to_ebitda": 2.2304327076041996,
+    "debt_to_assets": 15.335081360376341,
+    "ticker": "ARQ"
   },
-  "fetched_at": "2026-08-18T13:03:32.841082"
+  "fetched_at": "2026-12-11T01:42:47.513274"
 }

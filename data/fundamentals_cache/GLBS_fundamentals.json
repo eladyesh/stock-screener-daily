@@ -1,38 +1,52 @@
 {
   "data": {
-    "ticker": "GLBS",
-    "fetch_date": "2026-08-18T13:23:13.821031",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": 8691000.0,
-      "2025-03-31 00:00:00": 8619000.0,
-      "2025-06-30 00:00:00": 9538000.0,
-      "2025-09-30 00:00:00": 12596000.0,
-      "2025-12-31 00:00:00": 13453000.0
-    },
-    "revenue_qoq_change": 6.803747221340108,
-    "revenue_yoy_change": 54.79231388793004,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.07,
-      "2025-06-30 00:00:00": -0.090758,
-      "2025-09-30 00:00:00": 0.04,
-      "2025-12-31 00:00:00": NaN
-    },
-    "eps_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:11:21.988810+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 19.990473166084467,
+    "revenue_qoq_change": 3.449691991786441,
     "eps_yoy_change": null,
-    "gross_margin": 21.01,
-    "margin_change": -5.27,
-    "operating_margin": 19.19,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": 1226000.0,
-      "2025-03-31 00:00:00": 1691000.0,
-      "2025-06-30 00:00:00": 1385000.0,
-      "2025-09-30 00:00:00": 1578000.0,
-      "2025-12-31 00:00:00": 2217000.0
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 44.627497684266245,
+    "operating_margin": 30.600767500330818,
+    "net_margin": 26.33320100569009,
+    "inventory_yoy_change": 35.99493029150824,
+    "inventory_qoq_change": 61.47479307750188,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 130564000.0,
+    "cash": 34939000.0,
+    "total_assets": 324877000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": 9538000.0,
+      "2025-09-30": 12596000.0,
+      "2025-12-31": 13453000.0,
+      "2026-06-30": 14610000.0,
+      "2026-09-30": 15114000.0
     },
-    "inventory_qoq_change": 40.49,
-    "inventory_to_sales_ratio": 0.165,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": 1385000.0,
+      "2025-09-30": 1578000.0,
+      "2025-12-31": 2217000.0,
+      "2026-06-30": 1329000.0,
+      "2026-09-30": 2146000.0
+    },
+    "margin_change": 2.88896243443736,
+    "operating_margin_yoy_change": 14.90530862449722,
+    "inventory_to_sales_ratio": 0.141987561201535,
+    "net_debt": 95625000.0,
+    "debt_to_assets": 40.18874835707052,
+    "ticker": "GLBS"
   },
-  "fetched_at": "2026-08-18T13:23:13.822521"
+  "fetched_at": "2026-12-11T02:11:21.992808"
 }

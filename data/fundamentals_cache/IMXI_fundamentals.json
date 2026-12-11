@@ -1,31 +1,46 @@
 {
   "data": {
-    "ticker": "IMXI",
-    "fetch_date": "2026-08-14T13:50:33.175366",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 144310000.0,
-      "2025-06-30 00:00:00": 161133000.0,
-      "2025-09-30 00:00:00": 154921000.0,
-      "2025-12-31 00:00:00": 147412000.0,
-      "2026-03-31 00:00:00": 121952000.0
-    },
-    "revenue_qoq_change": -17.271321195018043,
-    "revenue_yoy_change": -15.49303582565311,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": 0.49,
-      "2025-03-31 00:00:00": 0.25,
-      "2025-06-30 00:00:00": 0.37,
-      "2025-09-30 00:00:00": 0.17,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.02
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:18:12.299337+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -20.2268229461662,
+    "revenue_qoq_change": -3.6374027061181424,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -92.0,
-    "gross_margin": 35.15,
-    "margin_change": -0.96,
-    "operating_margin": 3.97,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": 36.68621259960908,
+    "operating_margin": 8.948529043251641,
+    "net_margin": 3.6126564092283533,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 47669000.0,
+    "operating_cash_flow_ttm": 67890000.0,
+    "revenue_ttm": 502270000.0,
+    "net_income_ttm": 17973000.0,
+    "ebitda_ttm": 62318000.0,
+    "total_debt": 192168000.0,
+    "cash": 211191000.0,
+    "total_assets": 499559000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 150073000.0,
+      "2025-12-31": 142243000.0,
+      "2026-03-31": 116072000.0,
+      "2026-06-30": 124237000.0,
+      "2026-09-30": 119718000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": 0.21237630285368425,
+    "operating_margin_yoy_change": -1.6383186908510954,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 9.490712166762897,
+    "net_debt": -19023000.0,
+    "net_debt_to_ebitda": -0.3052569081164351,
+    "debt_to_assets": 38.46752836001353,
+    "ticker": "IMXI"
   },
-  "fetched_at": "2026-08-14T13:50:33.176669"
+  "fetched_at": "2026-12-11T02:18:12.304545"
 }

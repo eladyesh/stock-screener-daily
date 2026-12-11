@@ -1,33 +1,45 @@
 {
   "data": {
-    "ticker": "NAK",
-    "fetch_date": "2026-09-23T13:24:18.411901",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-11T02:31:55.431182+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.08,
-      "2025-06-30 00:00:00": -0.02,
-      "2025-09-30 00:00:00": -0.01,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.01,
-      "2026-06-30 00:00:00": -0.06
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -22498000.0,
+    "operating_cash_flow_ttm": -22498000.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -36456000.0,
+    "ebitda_ttm": -24589000.0,
+    "total_debt": 3556000.0,
+    "cash": 48601000.0,
+    "total_assets": 115410000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": -699.9999999999999,
-    "eps_yoy_change": -199.99999999999994,
-    "gross_margin": 0,
-    "margin_change": 0,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -45045000.0,
+    "debt_to_assets": 3.081188805129538,
+    "ticker": "NAK"
   },
-  "fetched_at": "2026-09-23T13:24:18.413130"
+  "fetched_at": "2026-12-11T02:31:55.435277"
 }
