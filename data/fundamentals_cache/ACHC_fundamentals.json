@@ -2,24 +2,24 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T17:02:42.868844+00:00",
+    "fetch_date": "2026-12-12T01:32:51.589893+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 5.135907315051091,
     "revenue_qoq_change": 3.403635086892587,
-    "eps_yoy_change": -5.000000000000004,
-    "eps_qoq_change": 216.66666666666669,
-    "latest_eps": 0.38,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 96.4812148654822,
     "operating_margin": 12.74074090621227,
     "net_margin": 3.8518544993962975,
     "inventory_yoy_change": 0.016007683688168406,
     "inventory_qoq_change": -0.2395018361807444,
-    "shares_yoy_change": 1.2827872471959711,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": -23862000.0,
     "operating_cash_flow_ttm": 235188000.0,
     "revenue_ttm": 3411409000.0,
     "net_income_ttm": -1128000000.0,
-    "ebitda_ttm": -726506000.0,
+    "ebitda_ttm": 535059000.0,
     "total_debt": 2504734000.0,
     "cash": 163307000.0,
     "total_assets": 5554590000.0,
@@ -32,14 +32,7 @@
       "2026-06-30": 865839000.0,
       "2026-09-30": 895309000.0
     },
-    "quarterly_eps": {
-      "2025-06-30": null,
-      "2025-09-30": 0.4,
-      "2025-12-31": -13.02,
-      "2026-03-31": 0.05,
-      "2026-06-30": 0.12,
-      "2026-09-30": 0.38
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-09-30": 6247000.0,
       "2025-12-31": 5686000.0,
@@ -52,8 +45,9 @@
     "inventory_to_sales_ratio": 0.006978596216501789,
     "fcf_margin": -0.6994763747178951,
     "net_debt": 2341427000.0,
+    "net_debt_to_ebitda": 4.376016476687617,
     "debt_to_assets": 45.093049171946085,
     "ticker": "ACHC"
   },
-  "fetched_at": "2026-12-04T17:02:42.873693"
+  "fetched_at": "2026-12-12T01:32:51.592242"
 }

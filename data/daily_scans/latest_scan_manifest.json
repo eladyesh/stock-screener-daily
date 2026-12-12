@@ -1,41 +1,42 @@
 {
-  "generated_at": "2026-12-11T03:09:43.338120+00:00",
-  "github_run_id": "48691177238",
+  "generated_at": "2026-12-12T03:05:16.236431+00:00",
+  "github_run_id": "48913385209",
   "github_run_attempt": "1",
-  "report_sha256": "265700704d3f08f0b48c3ecf728750fdd20ee948fdfcd4a88d321b6d1819c967",
-  "universe": 5535,
-  "analyzed": 2842,
+  "report_sha256": "b44da19d06dba523540f29fa253d4b0dde7ce52f76cbf2de0804c467b2feef2a",
+  "universe": 5532,
+  "analyzed": 2854,
   "error_rate": 0.0,
   "buy_signals": 0,
-  "sell_signals": 369,
+  "sell_signals": 440,
   "price_dates": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-11T01:36:12.297382+00:00",
+    "fetched_at": "2026-12-12T01:31:58.021998+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5605
+        "rows": 5603
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7716
+        "rows": 7726
       }
     },
     "complete": true,
-    "included": 5535,
-    "excluded": 7786,
+    "included": 5532,
+    "excluded": 7797,
     "reason_counts": {
-      "exchange_traded_fund": 5875,
-      "common_equity": 5496,
-      "unit": 309,
-      "warrant": 444,
-      "right": 138,
-      "preferred": 461,
+      "exchange_traded_fund": 5890,
+      "common_equity": 5493,
+      "unit": 308,
+      "warrant": 443,
+      "right": 137,
+      "preferred": 460,
       "debt": 185,
       "fund_by_name": 281,
       "unspecified_depositary_security": 3,
@@ -50,12 +51,12 @@
     "resolved_by_profile": 39,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 87,
-      "cache_hits": 0,
+      "calls": 0,
+      "cache_hits": 87,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5535,
+    "scan_requested_count": 5532,
     "test_mode": false
   },
   "research_enriched": 40,

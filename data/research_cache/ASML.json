@@ -1,19 +1,15 @@
 {
   "schema_version": 1,
   "ticker": "ASML",
-  "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+  "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
   "metrics": {
     "revenue_yoy_change": 55.16232038318254,
     "revenue_qoq_change": 25.04154827641667,
-    "eps_yoy_change": 135.94890510948906,
-    "eps_qoq_change": 70.58047493403694,
-    "latest_eps": 12.93,
     "gross_margin": 57.449837077688215,
     "operating_margin": 44.35602812553593,
     "net_margin": 42.534728176985084,
     "inventory_yoy_change": 1.2284490087394184,
     "inventory_qoq_change": 1.42936240896121,
-    "shares_yoy_change": -1.057791537667696,
     "free_cash_flow_ttm": 20999400000.0,
     "operating_cash_flow_ttm": 22725400000.0,
     "revenue_ttm": 39473500000.0,
@@ -29,281 +25,257 @@
     "net_debt": -10772100000.0,
     "net_debt_to_ebitda": -0.6632168056051521,
     "debt_to_assets": 3.3281791486100656,
-    "market_cap": 510994513920.0,
-    "enterprise_value": 28207097053184.0,
-    "forward_pe": 20.912222,
-    "trailing_pe": 32.623524,
-    "ev_ebitda": 1743.223,
-    "eps_fy0": 41.38058,
-    "revenue_fy0": 44493551230.0,
+    "market_cap": 506095861760.0,
+    "enterprise_value": 26529757134848.0,
+    "forward_pe": 20.512772,
+    "trailing_pe": 32.406464,
+    "ev_ebitda": 1639.562,
+    "eps_fy0": 41.37124,
+    "revenue_fy0": 44448133140.0,
     "analysts_fy0": 25.0,
-    "eps_fy1": 56.94492,
-    "revenue_fy1": 57632607740.0,
+    "eps_fy1": 56.9816,
+    "revenue_fy1": 57653574920.0,
     "analysts_fy1": 27.0,
-    "forward_eps_growth": 37.61266758464961,
-    "forward_revenue_growth": 29.5302490962801,
-    "eps_revision_30d": 10.07769530288758,
-    "eps_revision_90d": 11.465335200976522,
+    "forward_eps_growth": 37.732395741582806,
+    "forward_revenue_growth": 29.709778222645046,
+    "eps_revision_30d": 0.06441312060847526,
+    "eps_revision_90d": 10.194738300646812,
     "eps_surprise_pct": 9.863684741335632,
-    "days_to_earnings": 59.0
+    "days_to_earnings": 46.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/financials/",
-      "retrieved_at": "2026-11-29T18:30:25.002588+00:00",
+      "retrieved_at": "2026-12-12T03:04:56.620764+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/key-statistics/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/analysis/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/ASML/calendar/",
-      "retrieved_at": "2026-11-29T18:30:14.957082+00:00",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
       "period": null
     }
   },
@@ -324,51 +296,53 @@
   },
   "news": [
     {
-      "title": "3 AI Chip Equipment Stocks To Watch Beyond ASML",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-equipment-stocks-091041808.html",
-      "published_at": "2026-11-28T09:10:41+00:00",
+      "title": "Applied Materials Rises 4% After Leading Thursday\u2019s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-rises-4-leading-200247644.html",
+      "published_at": "2026-12-11T20:02:47+00:00",
       "categories": []
     },
     {
-      "title": "Dutch Trade Minister: \u201cThe US Is Not the Boss of Veldhoven.\u201d That\u2019s Good News for ASML\u2019s China Sales",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/dutch-trade-minister-us-not-232458412.html",
-      "published_at": "2026-11-27T23:24:58+00:00",
+      "title": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
+      "url": "https://finance.yahoo.com/technology/articles/does-asml-holding-enxtam-asml-191535874.html",
+      "published_at": "2026-12-11T19:15:35+00:00",
       "categories": []
     },
     {
-      "title": "Is ASML Holding (ENXTAM:ASML) Undervalued As Dutch Lawmakers Push Back On US Chip Curbs?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-undervalued-231336088.html",
-      "published_at": "2026-11-27T23:13:36+00:00",
+      "title": "New Memory Nodes Are \u201cGenerating Less Bit Growth\u201d, Says Micron\u2019s CFO. Bad News for Anyone Waiting on a Glut",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/memory-nodes-generating-less-bit-155154764.html",
+      "published_at": "2026-12-11T15:51:54+00:00",
       "categories": []
     },
     {
-      "title": "Stanley Druckenmiller, David Tepper and 5 Other Famous Investors Own Taiwan Semiconductor. Here\u2019s Who Sold Recently",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stanley-druckenmiller-david-tepper-5-182819474.html",
-      "published_at": "2026-11-27T18:28:19+00:00",
+      "title": "Steve Weiss Sees \u201cOvercapacity in Data Centers and Every Factor\u201d of Them. That Includes Micron\u2019s Memory",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/steve-weiss-sees-overcapacity-data-115143963.html",
+      "published_at": "2026-12-11T11:51:43+00:00",
       "categories": []
     },
     {
-      "title": "ASML Stocks Edge Higher 0.07% as Dutch Government Pushes Back on U.S. Export Curbs",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-edge-higher-0-181452154.html",
-      "published_at": "2026-11-27T18:14:52+00:00",
+      "title": "Micron Is \u201cActually Cheap When It\u2019s at 15 Times Earnings\u201d, per Steve Weiss. Its Low P/E Is the Trap",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-actually-cheap-15-times-105025680.html",
+      "published_at": "2026-12-11T10:50:25+00:00",
+      "categories": [
+        "earnings/guidance"
+      ]
+    },
+    {
+      "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+      "url": "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-slide-fed-090441904.html",
+      "published_at": "2026-12-11T09:04:41+00:00",
       "categories": []
     },
     {
-      "title": "AMD vs. ASML: As Wall Street Questions the AI Boom, Which Chip Stock Wins in 2027?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/amd-vs-asml-wall-street-164659662.html",
-      "published_at": "2026-11-27T16:46:59+00:00",
+      "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
+      "url": "https://finance.yahoo.com/m/13130725-c099-3777-82fb-a821e4e09636/european-indexes-fall-across.html",
+      "published_at": "2026-12-11T08:22:00+00:00",
       "categories": []
     },
     {
-      "title": "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/10-best-strong-buy-stocks-142359236.html",
-      "published_at": "2026-11-27T14:30:59+00:00",
-      "categories": []
-    },
-    {
-      "title": "Europe Is Ready to Write Big Checks to Build Its Own Tech Giant",
-      "url": "https://finance.yahoo.com/technology/articles/europe-ready-write-big-checks-125000476.html",
-      "published_at": "2026-11-27T12:50:00+00:00",
+      "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-registers-bigger-fall-215003989.html",
+      "published_at": "2026-12-10T21:50:03+00:00",
       "categories": []
     }
   ],
@@ -393,19 +367,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-29T18:30:25.002588+00:00",
+    "fetch_date": "2026-12-12T03:04:56.620764+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 55.16232038318254,
     "revenue_qoq_change": 25.04154827641667,
-    "eps_yoy_change": 135.94890510948906,
-    "eps_qoq_change": 70.58047493403694,
-    "latest_eps": 12.93,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 57.449837077688215,
     "operating_margin": 44.35602812553593,
     "net_margin": 42.534728176985084,
     "inventory_yoy_change": 1.2284490087394184,
     "inventory_qoq_change": 1.42936240896121,
-    "shares_yoy_change": -1.057791537667696,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 20999400000.0,
     "operating_cash_flow_ttm": 22725400000.0,
     "revenue_ttm": 39473500000.0,
@@ -422,13 +396,7 @@
       "2026-06-30": 9326500000.0,
       "2026-09-30": 11662000000.0
     },
-    "quarterly_eps": {
-      "2025-09-30": 5.48,
-      "2025-12-31": 7.34,
-      "2026-03-31": 7.15,
-      "2026-06-30": 7.58,
-      "2026-09-30": 12.93
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -456,11 +424,11 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 18,
+      "prior_observations": 19,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 18,
+      "prior_observations": 19,
       "required": 20
     }
   }

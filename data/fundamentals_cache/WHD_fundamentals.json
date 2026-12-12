@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:30:23.457984+00:00",
+    "fetch_date": "2026-12-12T03:00:24.912916+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 63.24359547496912,
     "revenue_qoq_change": -4.146571515011299,
-    "eps_yoy_change": 44.99999999999999,
-    "eps_qoq_change": 24.28571428571429,
-    "latest_eps": 0.87,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 36.4004103154416,
     "operating_margin": 21.826553535953657,
     "net_margin": 14.426950854978557,
     "inventory_yoy_change": 48.03080235035646,
     "inventory_qoq_change": 3.7551577223084998,
-    "shares_yoy_change": 17.214867911439956,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 269502000.0,
     "operating_cash_flow_ttm": 323524000.0,
     "revenue_ttm": 1529968000.0,
@@ -33,15 +33,7 @@
       "2026-06-30": 449528000.0,
       "2026-09-30": 430888000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 0.6,
-      "2025-12-31": 0.57,
-      "2026-03-31": -0.7,
-      "2026-06-30": 0.7,
-      "2026-09-30": 0.87
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-09-30": 271278000.0,
       "2025-12-31": 276613000.0,
@@ -58,5 +50,5 @@
     "debt_to_assets": 2.096916040025938,
     "ticker": "WHD"
   },
-  "fetched_at": "2026-12-04T18:30:23.462734"
+  "fetched_at": "2026-12-12T03:00:24.915296"
 }

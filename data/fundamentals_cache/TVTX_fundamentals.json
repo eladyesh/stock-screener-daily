@@ -2,24 +2,24 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:25:09.104086+00:00",
+    "fetch_date": "2026-12-12T02:55:10.805432+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 36.21518995019988,
     "revenue_qoq_change": 32.41992169072554,
-    "eps_yoy_change": -296.42857142857144,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "latest_eps": -0.55,
+    "latest_eps": null,
     "gross_margin": 95.17507336471279,
     "operating_margin": 20.04337312914416,
     "net_margin": -23.306154620306994,
     "inventory_yoy_change": 89.54578226387888,
     "inventory_qoq_change": 34.2182514358647,
-    "shares_yoy_change": -7.786868184468776,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": -27391000.0,
     "operating_cash_flow_ttm": 176587000.0,
     "revenue_ttm": 651035000.0,
     "net_income_ttm": -121507000.0,
-    "ebitda_ttm": -98068000.0,
+    "ebitda_ttm": 15047000.0,
     "total_debt": 616155000.0,
     "cash": 471818000.0,
     "total_assets": 848229000.0,
@@ -33,15 +33,7 @@
       "2026-06-30": 169584000.0,
       "2026-09-30": 224563000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 0.28,
-      "2025-12-31": 0.03,
-      "2026-03-31": -0.4,
-      "2026-06-30": -0.37,
-      "2026-09-30": -0.55
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -56,8 +48,9 @@
     "inventory_to_sales_ratio": 0.04682872957700066,
     "fcf_margin": -4.207300682758992,
     "net_debt": 144337000.0,
+    "net_debt_to_ebitda": 9.592410447265236,
     "debt_to_assets": 72.64017146313083,
     "ticker": "TVTX"
   },
-  "fetched_at": "2026-12-04T18:25:09.108912"
+  "fetched_at": "2026-12-12T02:55:10.807823"
 }

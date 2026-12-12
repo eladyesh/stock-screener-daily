@@ -2,13 +2,13 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:10:14.733804+00:00",
+    "fetch_date": "2026-12-12T02:40:15.493198+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 17.1990171990172,
     "revenue_qoq_change": 9.210989785135615,
     "eps_yoy_change": null,
-    "eps_qoq_change": 50.98039215686274,
-    "latest_eps": 0.77,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 53.1527173036607,
     "operating_margin": 18.94855668440574,
     "net_margin": 13.884857281083695,
@@ -19,7 +19,7 @@
     "operating_cash_flow_ttm": 337500000.0,
     "revenue_ttm": 2277000000.0,
     "net_income_ttm": -1186400000.0,
-    "ebitda_ttm": -982300000.0,
+    "ebitda_ttm": 459400000.0,
     "total_debt": 1148700000.0,
     "cash": 365800000.0,
     "total_assets": 3810800000.0,
@@ -33,15 +33,7 @@
       "2026-06-30": 567800000.0,
       "2026-09-30": 620100000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": 0.42,
-      "2025-09-30": null,
-      "2025-12-31": -12.17,
-      "2026-03-31": 0.39,
-      "2026-06-30": 0.51,
-      "2026-09-30": 0.77
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-06-30": null,
       "2025-09-30": 302700000.0,
@@ -55,8 +47,9 @@
     "inventory_to_sales_ratio": 0.5552330269311402,
     "fcf_margin": 13.306982872200262,
     "net_debt": 782900000.0,
+    "net_debt_to_ebitda": 1.7041793643883325,
     "debt_to_assets": 30.14327700220426,
     "ticker": "RAL"
   },
-  "fetched_at": "2026-12-04T18:10:14.738632"
+  "fetched_at": "2026-12-12T02:40:15.495539"
 }

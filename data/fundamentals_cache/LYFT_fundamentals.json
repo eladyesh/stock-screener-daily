@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T17:52:20.528483+00:00",
+    "fetch_date": "2026-12-12T02:22:21.325972+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 8.107489044294569,
     "revenue_qoq_change": -1.1782740200396602,
-    "eps_yoy_change": -127.27272727272727,
-    "eps_qoq_change": -123.07692307692308,
-    "latest_eps": -0.03,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 52.16870802965383,
     "operating_margin": -1.0636604454222203,
     "net_margin": -0.534135607101023,
     "inventory_yoy_change": null,
     "inventory_qoq_change": null,
-    "shares_yoy_change": -8.271420055540213,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 1129187000.0,
     "operating_cash_flow_ttm": 1232265000.0,
     "revenue_ttm": 6908566000.0,
@@ -25,21 +25,13 @@
     "total_assets": 9280523000.0,
     "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30": null,
       "2025-09-30": 1685195000.0,
       "2025-12-31": 1592711000.0,
       "2026-03-31": 1650489000.0,
       "2026-06-30": 1843544000.0,
       "2026-09-30": 1821822000.0
     },
-    "quarterly_eps": {
-      "2025-06-30": 0.1,
-      "2025-09-30": 0.11,
-      "2025-12-31": null,
-      "2026-03-31": 0.04,
-      "2026-06-30": 0.13,
-      "2026-09-30": -0.03
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {},
     "margin_change": 2.4208853576698672,
     "operating_margin_yoy_change": -2.4316326978915193,
@@ -50,5 +42,5 @@
     "debt_to_assets": 13.58788723437246,
     "ticker": "LYFT"
   },
-  "fetched_at": "2026-12-04T17:52:20.533231"
+  "fetched_at": "2026-12-12T02:22:21.328299"
 }

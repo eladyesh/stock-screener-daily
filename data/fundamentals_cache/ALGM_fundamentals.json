@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T17:05:25.889407+00:00",
+    "fetch_date": "2026-12-12T01:35:32.868107+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 29.207537308557406,
     "revenue_qoq_change": 6.8048124732393855,
-    "eps_yoy_change": 300.0,
-    "eps_qoq_change": 50.0,
-    "latest_eps": 0.12,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 49.17655046878837,
     "operating_margin": 12.802473237890236,
     "net_margin": 8.399546380433684,
     "inventory_yoy_change": 6.39379895829062,
     "inventory_qoq_change": -3.4403181895524937,
-    "shares_yoy_change": 0.7577005727438912,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 104434000.0,
     "operating_cash_flow_ttm": 139926000.0,
     "revenue_ttm": 1008524000.0,
@@ -32,14 +32,7 @@
       "2026-06-30": 259243000.0,
       "2026-09-30": 276884000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-09-30": 0.03,
-      "2025-12-31": 0.04,
-      "2026-03-31": -0.09,
-      "2026-06-30": 0.08,
-      "2026-09-30": 0.12
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -58,5 +51,5 @@
     "debt_to_assets": 20.946379259349353,
     "ticker": "ALGM"
   },
-  "fetched_at": "2026-12-04T17:05:25.894425"
+  "fetched_at": "2026-12-12T01:35:32.870465"
 }

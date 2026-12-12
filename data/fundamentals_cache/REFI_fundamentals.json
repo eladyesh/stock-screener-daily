@@ -1,26 +1,45 @@
 {
   "data": {
-    "ticker": "REFI",
-    "fetch_date": "2026-07-15T14:50:47.949727",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-12T02:41:06.879038+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -0.15448722473514476,
+    "revenue_qoq_change": 8.353950174634207,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": 47.08694997969867,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 25818487.0,
+    "operating_cash_flow_ttm": 25818487.0,
+    "revenue_ttm": 53431067.0,
+    "net_income_ttm": 26904963.0,
+    "ebitda_ttm": null,
+    "total_debt": 143862366.0,
+    "cash": 8267325.0,
+    "total_assets": 468192211.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-03-31 00:00:00": 13041933.0,
-      "2025-06-30 00:00:00": 14589987.0,
-      "2025-09-30 00:00:00": 13685274.0,
-      "2025-12-31 00:00:00": 14238204.0,
-      "2026-03-31 00:00:00": 12918086.0
+      "2025-09-30": 13685274.0,
+      "2025-12-31": 14238204.0,
+      "2026-03-31": 12918086.0,
+      "2026-06-30": 12610645.0,
+      "2026-09-30": 13664132.0
     },
-    "revenue_qoq_change": -9.27166094824881,
-    "revenue_yoy_change": -0.949606166509213,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 0.47,
-      "2025-06-30 00:00:00": 0.41,
-      "2025-09-30 00:00:00": 0.42,
-      "2025-12-31 00:00:00": 0.38,
-      "2026-03-31 00:00:00": 0.23
-    },
-    "eps_qoq_change": -39.473684210526315,
-    "eps_yoy_change": -51.06382978723404,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 48.32111438089006,
+    "net_debt": 135595041.0,
+    "debt_to_assets": 30.727201909815626,
+    "ticker": "REFI"
   },
-  "fetched_at": "2026-07-15T14:50:47.950367"
+  "fetched_at": "2026-12-12T02:41:06.880803"
 }

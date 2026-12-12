@@ -1,0 +1,434 @@
+{
+  "schema_version": 1,
+  "ticker": "ACMR",
+  "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+  "metrics": {
+    "revenue_yoy_change": 36.60536483875762,
+    "revenue_qoq_change": 25.52514517665294,
+    "gross_margin": 41.451560702445285,
+    "operating_margin": 15.101703350947954,
+    "net_margin": 0.4199223796326767,
+    "inventory_yoy_change": 25.84457037088508,
+    "inventory_qoq_change": 8.696634866476227,
+    "free_cash_flow_ttm": -200719000.0,
+    "operating_cash_flow_ttm": -72420000.0,
+    "revenue_ttm": 1136299000.0,
+    "net_income_ttm": 115884000.0,
+    "ebitda_ttm": 200328000.0,
+    "total_debt": 350711000.0,
+    "cash": 1322140000.0,
+    "total_assets": 3592114000.0,
+    "margin_change": -4.5058541460281845,
+    "operating_margin_yoy_change": 4.35605020783605,
+    "inventory_to_sales_ratio": 2.3150777699510727,
+    "fcf_margin": -17.6642767440612,
+    "net_debt": -971429000.0,
+    "net_debt_to_ebitda": -4.849192324587676,
+    "debt_to_assets": 9.763359403404236,
+    "market_cap": 2674426368.0,
+    "enterprise_value": 2247949824.0,
+    "forward_pe": 12.99983,
+    "trailing_pe": 23.875,
+    "ev_ebitda": 11.889,
+    "fcf_yield": -7.505123431388484,
+    "eps_fy0": 2.166,
+    "revenue_fy0": 1252340860.0,
+    "analysts_fy0": 5.0,
+    "eps_fy1": 2.9385,
+    "revenue_fy1": 1602740000.0,
+    "analysts_fy1": 6.0,
+    "forward_eps_growth": 35.664819944598335,
+    "forward_revenue_growth": 27.979534261942064,
+    "eps_revision_30d": -0.0578191959730634,
+    "eps_revision_90d": 1.5815400570391436,
+    "eps_surprise_pct": 6.280193236715004,
+    "days_to_earnings": 75.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/financials/",
+      "retrieved_at": "2026-12-12T03:04:17.974115+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/key-statistics/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/analysis/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ACMR/calendar/",
+      "retrieved_at": "2026-12-12T03:04:12.162624+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "3 Automation Stocks For December 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-automation-stocks-december-2026-001526266.html",
+      "published_at": "2026-12-11T00:15:26+00:00",
+      "categories": []
+    },
+    {
+      "title": "ACM Research Announces Participation in 15th Annual NYC Summit",
+      "url": "https://finance.yahoo.com/technology/articles/acm-research-announces-participation-15th-210500999.html",
+      "published_at": "2026-12-08T21:05:00+00:00",
+      "categories": []
+    },
+    {
+      "title": "Brokers Suggest Investing in ACM Research (ACMR): Read This Before Placing a Bet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-acm-research-133002813.html",
+      "published_at": "2026-12-08T13:30:02+00:00",
+      "categories": []
+    },
+    {
+      "title": "Netlist Announces Participation in 15th Annual NYC Summit",
+      "url": "https://finance.yahoo.com/technology/ai/articles/netlist-announces-participation-15th-annual-130000307.html",
+      "published_at": "2026-12-03T13:00:00+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-24",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001628280-26-075712_1680062"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001628280-26-071670_1680062"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001628280-26-070600_1680062"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001140361-26-041831_1680062"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001628280-26-067734_1680062"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/ACMR/0001628280-26-063896_1680062"
+    }
+  ],
+  "warnings": [],
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-12T03:04:17.974115+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 36.60536483875762,
+    "revenue_qoq_change": 25.52514517665294,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 41.451560702445285,
+    "operating_margin": 15.101703350947954,
+    "net_margin": 0.4199223796326767,
+    "inventory_yoy_change": 25.84457037088508,
+    "inventory_qoq_change": 8.696634866476227,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -200719000.0,
+    "operating_cash_flow_ttm": -72420000.0,
+    "revenue_ttm": 1136299000.0,
+    "net_income_ttm": 115884000.0,
+    "ebitda_ttm": 200328000.0,
+    "total_debt": 350711000.0,
+    "cash": 1322140000.0,
+    "total_assets": 3592114000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 269160000.0,
+      "2025-12-31": 244430000.0,
+      "2026-03-31": 231263000.0,
+      "2026-06-30": 292919000.0,
+      "2026-09-30": 367687000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 676409000.0,
+      "2025-12-31": 702631000.0,
+      "2026-03-31": 737995000.0,
+      "2026-06-30": 783119000.0,
+      "2026-09-30": 851224000.0
+    },
+    "margin_change": -4.5058541460281845,
+    "operating_margin_yoy_change": 4.35605020783605,
+    "inventory_to_sales_ratio": 2.3150777699510727,
+    "fcf_margin": -17.6642767440612,
+    "net_debt": -971429000.0,
+    "net_debt_to_ebitda": -4.849192324587676,
+    "debt_to_assets": 9.763359403404236
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-25"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/ACMR/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}
