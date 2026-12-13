@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-12T03:05:16.236431+00:00",
-  "github_run_id": "48913385209",
+  "generated_at": "2026-12-13T01:43:04.915524+00:00",
+  "github_run_id": "49044036072",
   "github_run_attempt": "1",
-  "report_sha256": "b44da19d06dba523540f29fa253d4b0dde7ce52f76cbf2de0804c467b2feef2a",
+  "report_sha256": "7894c9972504ba3ae7f12270d86c610aea11ec04b328cd1f7008752f327f89c2",
   "universe": 5532,
-  "analyzed": 2854,
+  "analyzed": 2671,
   "error_rate": 0.0,
-  "buy_signals": 0,
-  "sell_signals": 440,
+  "buy_signals": 17,
+  "sell_signals": 979,
   "price_dates": [
-    "2026-12-10",
     "2026-12-11"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-12T01:31:58.021998+00:00",
+    "fetched_at": "2026-12-13T00:09:56.097271+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
@@ -51,8 +50,8 @@
     "resolved_by_profile": 39,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 0,
-      "cache_hits": 87,
+      "calls": 23,
+      "cache_hits": 64,
       "deferred": 0,
       "provider_blocked": false
     },
@@ -61,8 +60,28 @@
   },
   "research_enriched": 40,
   "research_rankings": {
-    "weeks_to_months": [],
-    "months_to_18m": []
+    "weeks_to_months": [
+      "REGN",
+      "HNGE",
+      "ZIM",
+      "AVPT",
+      "ATAT",
+      "SN",
+      "DIS",
+      "CPA",
+      "NDAQ",
+      "FLYW"
+    ],
+    "months_to_18m": [
+      "HNGE",
+      "CORT",
+      "REGN",
+      "ZIM",
+      "ATAT",
+      "ASND",
+      "DCTH",
+      "APA"
+    ]
   },
   "strategy_version": "multifactor-v3"
 }
