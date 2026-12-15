@@ -1,28 +1,28 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-13T23:49:17.430409+00:00",
+  "fetched_at": "2026-12-15T05:11:26.773346+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5603
+      "rows": 5591
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7726
+      "rows": 7718
     }
   },
   "complete": true,
-  "included": 5532,
-  "excluded": 7797,
+  "included": 5530,
+  "excluded": 7779,
   "reason_counts": {
-    "exchange_traded_fund": 5890,
-    "common_equity": 5493,
+    "exchange_traded_fund": 5877,
+    "common_equity": 5491,
     "unit": 308,
     "warrant": 443,
-    "right": 137,
-    "preferred": 460,
-    "debt": 185,
+    "right": 135,
+    "preferred": 458,
+    "debt": 184,
     "fund_by_name": 281,
     "unspecified_depositary_security": 3,
     "profile_supported_equity": 39,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 39,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 0,
-    "cache_hits": 87,
+    "calls": 23,
+    "cache_hits": 64,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -263,6 +263,15 @@
       "directory_symbol": "AARD",
       "symbol": "AARD",
       "name": "Aardvark Therapeutics, Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "AASE",
+      "symbol": "AASE",
+      "name": "Agassi Sports Entertainment Corp. - Common stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -4697,6 +4706,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "AVRX",
+      "symbol": "AVRX",
+      "name": "Avere Therapeutics, Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "AVS",
       "symbol": "AVS",
       "name": "Direxion Daily AVGO Bear 1X ETF",
@@ -5258,15 +5276,6 @@
       "directory_symbol": "BBUL",
       "symbol": "BBUL",
       "name": "GraniteShares 2x Long BB Daily ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "BBYY",
-      "symbol": "BBYY",
-      "name": "GraniteShares YieldBOOST BABA ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -7595,6 +7604,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "BSML",
+      "symbol": "BSML",
+      "name": "BNY Mellon Small Cap ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "BSMQ",
       "symbol": "BSMQ",
       "name": "Invesco BulletShares 2026 Municipal Bond ETF",
@@ -9164,8 +9182,8 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -12038,15 +12056,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "CWY",
-      "symbol": "CWY",
-      "name": "GraniteShares YieldBOOST CRWV ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "CXAI",
       "symbol": "CXAI",
       "name": "CXApp Inc. - Class A Common Stock",
@@ -13247,15 +13256,6 @@
       "directory_symbol": "DRK",
       "symbol": "DRK",
       "name": "DarkHorse Technologies Inc. - Common Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "DRMA",
-      "symbol": "DRMA",
-      "name": "Dermata Therapeutics, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -15836,12 +15836,30 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "FBLL",
+      "symbol": "FBLL",
+      "name": "Football Manager SPAC Inc. - Class A ordinary shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "FBLLU",
       "symbol": "FBLLU",
       "name": "Football Manager SPAC Inc. - Units",
       "included": false,
       "reason": "unit",
       "directory_reason": "unit"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "FBLLW",
+      "symbol": "FBLLW",
+      "name": "Football Manager SPAC Inc. - Warrants",
+      "included": false,
+      "reason": "warrant",
+      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -15887,15 +15905,6 @@
       "included": false,
       "reason": "warrant",
       "directory_reason": "warrant"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "FBYY",
-      "symbol": "FBYY",
-      "name": "GraniteShares YieldBOOST META ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -16718,15 +16727,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "FINY",
-      "symbol": "FINY",
-      "name": "GraniteShares YieldBOOST Financials ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "FIP",
       "symbol": "FIP",
       "name": "FTAI Infrastructure Inc. - Common Stock",
@@ -16784,15 +16784,6 @@
       "directory_symbol": "FIXD",
       "symbol": "FIXD",
       "name": "First Trust Smith Opportunistic Fixed Income ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "FIYY",
-      "symbol": "FIYY",
-      "name": "GraniteShares YieldBOOST 20Y Treasuries ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -17108,6 +17099,15 @@
       "directory_symbol": "FMNB",
       "symbol": "FMNB",
       "name": "Farmers National Banc Corp. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "FMND",
+      "symbol": "FMND",
+      "name": "Formind Group Inc. - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -17984,15 +17984,6 @@
       "included": false,
       "reason": "warrant",
       "directory_reason": "warrant"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "FULC",
-      "symbol": "FULC",
-      "name": "Fulcrum Therapeutics, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -21110,15 +21101,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "HMYY",
-      "symbol": "HMYY",
-      "name": "GraniteShares YieldBoost HIMS ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "HNDL",
       "symbol": "HNDL",
       "name": "Strategy Shares Nasdaq 7HANDL Index ETF",
@@ -21347,15 +21329,6 @@
       "directory_symbol": "HQDG",
       "symbol": "HQDG",
       "name": "Raub Brock Dividend Growth ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "HQGO",
-      "symbol": "HQGO",
-      "name": "Hartford US Quality Growth ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -28931,8 +28904,8 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -29669,15 +29642,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "MTYY",
-      "symbol": "MTYY",
-      "name": "GraniteShares YieldBOOST MSTR ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -32222,15 +32186,6 @@
       "directory_symbol": "NXT",
       "symbol": "NXT",
       "name": "Nextpower Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "NXTC",
-      "symbol": "NXTC",
-      "name": "NextCure, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -39425,15 +39380,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "RYET",
-      "symbol": "RYET",
-      "name": "Ruanyun Edai Technology Inc. - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "RYM",
       "symbol": "RYM",
       "name": "RYTHM, Inc. - Common Stock",
@@ -41219,6 +41165,15 @@
       "directory_symbol": "SLSN",
       "symbol": "SLSN",
       "name": "Solesence, Inc. - Common stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "SLTE",
+      "symbol": "SLTE",
+      "name": "Slate Medicines, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -43835,15 +43790,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "TECY",
-      "symbol": "TECY",
-      "name": "GraniteShares YieldBOOST Technology ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "TEKX",
       "symbol": "TEKX",
       "name": "State Street Galaxy Transformative Tech Accelerators ETF",
@@ -44510,15 +44456,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "TMSWW",
-      "symbol": "TMSWW",
-      "name": "Teamshares Inc. - Warrants",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "TMTS",
       "symbol": "TMTS",
       "name": "Spartacus Acquisition Corp. II - Class A Ordinary Shares",
@@ -44579,15 +44516,6 @@
       "included": false,
       "reason": "debt",
       "directory_reason": "debt"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "TMYY",
-      "symbol": "TMYY",
-      "name": "GraniteShares YieldBOOST TSM ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -48095,8 +48023,8 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -48437,15 +48365,6 @@
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "WHFCL",
-      "symbol": "WHFCL",
-      "name": "WhiteHorse Finance, Inc. - 7.875% Notes due 2028",
-      "included": false,
-      "reason": "debt",
-      "directory_reason": "debt"
     },
     {
       "source": "nasdaqlisted",
@@ -49331,15 +49250,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "XEY",
-      "symbol": "XEY",
-      "name": "GraniteShares YieldBOOST Ether ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "XFOR",
       "symbol": "XFOR",
       "name": "X4 Pharmaceuticals, Inc. - Common Stock",
@@ -49823,24 +49733,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "YBST",
-      "symbol": "YBST",
-      "name": "GraniteShares YieldBoost Single Stock Universe ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "YBTY",
-      "symbol": "YBTY",
-      "name": "GraniteShares YieldBoost TopYielders ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -54116,15 +54008,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "ARKB",
-      "symbol": "ARKB",
-      "name": "ARK 21Shares Bitcoin ETF ",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "ARKD",
       "symbol": "ARKD",
       "name": "ARK DIET Q1 Buffer ETF",
@@ -57758,6 +57641,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "BIEQ",
+      "symbol": "BIEQ",
+      "name": "BNY Mellon Active International Equity ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "BIGY",
       "symbol": "BIGY",
       "name": "YieldMax Target 12 Big 50 Option Income ETF",
@@ -60173,8 +60065,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -60183,7 +60075,7 @@
           "sector": "Basic Materials",
           "industry": "Other Precious Metals & Mining",
           "fullTimeEmployees": null,
-          "marketCap": 5341343744.0,
+          "marketCap": 5209270784.0,
           "sharesOutstanding": 253715190.0,
           "category": null,
           "fundFamily": null,
@@ -62159,8 +62051,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -62169,7 +62061,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": null,
-          "marketCap": 39966363648.0,
+          "marketCap": 40020664320.0,
           "sharesOutstanding": 775744655.0,
           "category": null,
           "fundFamily": null,
@@ -65984,8 +65876,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74648,8 +74540,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -74658,7 +74550,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 48333041664.0,
+          "marketCap": 47578742784.0,
           "sharesOutstanding": 192915469.0,
           "category": null,
           "fundFamily": null,
@@ -76010,6 +75902,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "GATR",
+      "symbol": "GATR",
+      "name": "Gator Capital Long/Short ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "GATX",
       "symbol": "GATX",
       "name": "GATX Corporation Common Stock",
@@ -76031,8 +75932,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -76041,7 +75942,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 558176000.0,
+          "marketCap": 529349952.0,
           "sharesOutstanding": 262054430.0,
           "category": null,
           "fundFamily": null,
@@ -79673,8 +79574,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -79683,7 +79584,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas Midstream",
           "fullTimeEmployees": null,
-          "marketCap": 6061643776.0,
+          "marketCap": 6090509312.0,
           "sharesOutstanding": 128350881.0,
           "category": null,
           "fundFamily": null,
@@ -80183,8 +80084,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -80193,7 +80094,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 9016741888.0,
+          "marketCap": 8816092160.0,
           "sharesOutstanding": 627033514.0,
           "category": null,
           "fundFamily": null,
@@ -84599,33 +84500,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "JACS",
-      "symbol": "JACS",
-      "name": "Jackson Acquisition Company II Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "JACS.R",
-      "symbol": "JACS-R",
-      "name": "Jackson Acquisition Company II Rights, each right to acquire one-tenth (1/10) of one Class A ordinary share",
-      "included": false,
-      "reason": "right",
-      "directory_reason": "right"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "JACS.U",
-      "symbol": "JACS-U",
-      "name": "Jackson Acquisition Company II Units, each consisting of one Class A ordinary share and one right to acquire one-tenth (1/10) of one Class A ordinary share",
-      "included": false,
-      "reason": "right",
-      "directory_reason": "right"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "JADB",
       "symbol": "JADB",
       "name": "Aptus January Deep Buffer ETF",
@@ -84773,6 +84647,15 @@
       "directory_symbol": "JAVA",
       "symbol": "JAVA",
       "name": "JPMorgan Active Value ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "JBAI",
+      "symbol": "JBAI",
+      "name": "Bitwise Janus Henderson AI Infrastructure Credit ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -86318,8 +86201,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -86328,7 +86211,7 @@
           "sector": "Financial Services",
           "industry": "Banks - Regional",
           "fullTimeEmployees": null,
-          "marketCap": 37464006656.0,
+          "marketCap": 37373751296.0,
           "sharesOutstanding": 347146111.0,
           "category": null,
           "fundFamily": null,
@@ -86561,15 +86444,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "KEY$I",
-      "symbol": "KEY$I",
-      "name": "KeyCorp Depositary Shares Each Representing a 1/40th Ownership Interest in a Share of Fixed-to-Floating Rate Perpetual Non-Cumulative Preferred Stock, Series E",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
     },
     {
       "source": "otherlisted",
@@ -88232,8 +88106,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -88242,7 +88116,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Residential Construction",
           "fullTimeEmployees": 12532.0,
-          "marketCap": 17464256512.0,
+          "marketCap": 16774346752.0,
           "sharesOutstanding": 30024017.0,
           "category": null,
           "fundFamily": null,
@@ -90083,15 +89957,6 @@
       "directory_symbol": "MCHG",
       "symbol": "MCHG",
       "name": "Leverage Shares 2X Long MCHP Daily ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "MCHU",
-      "symbol": "MCHU",
-      "name": "Tradr 2X Long MCHP Daily ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -92033,15 +91898,6 @@
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "MRAX",
-      "symbol": "MRAX",
-      "name": "Tradr 2X Long MRAM Daily ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -95099,8 +94955,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95109,8 +94965,8 @@
           "sector": "Energy",
           "industry": "Thermal Coal",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 1549768192.0,
+          "sharesOutstanding": 13250412.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -95933,8 +95789,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -95943,7 +95799,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Auto & Truck Dealerships",
           "fullTimeEmployees": 40.0,
-          "marketCap": 25142896.0,
+          "marketCap": 22627350.0,
           "sharesOutstanding": 25142895.0,
           "category": null,
           "fundFamily": null,
@@ -96599,15 +96455,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "OGN",
-      "symbol": "OGN",
-      "name": "Organon & Co. Common Stock ",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -97502,8 +97349,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97512,7 +97359,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 1465.0,
-          "marketCap": 14921358336.0,
+          "marketCap": 14679522304.0,
           "sharesOutstanding": 268708063.0,
           "category": null,
           "fundFamily": null,
@@ -97661,8 +97508,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97671,7 +97518,7 @@
           "sector": "Industrials",
           "industry": "Airports & Air Services",
           "fullTimeEmployees": 3892.0,
-          "marketCap": 13106465792.0,
+          "marketCap": 13170132992.0,
           "sharesOutstanding": 51922658.0,
           "category": null,
           "fundFamily": null,
@@ -97784,8 +97631,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -97794,7 +97641,7 @@
           "sector": "Industrials",
           "industry": "Conglomerates",
           "fullTimeEmployees": null,
-          "marketCap": 3386150144.0,
+          "marketCap": 3467628032.0,
           "sharesOutstanding": 53603771.0,
           "category": null,
           "fundFamily": null,
@@ -101453,8 +101300,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -105335,8 +105182,8 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -105345,7 +105192,7 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 147505360.0,
+          "marketCap": 141437104.0,
           "sharesOutstanding": 15559638.0,
           "category": null,
           "fundFamily": null,
@@ -108494,15 +108341,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "SNUS$H",
-      "symbol": "SNUS$H",
-      "name": "Santander Holdings USA, Inc. Depositary Shares, Each Representing a 1/1,000th Interest in a Share of Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series H",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "SNX",
       "symbol": "SNX",
       "name": "TD SYNNEX Corporation Common Stock",
@@ -108686,8 +108524,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -108696,8 +108534,8 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 376566912.0,
+          "sharesOutstanding": 8230971.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -110090,15 +109928,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "STEM",
-      "symbol": "STEM",
-      "name": "Stem, Inc. Class A Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "STEN",
       "symbol": "STEN",
       "name": "iShares Large Cap 10% Target Buffer Sep ETF",
@@ -110878,7 +110707,7 @@
       "source": "otherlisted",
       "directory_symbol": "TACK",
       "symbol": "TACK",
-      "name": "Fairlead Tactical Sector ETF",
+      "name": "Amplify Fairlead Tactical Sector ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -111134,6 +110963,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "TBIT",
+      "symbol": "TBIT",
+      "name": "21shares Bitcoin ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -111662,8 +111500,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -111672,8 +111510,8 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17782.0,
-          "marketCap": null,
-          "sharesOutstanding": null,
+          "marketCap": 4660580864.0,
+          "sharesOutstanding": 125611604.0,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -112538,8 +112376,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -112548,7 +112386,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17442.0,
-          "marketCap": 10920083456.0,
+          "marketCap": 11313954816.0,
           "sharesOutstanding": 979518173.0,
           "category": null,
           "fundFamily": null,
@@ -115058,15 +114896,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "UMCU",
-      "symbol": "UMCU",
-      "name": "Tradr 2X Long UMC Daily ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "UMCX",
       "symbol": "UMCX",
       "name": "Corgi UMC 2x Daily ETF",
@@ -116534,8 +116363,8 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-13T00:09:29.603771+00:00",
-        "cached": true,
+        "fetched_at": "2026-12-15T05:10:57.630552+00:00",
+        "cached": false,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -116544,7 +116373,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 636.0,
-          "marketCap": 1500374016.0,
+          "marketCap": 1491290112.0,
           "sharesOutstanding": 151400000.0,
           "category": null,
           "fundFamily": null,
@@ -117068,15 +116897,6 @@
       "directory_symbol": "VLUE",
       "symbol": "VLUE",
       "name": "iShares MSCI USA Value Factor ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "VMAX",
-      "symbol": "VMAX",
-      "name": "Hartford US Value ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -122092,6 +121912,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5532,
+  "scan_requested_count": 5530,
   "test_mode": false
 }
