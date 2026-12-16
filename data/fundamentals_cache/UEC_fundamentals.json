@@ -1,41 +1,51 @@
 {
   "data": {
-    "ticker": "UEC",
-    "fetch_date": "2026-08-14T14:19:19.733744",
-    "quarterly_revenue": {
-      "2025-01-31 00:00:00": NaN,
-      "2025-04-30 00:00:00": 0.0,
-      "2025-07-31 00:00:00": 0.0,
-      "2025-10-31 00:00:00": 0.0,
-      "2026-01-31 00:00:00": 20200000.0,
-      "2026-04-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T05:08:52.116404+00:00",
+    "report_period": "2026-07-31",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-01-31 00:00:00": -0.02,
-      "2025-04-30 00:00:00": -0.07,
-      "2025-07-31 00:00:00": NaN,
-      "2025-10-31 00:00:00": -0.02,
-      "2026-01-31 00:00:00": -0.03,
-      "2026-04-30 00:00:00": -0.11
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 40.27565982404692,
+    "operating_margin": -228.48680351906157,
+    "net_margin": -355.9472140762463,
+    "inventory_yoy_change": 0.18794384389309027,
+    "inventory_qoq_change": -8.127927823723324,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -107341000.0,
+    "operating_cash_flow_ttm": -98558000.0,
+    "revenue_ttm": 37250000.0,
+    "net_income_ttm": -137311000.0,
+    "ebitda_ttm": -103568000.0,
+    "total_debt": null,
+    "cash": 495460000.0,
+    "total_assets": 1511193000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-04-30": null,
+      "2025-07-31": 0.0,
+      "2025-10-31": 0.0,
+      "2026-01-31": 20200000.0,
+      "2026-04-30": 0.0,
+      "2026-07-31": 17050000.0
     },
-    "eps_qoq_change": -266.6666666666667,
-    "eps_yoy_change": -57.14285714285713,
-    "gross_margin": 0,
-    "margin_change": -49.64,
-    "operating_margin": 0,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2025-01-31 00:00:00": NaN,
-      "2025-04-30 00:00:00": 76358000.0,
-      "2025-07-31 00:00:00": 79279000.0,
-      "2025-10-31 00:00:00": 81662000.0,
-      "2026-01-31 00:00:00": 84693000.0,
-      "2026-04-30 00:00:00": 86455000.0
+      "2025-04-30": null,
+      "2025-07-31": 79279000.0,
+      "2025-10-31": 81662000.0,
+      "2026-01-31": 84693000.0,
+      "2026-04-30": 86455000.0,
+      "2026-07-31": 79428000.0
     },
-    "inventory_qoq_change": 2.08,
-    "inventory_to_sales_ratio": 0,
-    "inventory_breakdown_available": false
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": 4.658533724340176,
+    "fcf_margin": -288.1637583892617,
+    "ticker": "UEC"
   },
-  "fetched_at": "2026-08-14T14:19:19.735476"
+  "fetched_at": "2026-12-16T05:08:52.120061"
 }

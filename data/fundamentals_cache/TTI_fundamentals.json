@@ -2,19 +2,19 @@
   "data": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-12-04T18:24:53.254110+00:00",
+    "fetch_date": "2026-12-16T05:07:53.067108+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 9.60068911961054,
     "revenue_qoq_change": -9.5369417797336,
-    "eps_yoy_change": 66.66666666666667,
-    "eps_qoq_change": -28.57142857142857,
-    "latest_eps": 0.05,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 20.897166435448433,
     "operating_margin": 5.792760983858387,
     "net_margin": 4.077379711939792,
     "inventory_yoy_change": 11.283771018326094,
     "inventory_qoq_change": 0.6390049292225086,
-    "shares_yoy_change": 10.76484941077005,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": -42268000.0,
     "operating_cash_flow_ttm": 63016000.0,
     "revenue_ttm": 656542000.0,
@@ -33,15 +33,7 @@
       "2026-06-30": 185657000.0,
       "2026-09-30": 167951000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 0.03,
-      "2025-12-31": -0.12,
-      "2026-03-31": 0.06,
-      "2026-06-30": 0.07,
-      "2026-09-30": 0.05
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -60,5 +52,5 @@
     "debt_to_assets": 27.490806824697025,
     "ticker": "TTI"
   },
-  "fetched_at": "2026-12-04T18:24:53.258893"
+  "fetched_at": "2026-12-16T05:07:53.070688"
 }

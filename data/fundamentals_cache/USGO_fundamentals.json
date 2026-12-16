@@ -1,41 +1,52 @@
 {
   "data": {
-    "ticker": "USGO",
-    "fetch_date": "2026-02-09T14:25:52.766653",
-    "quarterly_revenue": {
-      "2024-06-30 00:00:00": NaN,
-      "2024-09-30 00:00:00": 0.0,
-      "2024-12-31 00:00:00": 0.0,
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T05:09:53.070605+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-06-30 00:00:00": -0.12,
-      "2024-09-30 00:00:00": -0.35,
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.1,
-      "2025-06-30 00:00:00": -0.07,
-      "2025-09-30 00:00:00": -0.22
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": 850.991847826087,
+    "inventory_qoq_change": 57.077615323331734,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -14391512.0,
+    "operating_cash_flow_ttm": -13910330.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -16310317.0,
+    "ebitda_ttm": -16272325.0,
+    "total_debt": 63817.0,
+    "cash": 1060880.0,
+    "total_assets": 2614444.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": -214.28571428571428,
-    "eps_yoy_change": 37.14285714285714,
-    "gross_margin": 0,
-    "margin_change": 0,
-    "operating_margin": 0,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2024-06-30 00:00:00": NaN,
-      "2024-09-30 00:00:00": 36183.0,
-      "2024-12-31 00:00:00": 34858.0,
-      "2025-03-31 00:00:00": 34858.0,
-      "2025-06-30 00:00:00": 34858.0,
-      "2025-09-30 00:00:00": 14720.0
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 14720.0,
+      "2025-12-31": 28644.0,
+      "2026-03-31": 28644.0,
+      "2026-06-30": 89119.0,
+      "2026-09-30": 139986.0
     },
-    "inventory_qoq_change": -57.77,
-    "inventory_to_sales_ratio": 0,
-    "inventory_breakdown_available": false
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -997063.0,
+    "debt_to_assets": 2.4409396414687023,
+    "ticker": "USGO"
   },
-  "fetched_at": "2026-02-09T14:25:52.768383"
+  "fetched_at": "2026-12-16T05:09:53.074219"
 }

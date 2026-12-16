@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "BST",
+  "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+  "metrics": {
+    "market_cap": 1380120832.0,
+    "enterprise_value": null,
+    "forward_pe": null,
+    "trailing_pe": 2.5728157,
+    "ev_ebitda": null,
+    "eps_fy0": null,
+    "revenue_fy0": 0.0,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": 0.0,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
+  },
+  "sources": {
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BST/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BST/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BST/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "0y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BST/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "+1y"
+    }
+  },
+  "status": {
+    "income": "missing",
+    "balance": "ok",
+    "cashflow": "missing",
+    "info": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "ok",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok",
+    "fmp_estimates": "not_configured"
+  },
+  "news": [],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-25",
+      "type": "NPORT-P",
+      "url": "https://finance.yahoo.com/sec-filing/BST/0001410368-26-124244_1616678"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "N-CEN/A",
+      "url": "https://finance.yahoo.com/sec-filing/BST/0001410368-26-102920_1616678"
+    }
+  ],
+  "warnings": [
+    "Fresh statements unavailable; fallback statement dates retained",
+    "FCF yield omitted: quote/statement currency match unverified"
+  ],
+  "sector": "Financial Services",
+  "industry": "Asset Management",
+  "statements": {},
+  "currency": "USD",
+  "financial_currency": null,
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/BST/insider-transactions/",
+  "fmp_configured": false
+}

@@ -1,26 +1,45 @@
 {
   "data": {
-    "ticker": "STC",
-    "fetch_date": "2026-08-14T14:15:07.758694",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T05:02:27.906124+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 13.020569294630802,
+    "revenue_qoq_change": 0.16024678672386106,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": 3.366460192810091,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 102045000.0,
+    "operating_cash_flow_ttm": 192161000.0,
+    "revenue_ttm": 3371779000.0,
+    "net_income_ttm": 120779000.0,
+    "ebitda_ttm": null,
+    "total_debt": 788331000.0,
+    "cash": 205974000.0,
+    "total_assets": 3296841000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": 722181000.0,
-      "2025-09-30 00:00:00": 796916000.0,
-      "2025-12-31 00:00:00": 790555000.0,
-      "2026-03-31 00:00:00": 781307000.0,
-      "2026-06-30 00:00:00": 899238000.0
+      "2025-09-30": 796916000.0,
+      "2025-12-31": 790555000.0,
+      "2026-03-31": 781307000.0,
+      "2026-06-30": 899238000.0,
+      "2026-09-30": 900679000.0
     },
-    "revenue_qoq_change": 15.094066736890877,
-    "revenue_yoy_change": 24.516983969392715,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 1.13,
-      "2025-09-30 00:00:00": 1.55,
-      "2025-12-31 00:00:00": 1.200299,
-      "2026-03-31 00:00:00": 0.55,
-      "2026-06-30 00:00:00": 1.21
-    },
-    "eps_qoq_change": 119.99999999999997,
-    "eps_yoy_change": 7.079646017699122,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 3.0264439039450686,
+    "net_debt": 582357000.0,
+    "debt_to_assets": 23.911708207948156,
+    "ticker": "STC"
   },
-  "fetched_at": "2026-08-14T14:15:07.759381"
+  "fetched_at": "2026-12-16T05:02:27.908796"
 }

@@ -1,38 +1,54 @@
 {
   "data": {
-    "ticker": "UAMY",
-    "fetch_date": "2026-08-10T14:21:58.231573",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 7000005.0,
-      "2025-06-30 00:00:00": 10525123.0,
-      "2025-09-30 00:00:00": 8701951.0,
-      "2025-12-31 00:00:00": 13030629.0,
-      "2026-03-31 00:00:00": 6784069.0
-    },
-    "revenue_qoq_change": -47.93751706076506,
-    "revenue_yoy_change": -3.0847977965730027,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 0.00445,
-      "2025-06-30 00:00:00": 0.001412,
-      "2025-09-30 00:00:00": -0.04,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.08
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T05:08:39.190058+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 16.450173070383876,
+    "revenue_qoq_change": 27.85701677386989,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -1897.7528089887642,
-    "gross_margin": 16.35,
-    "margin_change": -3.99,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 3991111.0,
-      "2025-06-30 00:00:00": 6812527.0,
-      "2025-09-30 00:00:00": 8413161.0,
-      "2025-12-31 00:00:00": 12522009.0,
-      "2026-03-31 00:00:00": 22026820.0
+    "latest_eps": null,
+    "gross_margin": 42.37596779848732,
+    "operating_margin": -59.04556371150282,
+    "net_margin": -94.00616987109112,
+    "inventory_yoy_change": 234.31111088923652,
+    "inventory_qoq_change": 30.17819694370094,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -68285650.0,
+    "operating_cash_flow_ttm": -28191873.0,
+    "revenue_ttm": 37873736.0,
+    "net_income_ttm": -20997161.0,
+    "ebitda_ttm": -24461506.0,
+    "total_debt": 309827.0,
+    "cash": 34762891.0,
+    "total_assets": 190283461.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 8701951.0,
+      "2025-12-31": 13030629.0,
+      "2026-03-31": 6784069.0,
+      "2026-06-30": 7925601.0,
+      "2026-09-30": 10133437.0
     },
-    "inventory_qoq_change": 75.9,
-    "inventory_to_sales_ratio": 3.247,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 8413161.0,
+      "2025-12-31": 12522009.0,
+      "2026-03-31": 22026820.0,
+      "2026-06-30": 21605870.0,
+      "2026-09-30": 28126132.0
+    },
+    "margin_change": 35.016311414069285,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": 2.775576736698516,
+    "fcf_margin": -180.29816229378585,
+    "net_debt": -34453064.0,
+    "debt_to_assets": 0.16282392509141927,
+    "ticker": "UAMY"
   },
-  "fetched_at": "2026-08-10T14:21:58.232816"
+  "fetched_at": "2026-12-16T05:08:39.193582"
 }

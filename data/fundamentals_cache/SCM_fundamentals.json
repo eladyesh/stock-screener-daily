@@ -1,26 +1,46 @@
 {
   "data": {
-    "ticker": "SCM",
-    "fetch_date": "2026-08-14T14:11:42.532665",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 5702158.0,
-      "2025-06-30 00:00:00": 11163254.0,
-      "2025-09-30 00:00:00": 8480631.0,
-      "2025-12-31 00:00:00": 6666208.0,
-      "2026-03-31 00:00:00": 4100035.0
-    },
-    "revenue_qoq_change": -38.49524347275092,
-    "revenue_yoy_change": -28.096783708904592,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 0.18,
-      "2025-06-30 00:00:00": 0.36,
-      "2025-09-30 00:00:00": 0.23,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.06
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:57:39.892461+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -152.08197361729333,
+    "revenue_qoq_change": -124.74730810384023,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -66.66666666666666,
-    "inventory_breakdown_available": false
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 66165151.0,
+    "operating_cash_flow_ttm": 66165151.0,
+    "revenue_ttm": 24197284.0,
+    "net_income_ttm": 16702501.0,
+    "ebitda_ttm": null,
+    "total_debt": 608399957.0,
+    "cash": 2324400.0,
+    "total_assets": 973883225.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 8480631.0,
+      "2025-12-31": 6666208.0,
+      "2026-03-31": 4100035.0,
+      "2026-06-30": 17847921.0,
+      "2026-09-30": -4416880.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 273.4404034766877,
+    "net_debt": 606075557.0,
+    "debt_to_assets": 62.47155114515911,
+    "ticker": "SCM"
   },
-  "fetched_at": "2026-08-14T14:11:42.533324"
+  "fetched_at": "2026-12-16T04:57:39.895092"
 }

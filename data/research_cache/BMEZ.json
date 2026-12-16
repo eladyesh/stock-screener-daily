@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "ticker": "BMEZ",
+  "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+  "metrics": {
+    "market_cap": 970803136.0,
+    "enterprise_value": null,
+    "forward_pe": null,
+    "trailing_pe": 4.823009,
+    "ev_ebitda": null,
+    "eps_fy0": null,
+    "revenue_fy0": 0.0,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": 0.0,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
+  },
+  "sources": {
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BMEZ/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BMEZ/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BMEZ/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "0y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BMEZ/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "+1y"
+    }
+  },
+  "status": {
+    "income": "missing",
+    "balance": "missing",
+    "cashflow": "missing",
+    "info": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "ok",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok",
+    "fmp_estimates": "not_configured"
+  },
+  "news": [],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-11-25",
+      "type": "NPORT-P",
+      "url": "https://finance.yahoo.com/sec-filing/BMEZ/0001410368-26-124226_1785971"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "SC TO-I/A",
+      "url": "https://finance.yahoo.com/sec-filing/BMEZ/0001193125-26-468965_1785971"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "SC TO-I/A",
+      "url": "https://finance.yahoo.com/sec-filing/BMEZ/0001193125-26-467488_1785971"
+    },
+    {
+      "date": "2026-10-16",
+      "type": "SC TO-I",
+      "url": "https://finance.yahoo.com/sec-filing/BMEZ/0001193125-26-424214_1785971"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "SC TO-C",
+      "url": "https://finance.yahoo.com/sec-filing/BMEZ/0001193125-26-410845_1785971"
+    }
+  ],
+  "warnings": [
+    "Fresh statements unavailable; fallback statement dates retained",
+    "FCF yield omitted: quote/statement currency match unverified"
+  ],
+  "sector": "Financial Services",
+  "industry": "Asset Management",
+  "statements": {},
+  "currency": "USD",
+  "financial_currency": null,
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/BMEZ/insider-transactions/",
+  "fmp_configured": false
+}

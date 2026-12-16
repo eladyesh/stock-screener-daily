@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "ticker": "HQH",
+  "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+  "metrics": {
+    "market_cap": 1200446976.0,
+    "enterprise_value": null,
+    "forward_pe": null,
+    "trailing_pe": 4.568233,
+    "ev_ebitda": null,
+    "eps_fy0": null,
+    "revenue_fy0": 0.0,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": 0.0,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
+  },
+  "sources": {
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HQH/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "trailing_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HQH/key-statistics/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": null
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HQH/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "0y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/HQH/analysis/",
+      "retrieved_at": "2026-12-16T05:17:10.419837+00:00",
+      "period": "+1y"
+    }
+  },
+  "status": {
+    "income": "missing",
+    "balance": "ok",
+    "cashflow": "missing",
+    "info": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "ok",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "missing",
+    "insiders": "ok",
+    "filings": "ok",
+    "fmp_estimates": "not_configured"
+  },
+  "news": [],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-12-14",
+      "type": "N-CEN",
+      "url": "https://finance.yahoo.com/sec-filing/HQH/0001410368-26-129759_805267"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "N-CSR",
+      "url": "https://finance.yahoo.com/sec-filing/HQH/0001104659-26-135163_805267"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "NPORT-P",
+      "url": "https://finance.yahoo.com/sec-filing/HQH/0001410368-26-125678_805267"
+    }
+  ],
+  "warnings": [
+    "Fresh statements unavailable; fallback statement dates retained"
+  ],
+  "sector": "Financial Services",
+  "industry": "Asset Management",
+  "statements": {},
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/HQH/insider-transactions/",
+  "fmp_configured": false
+}

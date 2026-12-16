@@ -1,38 +1,53 @@
 {
   "data": {
-    "ticker": "TKC",
-    "fetch_date": "2026-07-16T15:06:01.766203",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": 52079203000.0,
-      "2025-03-31 00:00:00": 62766529000.0,
-      "2025-06-30 00:00:00": 53021919000.0,
-      "2025-09-30 00:00:00": 59535477000.0,
-      "2026-03-31 00:00:00": 68376960000.0
-    },
-    "revenue_qoq_change": 14.850780485054315,
-    "revenue_yoy_change": 31.294175143194874,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 4.625,
-      "2025-06-30 00:00:00": 4.825,
-      "2025-09-30 00:00:00": 6.2,
-      "2026-03-31 00:00:00": 5.325
-    },
-    "eps_qoq_change": -14.11290322580645,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T05:05:42.099490+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 5.8053778624523655,
+    "revenue_qoq_change": 14.497100745876423,
     "eps_yoy_change": null,
-    "gross_margin": 26.79,
-    "margin_change": -2.46,
-    "operating_margin": 15.79,
-    "quarterly_inventory": {
-      "2024-12-31 00:00:00": 883014000.0,
-      "2025-03-31 00:00:00": 841886000.0,
-      "2025-06-30 00:00:00": 731243000.0,
-      "2025-09-30 00:00:00": 818855000.0,
-      "2026-03-31 00:00:00": 828297000.0
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 27.729237062724565,
+    "operating_margin": 17.62416825604654,
+    "net_margin": 8.436074372021364,
+    "inventory_yoy_change": 104.1200212491833,
+    "inventory_qoq_change": 85.84973214107015,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 226239140000.0,
+    "cash": 116293431000.0,
+    "total_assets": 715138906000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": 68335937000.0,
+      "2025-09-30": 75477981000.0,
+      "2026-03-31": 66339580000.0,
+      "2026-06-30": 69748284000.0,
+      "2026-09-30": 79859763000.0
     },
-    "inventory_qoq_change": 1.15,
-    "inventory_to_sales_ratio": 0.012,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": 731243000.0,
+      "2025-09-30": 818855000.0,
+      "2025-12-31": null,
+      "2026-03-31": 828297000.0,
+      "2026-06-30": 899354000.0,
+      "2026-09-30": 1671447000.0
+    },
+    "margin_change": 1.6274751899880258,
+    "operating_margin_yoy_change": -0.7224671686609625,
+    "inventory_to_sales_ratio": 0.020929776613536906,
+    "net_debt": 109945709000.0,
+    "debt_to_assets": 31.635691765873524,
+    "ticker": "TKC"
   },
-  "fetched_at": "2026-07-16T15:06:01.767749"
+  "fetched_at": "2026-12-16T05:05:42.103139"
 }

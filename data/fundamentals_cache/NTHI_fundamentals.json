@@ -1,31 +1,46 @@
 {
   "data": {
-    "ticker": "NTHI",
-    "fetch_date": "2026-09-23T13:26:05.163994",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:43:31.675342+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -1.78,
-      "2025-06-30 00:00:00": -0.3,
-      "2025-09-30 00:00:00": -0.45,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.38,
-      "2026-06-30 00:00:00": -0.58
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -20937985.0,
+    "operating_cash_flow_ttm": -20437985.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -43024289.0,
+    "ebitda_ttm": -41636385.0,
+    "total_debt": 310214.0,
+    "cash": 6166342.0,
+    "total_assets": 9304284.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": -52.63157894736841,
-    "eps_yoy_change": -93.33333333333333,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": -5856128.0,
+    "debt_to_assets": 3.334098572227589,
+    "ticker": "NTHI"
   },
-  "fetched_at": "2026-09-23T13:26:05.164974"
+  "fetched_at": "2026-12-16T04:43:31.678822"
 }

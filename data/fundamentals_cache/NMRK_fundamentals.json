@@ -1,27 +1,47 @@
 {
   "data": {
-    "ticker": "NMRK",
-    "fetch_date": "2026-08-14T14:01:01.524632",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:42:29.766485+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 12.708753155907626,
+    "revenue_qoq_change": 9.542344321767104,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": 8.752613813264556,
+    "net_margin": 5.028077620620739,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 386198000.0,
+    "operating_cash_flow_ttm": 443095000.0,
+    "revenue_ttm": 3714091000.0,
+    "net_income_ttm": 151027000.0,
+    "ebitda_ttm": 460318000.0,
+    "total_debt": 2708266000.0,
+    "cash": 274633000.0,
+    "total_assets": 5760203000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": 759112000.0,
-      "2025-09-30 00:00:00": 863460000.0,
-      "2025-12-31 00:00:00": 1005958000.0,
-      "2026-03-31 00:00:00": 846519000.0,
-      "2026-06-30 00:00:00": 888419000.0
+      "2025-06-30": null,
+      "2025-09-30": 863460000.0,
+      "2025-12-31": 1005958000.0,
+      "2026-03-31": 846519000.0,
+      "2026-06-30": 888419000.0,
+      "2026-09-30": 973195000.0
     },
-    "revenue_qoq_change": 4.9496821689767145,
-    "revenue_yoy_change": 17.03398181032575,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.11,
-      "2025-09-30 00:00:00": 0.25,
-      "2025-12-31 00:00:00": 0.37,
-      "2026-03-31 00:00:00": 0.08,
-      "2026-06-30 00:00:00": 0.11
-    },
-    "eps_qoq_change": 37.5,
-    "eps_yoy_change": 0.0,
-    "operating_margin": 4.55,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": -1.1099160086148583,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 10.398183566315419,
+    "net_debt": 2433633000.0,
+    "net_debt_to_ebitda": 5.286851698173871,
+    "debt_to_assets": 47.016849926990425,
+    "ticker": "NMRK"
   },
-  "fetched_at": "2026-08-14T14:01:01.525639"
+  "fetched_at": "2026-12-16T04:42:29.769972"
 }

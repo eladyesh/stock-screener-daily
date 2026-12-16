@@ -1,40 +1,51 @@
 {
   "data": {
-    "ticker": "SIGA",
-    "fetch_date": "2026-02-09T14:18:03.768175",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:59:12.710338+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": -49.73416030534351,
+    "revenue_qoq_change": -96.78806674355187,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 56.28889150433003,
+    "operating_margin": -495.0813423287634,
+    "net_margin": -219.67660492116346,
+    "inventory_yoy_change": -13.356520710273646,
+    "inventory_qoq_change": 1.1755181265228343,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -11573085.0,
+    "operating_cash_flow_ttm": -11532546.0,
+    "revenue_ttm": 52355882.0,
+    "net_income_ttm": 686200.0,
+    "ebitda_ttm": -6831890.0,
+    "total_debt": 274605.0,
+    "cash": 116380386.0,
+    "total_assets": 172648103.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-06-30 00:00:00": NaN,
-      "2024-09-30 00:00:00": 10009781.0,
-      "2024-12-31 00:00:00": 81468823.0,
-      "2025-03-31 00:00:00": 7040815.0,
-      "2025-06-30 00:00:00": 81120004.0,
-      "2025-09-30 00:00:00": 2620000.0
+      "2025-09-30": 2620000.0,
+      "2025-12-31": 3794084.0,
+      "2026-03-31": 6242580.0,
+      "2026-06-30": 41002253.0,
+      "2026-09-30": 1316965.0
     },
-    "revenue_qoq_change": -96.77021712178416,
-    "revenue_yoy_change": -73.82560117948634,
-    "quarterly_eps": {
-      "2024-06-30 00:00:00": 0.03,
-      "2024-09-30 00:00:00": 0.02,
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.01,
-      "2025-06-30 00:00:00": 0.49,
-      "2025-09-30 00:00:00": -0.09
-    },
-    "eps_qoq_change": -118.36734693877551,
-    "eps_yoy_change": -550.0,
-    "gross_margin": 61.75,
-    "margin_change": -6.75,
-    "operating_margin": -390.17,
+    "quarterly_eps": {},
     "quarterly_inventory": {
-      "2024-09-30 00:00:00": 62024473.0,
-      "2024-12-31 00:00:00": 49563880.0,
-      "2025-03-31 00:00:00": 59060679.0,
-      "2025-06-30 00:00:00": 35617037.0,
-      "2025-09-30 00:00:00": 48006005.0
+      "2025-09-30": 48006005.0,
+      "2025-12-31": 49054873.0,
+      "2026-03-31": 56494950.0,
+      "2026-06-30": 41110808.0,
+      "2026-09-30": 41594073.0
     },
-    "inventory_qoq_change": 34.78,
-    "inventory_to_sales_ratio": 18.323,
-    "inventory_breakdown_available": false
+    "margin_change": -0.8813035091000856,
+    "operating_margin_yoy_change": -104.90657133639701,
+    "inventory_to_sales_ratio": 31.583278978560553,
+    "fcf_margin": -22.104651011322854,
+    "net_debt": -116105781.0,
+    "debt_to_assets": 0.15905474501506686,
+    "ticker": "SIGA"
   },
-  "fetched_at": "2026-02-09T14:18:03.769925"
+  "fetched_at": "2026-12-16T04:59:12.713843"
 }

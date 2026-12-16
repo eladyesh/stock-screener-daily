@@ -1,29 +1,44 @@
 {
   "data": {
-    "ticker": "NNVC",
-    "fetch_date": "2026-09-23T13:25:33.303319",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.0,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:42:39.614302+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": -0.14,
-      "2025-03-31 00:00:00": -0.14,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": -0.1,
-      "2025-12-31 00:00:00": -0.11,
-      "2026-03-31 00:00:00": -0.09
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -9743541.0,
+    "operating_cash_flow_ttm": -9743541.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -12176387.0,
+    "ebitda_ttm": -11681283.0,
+    "total_debt": null,
+    "cash": 2575227.0,
+    "total_assets": 9562717.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": 18.181818181818183,
-    "eps_yoy_change": 35.71428571428572,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "ticker": "NNVC"
   },
-  "fetched_at": "2026-09-23T13:25:33.304300"
+  "fetched_at": "2026-12-16T04:42:39.617798"
 }

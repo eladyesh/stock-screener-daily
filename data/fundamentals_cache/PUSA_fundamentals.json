@@ -1,42 +1,47 @@
 {
   "data": {
-    "ticker": "PUSA",
-    "fetch_date": "2026-06-09T16:07:20.022682",
-    "quarterly_revenue": {
-      "2024-09-30 00:00:00": NaN,
-      "2025-03-31 00:00:00": 1328371.0,
-      "2025-06-30 00:00:00": 602232.0,
-      "2025-09-30 00:00:00": 336878.0,
-      "2025-12-31 00:00:00": 696896.0,
-      "2026-03-31 00:00:00": 1469378.0
-    },
-    "revenue_qoq_change": 110.84609468270732,
-    "revenue_yoy_change": 10.615031493460787,
-    "quarterly_eps": {
-      "2024-09-30 00:00:00": -0.014814,
-      "2025-03-31 00:00:00": 0.02,
-      "2025-06-30 00:00:00": -0.021,
-      "2025-09-30 00:00:00": -0.18,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.03
-    },
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:52:06.815810+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 32.08669013708227,
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
     "eps_qoq_change": null,
-    "eps_yoy_change": -250.0,
-    "gross_margin": 66.44,
-    "margin_change": 37.69,
-    "operating_margin": -99.29,
-    "quarterly_inventory": {
-      "2024-09-30 00:00:00": NaN,
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 59139.0,
-      "2025-06-30 00:00:00": 37805.0,
-      "2025-09-30 00:00:00": 36014.0,
-      "2025-12-31 00:00:00": 34415.0,
-      "2026-03-31 00:00:00": 32966.0
+    "latest_eps": null,
+    "gross_margin": 7.552402291385281,
+    "operating_margin": -253.5221396450555,
+    "net_margin": -76.92186681828703,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": null,
+    "operating_cash_flow_ttm": null,
+    "revenue_ttm": null,
+    "net_income_ttm": null,
+    "ebitda_ttm": null,
+    "total_debt": 743674.0,
+    "cash": 42759106.0,
+    "total_assets": 48210653.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": 226714.0,
+      "2025-09-30": 336878.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 1204283.0,
+      "2026-09-30": 444971.0
     },
-    "inventory_qoq_change": -4.21,
-    "inventory_to_sales_ratio": 0.022,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2026-03-31": 691414.0,
+      "2026-09-30": 32763.0
+    },
+    "margin_change": null,
+    "operating_margin_yoy_change": 599.694751929936,
+    "inventory_to_sales_ratio": 0.07362951742922573,
+    "net_debt": -42015432.0,
+    "debt_to_assets": 1.5425511867677877,
+    "ticker": "PUSA"
   },
-  "fetched_at": "2026-06-09T16:07:20.024214"
+  "fetched_at": "2026-12-16T04:52:06.818014"
 }

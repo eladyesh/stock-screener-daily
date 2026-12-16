@@ -1,27 +1,46 @@
 {
   "data": {
-    "ticker": "RNA",
-    "fetch_date": "2026-02-09T14:15:20.701580",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:55:23.695218+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 24.167274495502067,
+    "revenue_qoq_change": 410.0199733688416,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": -43.26741074342406,
+    "net_margin": -27.844135500293714,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -83117000.0,
+    "operating_cash_flow_ttm": -79689000.0,
+    "revenue_ttm": 38819000.0,
+    "net_income_ttm": -89154000.0,
+    "ebitda_ttm": -93594000.0,
+    "total_debt": 679000.0,
+    "cash": 232074000.0,
+    "total_assets": 263985000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-09-30 00:00:00": 2336000.0,
-      "2024-12-31 00:00:00": 2973000.0,
-      "2025-03-31 00:00:00": 1573000.0,
-      "2025-06-30 00:00:00": 3847000.0,
-      "2025-09-30 00:00:00": 12475000.0
+      "2025-06-30": null,
+      "2025-09-30": 12339000.0,
+      "2025-12-31": 859000.0,
+      "2026-03-31": 19635000.0,
+      "2026-06-30": 3004000.0,
+      "2026-09-30": 15321000.0
     },
-    "revenue_qoq_change": 224.27865869508707,
-    "revenue_yoy_change": 434.0325342465753,
-    "quarterly_eps": {
-      "2024-09-30 00:00:00": -0.65,
-      "2024-12-31 00:00:00": -0.8,
-      "2025-03-31 00:00:00": -0.9,
-      "2025-06-30 00:00:00": -1.21,
-      "2025-09-30 00:00:00": -1.27
-    },
-    "eps_qoq_change": -4.958677685950417,
-    "eps_yoy_change": -95.38461538461537,
-    "operating_margin": -1513.47,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": -41.5411768508882,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -214.11422241685773,
+    "net_debt": -231395000.0,
+    "debt_to_assets": 0.25721158399151467,
+    "ticker": "RNA"
   },
-  "fetched_at": "2026-02-09T14:15:20.702603"
+  "fetched_at": "2026-12-16T04:55:23.698809"
 }

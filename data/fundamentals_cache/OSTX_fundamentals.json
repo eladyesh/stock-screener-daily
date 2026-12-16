@@ -1,31 +1,46 @@
 {
   "data": {
-    "ticker": "OSTX",
-    "fetch_date": "2026-09-23T13:28:35.374150",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 0.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:46:56.741945+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.18,
-      "2025-06-30 00:00:00": -0.19,
-      "2025-09-30 00:00:00": -0.21,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.27,
-      "2026-06-30 00:00:00": -0.2
+    "revenue_qoq_change": null,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": null,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -18479713.0,
+    "operating_cash_flow_ttm": -18479713.0,
+    "revenue_ttm": 0.0,
+    "net_income_ttm": -43769212.0,
+    "ebitda_ttm": -40927918.0,
+    "total_debt": 1951317.0,
+    "cash": 431816.0,
+    "total_assets": 8107707.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 0.0,
+      "2026-09-30": 0.0
     },
-    "eps_qoq_change": 25.925925925925924,
-    "eps_yoy_change": -5.263157894736847,
-    "operating_margin": 0,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "net_debt": 1519501.0,
+    "debt_to_assets": 24.06743361594098,
+    "ticker": "OSTX"
   },
-  "fetched_at": "2026-09-23T13:28:35.375134"
+  "fetched_at": "2026-12-16T04:46:56.745309"
 }

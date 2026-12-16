@@ -1,33 +1,46 @@
 {
   "data": {
-    "ticker": "OKLO",
-    "fetch_date": "2026-09-08T17:10:28.460634",
-    "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.0,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 1210000.0
-    },
-    "revenue_qoq_change": null,
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-16T04:45:32.923821+00:00",
+    "report_period": "2026-09-30",
     "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": -0.07,
-      "2025-06-30 00:00:00": -0.18,
-      "2025-09-30 00:00:00": -0.2,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -0.19,
-      "2026-06-30 00:00:00": -0.28
+    "revenue_qoq_change": 53.80165289256198,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 41.483073616335304,
+    "operating_margin": -4430.252552391187,
+    "net_margin": -2243.202579258463,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": -452570000.0,
+    "operating_cash_flow_ttm": -144370000.0,
+    "revenue_ttm": 3071000.0,
+    "net_income_ttm": -164793000.0,
+    "ebitda_ttm": -276112000.0,
+    "total_debt": 4217000.0,
+    "cash": 2501829000.0,
+    "total_assets": 3768375000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-06-30": null,
+      "2025-09-30": 0.0,
+      "2025-12-31": 0.0,
+      "2026-03-31": 0.0,
+      "2026-06-30": 1210000.0,
+      "2026-09-30": 1861000.0
     },
-    "eps_qoq_change": -47.36842105263159,
-    "eps_yoy_change": -55.55555555555558,
-    "gross_margin": 40.41,
-    "margin_change": 40.41,
-    "operating_margin": -6048.76,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": 1.0698504758394378,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": -14736.89352002605,
+    "net_debt": -2497612000.0,
+    "debt_to_assets": 0.11190499883902212,
+    "ticker": "OKLO"
   },
-  "fetched_at": "2026-09-08T17:10:28.462273"
+  "fetched_at": "2026-12-16T04:45:32.927060"
 }

@@ -1,7 +1,7 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-15T05:11:26.773346+00:00",
+  "fetched_at": "2026-12-16T03:44:58.754426+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
@@ -9,14 +9,14 @@
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7718
+      "rows": 7733
     }
   },
   "complete": true,
   "included": 5530,
-  "excluded": 7779,
+  "excluded": 7794,
   "reason_counts": {
-    "exchange_traded_fund": 5877,
+    "exchange_traded_fund": 5892,
     "common_equity": 5491,
     "unit": 308,
     "warrant": 443,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 39,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 64,
+    "calls": 0,
+    "cache_hits": 87,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -9183,7 +9183,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -22199,15 +22199,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "IBTG",
-      "symbol": "IBTG",
-      "name": "iShares iBonds Dec 2026 Term Treasury ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "IBTH",
       "symbol": "IBTH",
       "name": "iShares iBonds Dec 2027 Term Treasury ETF",
@@ -25337,33 +25328,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "KRAQ",
-      "symbol": "KRAQ",
-      "name": "KRAKacquisition Corp - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "KRAQU",
-      "symbol": "KRAQU",
-      "name": "KRAKacquisition Corp - Unit",
-      "included": false,
-      "reason": "unit",
-      "directory_reason": "unit"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "KRAQW",
-      "symbol": "KRAQW",
-      "name": "KRAKacquisition Corp - Warrants",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -28905,7 +28869,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -31577,6 +31541,33 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "NTAQ",
+      "symbol": "NTAQ",
+      "name": "KRAKacquisition Corp - Class A Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "NTAQU",
+      "symbol": "NTAQU",
+      "name": "KRAKacquisition Corp - Unit",
+      "included": false,
+      "reason": "unit",
+      "directory_reason": "unit"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "NTAQW",
+      "symbol": "NTAQW",
+      "name": "KRAKacquisition Corp - Warrants",
+      "included": false,
+      "reason": "warrant",
+      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -48024,7 +48015,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -48608,6 +48599,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "WNTN",
+      "symbol": "WNTN",
+      "name": "Winton Managed Futures ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "nasdaqlisted",
@@ -60066,7 +60066,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -62052,7 +62052,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65877,7 +65877,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -66899,6 +66899,15 @@
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "DI",
+      "symbol": "DI",
+      "name": "Corgi Bloomberg 500 Dividend ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -70730,6 +70739,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "EQW",
+      "symbol": "EQW",
+      "name": "Corgi Bloomberg 500 Equal Weight ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "EQWL",
       "symbol": "EQWL",
       "name": "Invesco S&P 100 Equal Weight ETF",
@@ -73493,9 +73511,36 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "FIV",
+      "symbol": "FIV",
+      "name": "Corgi Bloomberg 500 ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "FIVA",
       "symbol": "FIVA",
       "name": "Fidelity International Value Factor ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "FIVG",
+      "symbol": "FIVG",
+      "name": "Corgi Bloomberg 500 Growth ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "FIVV",
+      "symbol": "FIVV",
+      "name": "Corgi Bloomberg 500 Value ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -74541,7 +74586,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75933,7 +75978,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79575,7 +79620,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -80085,7 +80130,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -81245,15 +81290,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "IBDR",
-      "symbol": "IBDR",
-      "name": "iShares iBonds Dec 2026 Term Corporate ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "IBDS",
       "symbol": "IBDS",
       "name": "iShares iBonds Dec 2027 Term Corporate ETF",
@@ -81329,15 +81365,6 @@
       "directory_symbol": "IBFR",
       "symbol": "IBFR",
       "name": "Innovator International Developed Managed 10 Buffer ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "IBHF",
-      "symbol": "IBHF",
-      "name": "iShares iBonds 2026 Term High Yield and Income ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -83642,6 +83669,15 @@
       "included": false,
       "reason": "debt",
       "directory_reason": "debt"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "ISEM",
+      "symbol": "ISEM",
+      "name": "IncomeQ Semiconductor Premium Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -86202,7 +86238,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -86384,6 +86420,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "KEI",
+      "symbol": "KEI",
+      "name": "Kayne Energy Equity ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "KEMQ",
       "symbol": "KEMQ",
       "name": "KraneShares Public-Private Emerging Markets Internet and Technology ETF",
@@ -86549,6 +86594,15 @@
       "directory_symbol": "KGLD",
       "symbol": "KGLD",
       "name": "Kurv Gold Enhanced Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "KGRD",
+      "symbol": "KGRD",
+      "name": "Kayne Power Equity ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -88107,7 +88161,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -88634,6 +88688,15 @@
       "directory_symbol": "LNOK",
       "symbol": "LNOK",
       "name": "Defiance Daily Target 2X Long NOK ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "LO",
+      "symbol": "LO",
+      "name": "Corgi Bloomberg U.S. Low Volatility ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -89924,6 +89987,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "MCA",
+      "symbol": "MCA",
+      "name": "Corgi Bloomberg U.S. Mid Cap ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -91694,6 +91766,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "MOME",
+      "symbol": "MOME",
+      "name": "Corgi Bloomberg U.S. Momentum ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "MOO",
       "symbol": "MOO",
       "name": "VanEck Agribusiness ETF",
@@ -92813,6 +92894,15 @@
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "MUL",
+      "symbol": "MUL",
+      "name": "Corgi Bloomberg U.S. Multifactor ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -94956,7 +95046,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95790,7 +95880,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -96836,6 +96926,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "OOOO",
+      "symbol": "OOOO",
+      "name": "Corgi Bloomberg 3000 ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "OOSP",
       "symbol": "OOSP",
       "name": "Obra Opportunistic Structured Products ETF",
@@ -97350,7 +97449,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97509,7 +97608,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97632,7 +97731,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -101301,7 +101400,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -102209,6 +102308,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "QU",
+      "symbol": "QU",
+      "name": "Corgi Bloomberg U.S. Quality ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -105183,7 +105291,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -106709,6 +106817,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SGIV",
+      "symbol": "SGIV",
+      "name": "Significance Capital Enhanced Alpha ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -108525,7 +108642,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -111501,7 +111618,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112377,7 +112494,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -112859,6 +112976,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "TOOO",
+      "symbol": "TOOO",
+      "name": "Corgi Bloomberg 2000 ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -116364,7 +116490,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-15T05:10:57.630552+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -119030,6 +119156,15 @@
       "directory_symbol": "WULX",
       "symbol": "WULX",
       "name": "Tradr 2X Long WULF Daily ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "WUN",
+      "symbol": "WUN",
+      "name": "Corgi Bloomberg U.S. 100 ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
