@@ -1,19 +1,15 @@
 {
   "schema_version": 1,
   "ticker": "BTSG",
-  "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+  "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
   "metrics": {
     "revenue_yoy_change": 26.367727960658716,
     "revenue_qoq_change": 8.78083415523323,
-    "eps_yoy_change": 66.66666666666666,
-    "eps_qoq_change": 18.421052631578938,
-    "latest_eps": 0.45,
     "gross_margin": 12.30762402468033,
     "operating_margin": 3.8089505591191943,
     "net_margin": 2.3767490720904654,
     "inventory_yoy_change": 5.068093461306811,
     "inventory_qoq_change": 16.796432751487366,
-    "shares_yoy_change": 1.0294427980291898,
     "free_cash_flow_ttm": 492409000.0,
     "operating_cash_flow_ttm": 602740000.0,
     "revenue_ttm": 15250726000.0,
@@ -29,282 +25,265 @@
     "net_debt": 1661141000.0,
     "net_debt_to_ebitda": 2.447007126800482,
     "debt_to_assets": 37.96273940932442,
-    "market_cap": 13288192000.0,
-    "enterprise_value": 15304885248.0,
-    "forward_pe": 27.643358,
-    "trailing_pe": 47.361702,
-    "ev_ebitda": 22.057,
-    "fcf_yield": 3.70561322413162,
-    "eps_fy0": 1.92592,
-    "revenue_fy0": 16009885400.0,
-    "analysts_fy0": 15.0,
-    "eps_fy1": 2.41577,
-    "revenue_fy1": 18381105700.0,
+    "market_cap": 13564780544.0,
+    "enterprise_value": 15282112512.0,
+    "forward_pe": 28.06158,
+    "trailing_pe": 47.67133,
+    "ev_ebitda": 22.024,
+    "fcf_yield": 3.6300550414566293,
+    "eps_fy0": 1.92243,
+    "revenue_fy0": 16053979810.0,
+    "analysts_fy0": 16.0,
+    "eps_fy1": 2.4293,
+    "revenue_fy1": 18420808810.0,
     "analysts_fy1": 17.0,
-    "forward_eps_growth": 25.434597491069198,
-    "forward_revenue_growth": 14.810976098554708,
-    "eps_revision_30d": 6.037142869683931,
-    "eps_revision_90d": 6.037142869683931,
-    "eps_surprise_pct": 14.674028456147802
+    "forward_eps_growth": 26.366109559255733,
+    "forward_revenue_growth": 14.742942423072591,
+    "eps_revision_30d": 0.0,
+    "eps_revision_90d": 6.631024962361121,
+    "eps_surprise_pct": 14.674028456147802,
+    "days_to_earnings": 72.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/financials/",
-      "retrieved_at": "2026-11-06T16:59:07.058331+00:00",
+      "retrieved_at": "2026-12-16T20:30:40.999611+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/key-statistics/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/BTSG/analysis/",
-      "retrieved_at": "2026-11-06T16:58:50.536368+00:00",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
       "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BTSG/calendar/",
+      "retrieved_at": "2026-12-16T20:30:00.704444+00:00",
+      "period": null
     }
   },
   "status": {
@@ -324,54 +303,52 @@
   },
   "news": [
     {
-      "title": "What iShares Russell 2000 Index Fund (IWM) Bought: Glaukos Leads on Wednesday",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-index-fund-110419918.html",
-      "published_at": "2026-11-06T11:04:19+00:00",
+      "title": "Will IRA Drug Pricing Pressures Continue to Challenge BTSG's Pharmacy?",
+      "url": "https://finance.yahoo.com/healthcare/articles/ira-drug-pricing-pressures-continue-130000516.html",
+      "published_at": "2026-12-16T13:00:00+00:00",
       "categories": []
     },
     {
-      "title": "BTSG Jumps 11.3% in One Week as Strong Growth Tests Its Valuation",
-      "url": "https://finance.yahoo.com/healthcare/articles/btsg-jumps-11-3-one-163300079.html",
-      "published_at": "2026-11-05T16:33:00+00:00",
+      "title": "Fight the AI Selloff: Buy the Best \"Strong Buy\" Momentum Stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fight-ai-selloff-buy-best-211400498.html",
+      "published_at": "2026-12-15T21:14:00+00:00",
       "categories": []
     },
     {
-      "title": "iShares Russell 2000 (IWM) Buys $2.4 Million More Jackson Financial on Tuesday",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-buys-110400445.html",
-      "published_at": "2026-11-05T11:04:00+00:00",
+      "title": "BLCO vs. BTSG: Which Stock Should Value Investors Buy Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blco-vs-btsg-stock-value-154004984.html",
+      "published_at": "2026-12-15T15:40:04+00:00",
       "categories": []
     },
     {
-      "title": "3 US Healthcare Stocks With Medicare And Medicaid Exposure Investors Should Watch",
-      "url": "https://finance.yahoo.com/healthcare/articles/3-us-healthcare-stocks-medicare-001747623.html",
-      "published_at": "2026-11-05T00:17:47+00:00",
+      "title": "Best healthcare services stocks to watch in 2027, according to Mizuho",
+      "url": "https://finance.yahoo.com/healthcare/articles/best-healthcare-services-stocks-watch-143544846.html",
+      "published_at": "2026-12-15T14:35:44+00:00",
       "categories": []
     },
     {
-      "title": "Here's Why You Should Retain BTSG Stock in Your Portfolio for Now",
-      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-retain-btsg-stock-160500722.html",
-      "published_at": "2026-11-04T16:05:00+00:00",
+      "title": "CAH's GLP-1 Sales Boost Pharma Growth: Can It Offset IRA Headwinds?",
+      "url": "https://finance.yahoo.com/healthcare/articles/cahs-glp-1-sales-boost-135500354.html",
+      "published_at": "2026-12-15T13:55:00+00:00",
       "categories": []
     },
     {
-      "title": "iShares Russell 2000 (IWM) Buys $1.9 Million More Jackson Financial on Nov. 2",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-buys-110459276.html",
-      "published_at": "2026-11-04T11:04:59+00:00",
+      "title": "Billionaire Henry Kravis\u2019 KKR Reported a $5 Billion 13F Portfolio, Down 11.8%, With BrightSpring Health and Henry Schein on Top",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/billionaire-henry-kravis-kkr-reported-153154955.html",
+      "published_at": "2026-12-14T15:31:54+00:00",
       "categories": []
     },
     {
-      "title": "BTSG Q3 deep dive: broad-based growth and operational execution drive outperformance",
-      "url": "https://finance.yahoo.com/healthcare/articles/btsg-q3-deep-dive-broad-192536641.html",
-      "published_at": "2026-11-02T19:25:36+00:00",
+      "title": "BTSG's Home & Community Pharmacy Sales Fall 6%: Can Growth Return?",
+      "url": "https://finance.yahoo.com/healthcare/articles/btsgs-home-community-pharmacy-sales-132600165.html",
+      "published_at": "2026-12-11T13:26:00+00:00",
       "categories": []
     },
     {
-      "title": "BrightSpring Q3 Earnings Beat on Specialty Growth, '26 View Raised",
-      "url": "https://finance.yahoo.com/healthcare/articles/brightspring-q3-earnings-beat-specialty-170800163.html",
-      "published_at": "2026-11-02T17:08:00+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
+      "title": "Can BTSG's Home and Community Pharmacy Business Rebound in 2027?",
+      "url": "https://finance.yahoo.com/healthcare/articles/btsgs-home-community-pharmacy-business-163900680.html",
+      "published_at": "2026-12-10T16:39:00+00:00",
+      "categories": []
     }
   ],
   "insider_purchases": [],
@@ -388,19 +365,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-06T16:59:07.058331+00:00",
+    "fetch_date": "2026-12-16T20:30:40.999611+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 26.367727960658716,
     "revenue_qoq_change": 8.78083415523323,
-    "eps_yoy_change": 66.66666666666666,
-    "eps_qoq_change": 18.421052631578938,
-    "latest_eps": 0.45,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 12.30762402468033,
     "operating_margin": 3.8089505591191943,
     "net_margin": 2.3767490720904654,
     "inventory_yoy_change": 5.068093461306811,
     "inventory_qoq_change": 16.796432751487366,
-    "shares_yoy_change": 1.0294427980291898,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 492409000.0,
     "operating_cash_flow_ttm": 602740000.0,
     "revenue_ttm": 15250726000.0,
@@ -419,15 +396,7 @@
       "2026-06-30": 3873140000.0,
       "2026-09-30": 4213234000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 0.27,
-      "2025-12-31": 0.35,
-      "2026-03-31": 0.67,
-      "2026-06-30": 0.38,
-      "2026-09-30": 0.45
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -447,17 +416,19 @@
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-02-26"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/BTSG/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 1,
+      "prior_observations": 2,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 1,
+      "prior_observations": 2,
       "required": 20
     }
   }
