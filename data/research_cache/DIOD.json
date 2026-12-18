@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
   "ticker": "DIOD",
-  "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+  "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
   "metrics": {
     "revenue_yoy_change": 35.805135527959806,
     "revenue_qoq_change": 19.540366620354675,
-    "eps_yoy_change": 206.4516129032258,
-    "eps_qoq_change": -5.000000000000004,
-    "latest_eps": 0.95,
     "gross_margin": 36.13775777478609,
     "operating_margin": 11.871863188549476,
     "net_margin": 8.207485349811392,
     "inventory_yoy_change": 13.616769162815977,
     "inventory_qoq_change": 6.038865161079343,
-    "shares_yoy_change": -0.4091564915907564,
     "free_cash_flow_ttm": 123620000.0,
     "operating_cash_flow_ttm": 268064000.0,
     "revenue_ttm": 1775161000.0,
     "net_income_ttm": 115524000.0,
-    "ebitda_ttm": 302592000.0,
+    "ebitda_ttm": 293080000.0,
     "total_debt": 470726000.0,
     "cash": 574850000.0,
     "total_assets": 3090892000.0,
@@ -27,284 +23,267 @@
     "inventory_to_sales_ratio": 1.004596432132215,
     "fcf_margin": 6.963875389330883,
     "net_debt": -104124000.0,
-    "net_debt_to_ebitda": -0.3441069162436548,
+    "net_debt_to_ebitda": -0.355275010236113,
     "debt_to_assets": 15.229454798161827,
-    "market_cap": 3866040320.0,
-    "enterprise_value": 3791985408.0,
-    "forward_pe": 13.220472,
-    "trailing_pe": 33.579998,
-    "ev_ebitda": 13.969,
-    "fcf_yield": 3.1975869304953344,
-    "eps_fy0": 3.655,
-    "revenue_fy0": 1933673510.0,
-    "analysts_fy0": 4.0,
-    "eps_fy1": 6.35,
-    "revenue_fy1": 2346607440.0,
-    "analysts_fy1": 4.0,
-    "forward_eps_growth": 73.73461012311901,
-    "forward_revenue_growth": 21.35489408447242,
-    "eps_revision_30d": 8.919382504288166,
-    "eps_revision_90d": 8.547008547008538,
-    "eps_surprise_pct": 12.11401425178147
+    "market_cap": 3920172032.0,
+    "enterprise_value": 3923145216.0,
+    "forward_pe": 13.050654,
+    "trailing_pe": 34.312,
+    "ev_ebitda": 14.453,
+    "fcf_yield": 3.1534330379101077,
+    "eps_fy0": 3.66266,
+    "revenue_fy0": 1944010250.0,
+    "analysts_fy0": 6.0,
+    "eps_fy1": 6.57285,
+    "revenue_fy1": 2370266710.0,
+    "analysts_fy1": 6.0,
+    "forward_eps_growth": 79.4556415282882,
+    "forward_revenue_growth": 21.92665702251313,
+    "eps_revision_30d": 3.5094488188976314,
+    "eps_revision_90d": 12.356410256410255,
+    "eps_surprise_pct": 12.11401425178147,
+    "days_to_earnings": 53.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/financials/",
-      "retrieved_at": "2026-11-18T18:51:44.592565+00:00",
+      "retrieved_at": "2026-12-18T16:37:08.833480+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/key-statistics/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/DIOD/analysis/",
-      "retrieved_at": "2026-11-18T18:51:07.413365+00:00",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
       "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/DIOD/calendar/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": null
     }
   },
   "status": {
@@ -324,58 +303,43 @@
   },
   "news": [
     {
-      "title": "Diodes Insider Sold Shares Worth $525,780, According to a Recent SEC Filing",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/diodes-insider-sold-shares-worth-160711559.html",
-      "published_at": "2026-11-17T16:07:11+00:00",
+      "title": "ASE Technology Poised for Healthy Growth: Should You Buy the Stock?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ase-technology-poised-healthy-growth-145900967.html",
+      "published_at": "2026-12-16T14:59:00+00:00",
       "categories": []
     },
     {
-      "title": "Diodes (DIOD) Launches New EV And Industrial Power Chips",
-      "url": "https://finance.yahoo.com/technology/articles/diodes-diod-launches-ev-industrial-121956431.html",
-      "published_at": "2026-11-13T12:19:56+00:00",
+      "title": "New Strong Buy Stocks for December 15th",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-15th-095900256.html",
+      "published_at": "2026-12-15T09:59:00+00:00",
       "categories": []
     },
     {
-      "title": "Diodes (DIOD) Stock Looks Fully Priced Following Record Q3 Revenue",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/diodes-diod-stock-looks-fully-111057848.html",
-      "published_at": "2026-11-13T11:10:57+00:00",
+      "title": "There\u2019s No Derailing the AI Revolution - Here\u2019s Why",
+      "url": "https://finance.yahoo.com/technology/ai/articles/no-derailing-ai-revolution-why-101440486.html",
+      "published_at": "2026-12-12T10:14:40+00:00",
       "categories": []
     },
     {
-      "title": "Why Diodes (DIOD) Is Getting Attention After Its Latest Update",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-diodes-diod-getting-attention-101129057.html",
-      "published_at": "2026-11-13T10:11:29+00:00",
+      "title": "What Diodes Holders Bought Into",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/diodes-holders-bought-111331454.html",
+      "published_at": "2026-12-11T11:13:31+00:00",
       "categories": []
     },
     {
-      "title": "Will Strong Earnings Guidance Change Diodes Stock Narrative",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/strong-earnings-guidance-change-diodes-091011759.html",
-      "published_at": "2026-11-13T09:10:11+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
-    },
-    {
-      "title": "Wall Street Analysts Think Diodes (DIOD) Could Surge 38.87%: Read This Before Placing a Bet",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-diodes-135502283.html",
-      "published_at": "2026-11-12T13:55:02+00:00",
-      "categories": []
-    },
-    {
-      "title": "Compact Hall Effect Current Sensors from Diodes Incorporated Reduce Power Loss and PCB Space in EV Charging Applications",
-      "url": "https://finance.yahoo.com/technology/articles/compact-hall-effect-current-sensors-130000439.html",
-      "published_at": "2026-11-10T13:00:00+00:00",
-      "categories": []
-    },
-    {
-      "title": "Intelligent High-Side Switches from Diodes Incorporated Deliver Combined Protection and Diagnostics to Safely Drive 12V Automotive Loads",
-      "url": "https://finance.yahoo.com/technology/articles/intelligent-high-side-switches-diodes-080000768.html",
-      "published_at": "2026-11-10T08:00:00+00:00",
+      "title": "etisalat UAE reaches a new milestone with 350 Gbps sub-terahertz beyond-6G demonstration, doubling last year's achievement, with Khalifa University, NYU Abu Dhabi, Keysight Technologies, and Virginia Diodes",
+      "url": "https://finance.yahoo.com/technology/articles/etisalat-uae-reaches-milestone-350-103100614.html",
+      "published_at": "2026-12-07T10:31:00+00:00",
       "categories": []
     }
   ],
   "insider_purchases": [],
   "filings": [
+    {
+      "date": "2026-12-02",
+      "type": "8-K",
+      "url": "https://finance.yahoo.com/sec-filing/DIOD/0001193125-26-485229_29002"
+    },
     {
       "date": "2026-11-12",
       "type": "8-K",
@@ -390,11 +354,6 @@
       "date": "2026-10-15",
       "type": "8-K",
       "url": "https://finance.yahoo.com/sec-filing/DIOD/0001193125-26-423028_29002"
-    },
-    {
-      "date": "2026-08-27",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/DIOD/0001193125-26-371294_29002"
     }
   ],
   "warnings": [],
@@ -403,24 +362,24 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-18T18:51:44.592565+00:00",
+    "fetch_date": "2026-12-18T16:37:08.833480+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 35.805135527959806,
     "revenue_qoq_change": 19.540366620354675,
-    "eps_yoy_change": 206.4516129032258,
-    "eps_qoq_change": -5.000000000000004,
-    "latest_eps": 0.95,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 36.13775777478609,
     "operating_margin": 11.871863188549476,
     "net_margin": 8.207485349811392,
     "inventory_yoy_change": 13.616769162815977,
     "inventory_qoq_change": 6.038865161079343,
-    "shares_yoy_change": -0.4091564915907564,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 123620000.0,
     "operating_cash_flow_ttm": 268064000.0,
     "revenue_ttm": 1775161000.0,
     "net_income_ttm": 115524000.0,
-    "ebitda_ttm": 302592000.0,
+    "ebitda_ttm": 293080000.0,
     "total_debt": 470726000.0,
     "cash": 574850000.0,
     "total_assets": 3090892000.0,
@@ -433,14 +392,7 @@
       "2026-06-30": 445529000.0,
       "2026-09-30": 532587000.0
     },
-    "quarterly_eps": {
-      "2025-06-30": null,
-      "2025-09-30": 0.31,
-      "2025-12-31": 0.22,
-      "2026-03-31": 0.32,
-      "2026-06-30": 1.0,
-      "2026-09-30": 0.95
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -455,22 +407,24 @@
     "inventory_to_sales_ratio": 1.004596432132215,
     "fcf_margin": 6.963875389330883,
     "net_debt": -104124000.0,
-    "net_debt_to_ebitda": -0.3441069162436548,
+    "net_debt_to_ebitda": -0.355275010236113,
     "debt_to_assets": 15.229454798161827
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-02-09"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/DIOD/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 6,
+      "prior_observations": 7,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 6,
+      "prior_observations": 7,
       "required": 20
     }
   }

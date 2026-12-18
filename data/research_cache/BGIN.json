@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "ticker": "BGIN",
+  "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+  "metrics": {
+    "market_cap": 675421568.0,
+    "enterprise_value": 646108992.0,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "ev_ebitda": -6.431,
+    "eps_fy0": null,
+    "revenue_fy0": 0.0,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": 0.0,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
+  },
+  "sources": {
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BGIN/key-statistics/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BGIN/key-statistics/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BGIN/key-statistics/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": null
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BGIN/analysis/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": "0y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BGIN/analysis/",
+      "retrieved_at": "2026-12-18T16:35:43.305662+00:00",
+      "period": "+1y"
+    }
+  },
+  "status": {
+    "income": "missing",
+    "balance": "ok",
+    "cashflow": "missing",
+    "info": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "ok",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "missing",
+    "insiders": "missing",
+    "filings": "ok",
+    "fmp_estimates": "not_configured"
+  },
+  "news": [],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-09-30",
+      "type": "S-8",
+      "url": "https://finance.yahoo.com/sec-filing/BGIN/0001213900-26-105232_1945565"
+    },
+    {
+      "date": "2026-09-25",
+      "type": "6-K",
+      "url": "https://finance.yahoo.com/sec-filing/BGIN/0001213900-26-103511_1945565"
+    }
+  ],
+  "warnings": [
+    "Fresh statements unavailable; fallback statement dates retained"
+  ],
+  "sector": "Technology",
+  "industry": "Computer Hardware",
+  "statements": {},
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/BGIN/insider-transactions/",
+  "fmp_configured": false
+}
