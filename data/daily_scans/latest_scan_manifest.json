@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:45:31.886748+00:00",
-  "github_run_id": "50497320291",
+  "generated_at": "2026-12-20T16:07:04.686952+00:00",
+  "github_run_id": "50638011127",
   "github_run_attempt": "1",
-  "report_sha256": "1d8529500131f6b324b93dd725ea2d058f6a0f5a6555e102a6853f019e4a7ca6",
+  "report_sha256": "668389d086e241b10c9f31b103128c41582bc2c6d2188d76f45ed31efad2b4cc",
   "universe": 5529,
   "analyzed": 2709,
   "error_rate": 0.0,
@@ -15,7 +15,7 @@
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-19T14:12:23.653293+00:00",
+    "fetched_at": "2026-12-20T14:34:12.350430+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
@@ -50,8 +50,8 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 0,
-      "cache_hits": 88,
+      "calls": 23,
+      "cache_hits": 65,
       "deferred": 0,
       "provider_blocked": false
     },
@@ -68,10 +68,10 @@
       "STGW"
     ],
     "months_to_18m": [
+      "DCTH",
       "ZIM",
       "CORT",
-      "ASND",
-      "DCTH"
+      "ASND"
     ]
   },
   "strategy_version": "multifactor-v3"
