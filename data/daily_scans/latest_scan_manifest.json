@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T16:07:04.686952+00:00",
-  "github_run_id": "50638011127",
+  "generated_at": "2026-12-21T19:29:29.702732+00:00",
+  "github_run_id": "50863237911",
   "github_run_attempt": "1",
-  "report_sha256": "668389d086e241b10c9f31b103128c41582bc2c6d2188d76f45ed31efad2b4cc",
-  "universe": 5529,
-  "analyzed": 2709,
+  "report_sha256": "f1d1c34bf203512348b1872e63f2a8bcca72843a0fd8b2bb2e71debe8cf3adda",
+  "universe": 5526,
+  "analyzed": 2708,
   "error_rate": 0.0,
   "buy_signals": 8,
   "sell_signals": 951,
@@ -15,23 +15,23 @@
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-20T14:34:12.350430+00:00",
+    "fetched_at": "2026-12-21T17:56:22.951793+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5590
+        "rows": 5586
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7721
+        "rows": 7723
       }
     },
     "complete": true,
-    "included": 5529,
-    "excluded": 7782,
+    "included": 5526,
+    "excluded": 7783,
     "reason_counts": {
-      "exchange_traded_fund": 5883,
-      "common_equity": 5489,
+      "exchange_traded_fund": 5884,
+      "common_equity": 5486,
       "unit": 309,
       "warrant": 443,
       "right": 135,
@@ -55,7 +55,7 @@
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5529,
+    "scan_requested_count": 5526,
     "test_mode": false
   },
   "research_enriched": 40,

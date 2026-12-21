@@ -1,23 +1,23 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-20T14:34:12.350430+00:00",
+  "fetched_at": "2026-12-21T17:56:22.951793+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5590
+      "rows": 5586
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7721
+      "rows": 7723
     }
   },
   "complete": true,
-  "included": 5529,
-  "excluded": 7782,
+  "included": 5526,
+  "excluded": 7783,
   "reason_counts": {
-    "exchange_traded_fund": 5883,
-    "common_equity": 5489,
+    "exchange_traded_fund": 5884,
+    "common_equity": 5486,
     "unit": 309,
     "warrant": 443,
     "right": 135,
@@ -2960,6 +2960,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "ANGG",
+      "symbol": "ANGG",
+      "name": "SEI Ang Research Enhanced U.S. Large Cap Growth ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "ANGH",
       "symbol": "ANGH",
       "name": "Anghami Inc. - Ordinary Shares",
@@ -3008,6 +3017,15 @@
       "directory_symbol": "ANGU",
       "symbol": "ANGU",
       "name": "SEI Ang Research Enhanced U.S. Large Cap ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "ANGV",
+      "symbol": "ANGV",
+      "name": "SEI Ang Research Enhanced U.S. Large Cap Value ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -6850,7 +6868,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "BOLD",
       "symbol": "BOLD",
-      "name": "Boundless Bio, Inc. - Common Stock",
+      "name": "Serapha Bio, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -9155,7 +9173,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CDZIP",
@@ -19103,15 +19121,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "GLCR",
-      "symbol": "GLCR",
-      "name": "GlacierShares Nasdaq Iceland ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "GLDB",
       "symbol": "GLDB",
       "name": "IDX Alternative FIAT ETF",
@@ -25745,15 +25754,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "LAWR",
-      "symbol": "LAWR",
-      "name": "Robot Consulting Co., Ltd. - ADS",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "LBGJ",
       "symbol": "LBGJ",
       "name": "Li Bang International Corporation Inc. - Class A Ordinary Shares",
@@ -26927,15 +26927,6 @@
       "directory_symbol": "LRCX",
       "symbol": "LRCX",
       "name": "Lam Research Corporation - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "LRE",
-      "symbol": "LRE",
-      "name": "Lead Real Estate Co., Ltd - American Depositary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -28604,15 +28595,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "MKTX",
-      "symbol": "MKTX",
-      "name": "MarketAxess Holdings, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "MKZR",
       "symbol": "MKZR",
       "name": "MacKenzie Realty Capital, Inc. - Common Stock",
@@ -28868,7 +28850,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "MNSBP",
@@ -30988,7 +30970,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "NIVF",
       "symbol": "NIVF",
-      "name": "NewGenIvf Group Limited - Class A Ordinary Shares",
+      "name": "NewGen Global Limited - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -30997,7 +30979,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "NIVFW",
       "symbol": "NIVFW",
-      "name": "NewGenIvf Group Limited - Warrants",
+      "name": "NewGen Global Limited - Warrants",
       "included": false,
       "reason": "warrant",
       "directory_reason": "warrant"
@@ -40262,15 +40244,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "SEPQ",
-      "symbol": "SEPQ",
-      "name": "STF Tactical Growth & Income ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "SERA",
       "symbol": "SERA",
       "name": "Sera Prognostics, Inc. - Class A Common Stock",
@@ -45410,15 +45383,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "TUG",
-      "symbol": "TUG",
-      "name": "STF Tactical Growth ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "TULP",
       "symbol": "TULP",
       "name": "Bloomia Holdings, Inc. - Common Stock",
@@ -48005,7 +47969,7 @@
         "decision": "unresolved",
         "reason": "unspecified_depositary_security",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "WAFDP",
@@ -60071,7 +60035,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "BVN",
@@ -60081,7 +60045,7 @@
           "sector": "Basic Materials",
           "industry": "Other Precious Metals & Mining",
           "fullTimeEmployees": null,
-          "marketCap": 5260067840.0,
+          "marketCap": 5303245312.0,
           "sharesOutstanding": 253715190.0,
           "category": null,
           "fundFamily": null,
@@ -61955,33 +61919,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "CHMI",
-      "symbol": "CHMI",
-      "name": "Cherry Hill Mortgage Investment Corporation Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "CHMI$A",
-      "symbol": "CHMI$A",
-      "name": "Cherry Hill Mortgage Investment Corporation 8.20% Series A Cumulative Redeemable Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "CHMI$B",
-      "symbol": "CHMI$B",
-      "name": "Cherry Hill Mortgage Investment Corporation 8.250% Series B Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock",
-      "included": false,
-      "reason": "preferred",
-      "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "CHNL",
       "symbol": "CHNL",
       "name": "Chainlink ETF",
@@ -62039,7 +61976,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "CHT",
@@ -62049,7 +61986,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": null,
-          "marketCap": 40649019392.0,
+          "marketCap": 40835198976.0,
           "sharesOutstanding": 775744655.0,
           "category": null,
           "fundFamily": null,
@@ -65855,7 +65792,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "DDT",
@@ -67162,7 +67099,7 @@
       "source": "otherlisted",
       "directory_symbol": "DIVZ",
       "symbol": "DIVZ",
-      "name": "Polen Dividend Income ETF",
+      "name": "Pathfinder Quality Dividend ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -67724,6 +67661,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "DQDE",
+      "symbol": "DQDE",
+      "name": "FT Vest Nasdaq-100 Dual Directional Buffer ETF - December",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -74564,7 +74510,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "FNV",
@@ -74574,7 +74520,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 48280956928.0,
+          "marketCap": 48758419456.0,
           "sharesOutstanding": 192915469.0,
           "category": null,
           "fundFamily": null,
@@ -75965,7 +75911,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "GAU",
@@ -75975,7 +75921,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 524108864.0,
+          "marketCap": 526729408.0,
           "sharesOutstanding": 262054430.0,
           "category": null,
           "fundFamily": null,
@@ -79589,7 +79535,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HESM",
@@ -79599,7 +79545,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas Midstream",
           "fullTimeEmployees": null,
-          "marketCap": 6123497472.0,
+          "marketCap": 6186381824.0,
           "sharesOutstanding": 128350881.0,
           "category": null,
           "fundFamily": null,
@@ -80099,7 +80045,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "HMY",
@@ -80109,7 +80055,7 @@
           "sector": "Basic Materials",
           "industry": "Gold",
           "fullTimeEmployees": null,
-          "marketCap": 8941498368.0,
+          "marketCap": 9013607424.0,
           "sharesOutstanding": 627033514.0,
           "category": null,
           "fundFamily": null,
@@ -82000,7 +81946,7 @@
       "source": "otherlisted",
       "directory_symbol": "IDVZ",
       "symbol": "IDVZ",
-      "name": "Polen International Dividend Income Fund",
+      "name": "Pathfinder International Quality Dividend ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -86234,7 +86180,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "KB",
@@ -86244,7 +86190,7 @@
           "sector": "Financial Services",
           "industry": "Banks - Regional",
           "fullTimeEmployees": null,
-          "marketCap": 36054593536.0,
+          "marketCap": 36339253248.0,
           "sharesOutstanding": 347146111.0,
           "category": null,
           "fundFamily": null,
@@ -88157,7 +88103,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "LEN-B",
@@ -88167,7 +88113,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Residential Construction",
           "fullTimeEmployees": null,
-          "marketCap": 14678445056.0,
+          "marketCap": 14274014208.0,
           "sharesOutstanding": 30024017.0,
           "category": null,
           "fundFamily": null,
@@ -91130,6 +91076,24 @@
       "directory_symbol": "MITT$C",
       "symbol": "MITT$C",
       "name": "TPG Mortgage Investment Trust, Inc. 8.00% Series C Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock, $0.01 par value per share",
+      "included": false,
+      "reason": "preferred",
+      "directory_reason": "preferred"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "MITT$D",
+      "symbol": "MITT$D",
+      "name": "TPG Mortgage Investment Trust, Inc. 8.20% Series D Cumulative Redeemable Preferred Stock",
+      "included": false,
+      "reason": "preferred",
+      "directory_reason": "preferred"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "MITT$E",
+      "symbol": "MITT$E",
+      "name": "TPG Mortgage Investment Trust, Inc. 8.250% Series E Floating Rate Cumulative Redeemable Preferred Stock",
       "included": false,
       "reason": "preferred",
       "directory_reason": "preferred"
@@ -95015,7 +94979,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NRP",
@@ -95025,8 +94989,8 @@
           "sector": "Energy",
           "industry": "Thermal Coal",
           "fullTimeEmployees": null,
-          "marketCap": 1561826048.0,
-          "sharesOutstanding": 13250412.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -95294,6 +95258,15 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "NTZ",
+      "symbol": "NTZ",
+      "name": "Natuzzi S.p.A. American Depositary Shares (each representing five Ordinary Shares)",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -95849,7 +95822,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "NXB",
@@ -95859,7 +95832,7 @@
           "sector": "Consumer Cyclical",
           "industry": "Auto & Truck Dealerships",
           "fullTimeEmployees": 40.0,
-          "marketCap": 21195462.0,
+          "marketCap": 17600026.0,
           "sharesOutstanding": 25142895.0,
           "category": null,
           "fundFamily": null,
@@ -97418,7 +97391,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "OVV",
@@ -97428,7 +97401,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 1465.0,
-          "marketCap": 14921358336.0,
+          "marketCap": 15101392896.0,
           "sharesOutstanding": 268708063.0,
           "category": null,
           "fundFamily": null,
@@ -97577,7 +97550,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAC",
@@ -97587,7 +97560,7 @@
           "sector": "Industrials",
           "industry": "Airports & Air Services",
           "fullTimeEmployees": 3892.0,
-          "marketCap": 13280210944.0,
+          "marketCap": 13207618560.0,
           "sharesOutstanding": 51922658.0,
           "category": null,
           "fundFamily": null,
@@ -97700,7 +97673,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PAM",
@@ -97710,7 +97683,7 @@
           "sector": "Industrials",
           "industry": "Conglomerates",
           "fullTimeEmployees": null,
-          "marketCap": 3748511744.0,
+          "marketCap": 3805331712.0,
           "sharesOutstanding": 53603771.0,
           "category": null,
           "fundFamily": null,
@@ -101360,7 +101333,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "PYT",
@@ -105242,7 +105215,7 @@
         "decision": "unresolved",
         "reason": "profile_incomplete",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SAR",
@@ -105252,7 +105225,7 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 144060544.0,
+          "marketCap": 146602608.0,
           "sharesOutstanding": 15557294.0,
           "category": null,
           "fundFamily": null,
@@ -106490,6 +106463,15 @@
       "directory_symbol": "SEPP",
       "symbol": "SEPP",
       "name": "PGIM S&P 500 Buffer 12 ETF - September",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SEPQ",
+      "symbol": "SEPQ",
+      "name": "Shelton Tactical Growth & Income ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -108584,7 +108566,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "SOR",
@@ -108594,8 +108576,8 @@
           "sector": "Financial Services",
           "industry": "Asset Management",
           "fullTimeEmployees": null,
-          "marketCap": 397885152.0,
-          "sharesOutstanding": 8230971.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -109747,7 +109729,7 @@
       "source": "otherlisted",
       "directory_symbol": "SRV",
       "symbol": "SRV",
-      "name": "NXG Cushing Midstream Energy Fund Common Shares of Beneficial Interest",
+      "name": "NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest",
       "included": false,
       "reason": "fund_by_name",
       "directory_reason": "fund_by_name"
@@ -111569,7 +111551,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TEO",
@@ -111579,8 +111561,8 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17782.0,
-          "marketCap": 4983633920.0,
-          "sharesOutstanding": 125611604.0,
+          "marketCap": null,
+          "sharesOutstanding": null,
           "category": null,
           "fundFamily": null,
           "legalType": null,
@@ -112445,7 +112427,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "TLK",
@@ -112455,7 +112437,7 @@
           "sector": "Communication Services",
           "industry": "Telecom Services",
           "fullTimeEmployees": 17442.0,
-          "marketCap": 11471503360.0,
+          "marketCap": 11348418560.0,
           "sharesOutstanding": 979518173.0,
           "category": null,
           "fundFamily": null,
@@ -116396,7 +116378,7 @@
         "decision": "unresolved",
         "reason": "profile_name_mismatch",
         "status": "ok",
-        "fetched_at": "2026-12-20T14:33:46.662044+00:00",
+        "fetched_at": "2026-12-21T17:55:55.915174+00:00",
         "cached": false,
         "evidence": {
           "symbol": "VET",
@@ -116406,7 +116388,7 @@
           "sector": "Energy",
           "industry": "Oil & Gas E&P",
           "fullTimeEmployees": 636.0,
-          "marketCap": 1515513984.0,
+          "marketCap": 1531410944.0,
           "sharesOutstanding": 151400000.0,
           "category": null,
           "fundFamily": null,
@@ -121954,6 +121936,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5529,
+  "scan_requested_count": 5526,
   "test_mode": false
 }
