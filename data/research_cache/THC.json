@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
   "ticker": "THC",
-  "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+  "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
   "metrics": {
     "revenue_yoy_change": 18.68027982605407,
     "revenue_qoq_change": 3.906637973845384,
-    "eps_yoy_change": 221.50259067357516,
-    "eps_qoq_change": 26.117886178861795,
-    "latest_eps": 12.41,
     "gross_margin": 84.33965270033455,
     "operating_margin": 27.401624980086027,
     "net_margin": 15.931177314003506,
     "inventory_yoy_change": -1.7341040462427793,
     "inventory_qoq_change": 0.591715976331364,
-    "shares_yoy_change": -9.039611781965917,
     "free_cash_flow_ttm": 3328000000.0,
     "operating_cash_flow_ttm": 4238000000.0,
     "revenue_ttm": 23626000000.0,
     "net_income_ttm": 2899000000.0,
-    "ebitda_ttm": 6441000000.0,
+    "ebitda_ttm": 6634000000.0,
     "total_debt": 13243000000.0,
     "cash": 2674000000.0,
     "total_assets": 31592000000.0,
@@ -27,284 +23,267 @@
     "inventory_to_sales_ratio": 0.05416600286761192,
     "fcf_margin": 14.086176246508083,
     "net_debt": 10569000000.0,
-    "net_debt_to_ebitda": 1.6408942710759198,
+    "net_debt_to_ebitda": 1.5931564666867652,
     "debt_to_assets": 41.91884021271208,
-    "market_cap": 23293814784.0,
-    "enterprise_value": 37268668416.0,
-    "forward_pe": 14.370228,
-    "trailing_pe": 8.535433,
-    "ev_ebitda": 7.269,
-    "fcf_yield": 14.287054442821143,
-    "eps_fy0": 22.70777,
-    "revenue_fy0": 22472559130.0,
-    "analysts_fy0": 18.0,
-    "eps_fy1": 20.36711,
-    "revenue_fy1": 22509030740.0,
-    "analysts_fy1": 20.0,
-    "forward_eps_growth": -10.307749285817147,
-    "forward_revenue_growth": 0.16229397724139005,
-    "eps_revision_30d": -3.402268779945039,
-    "eps_revision_90d": -1.2303584435536474,
-    "eps_surprise_pct": 42.010214469643174
+    "market_cap": 24492410880.0,
+    "enterprise_value": 38919323648.0,
+    "forward_pe": 15.217462,
+    "trailing_pe": 8.90967,
+    "ev_ebitda": 7.591,
+    "fcf_yield": 13.587882451856043,
+    "eps_fy0": 22.60443,
+    "revenue_fy0": 22317428310.0,
+    "analysts_fy0": 21.0,
+    "eps_fy1": 20.22282,
+    "revenue_fy1": 22499902400.0,
+    "analysts_fy1": 21.0,
+    "forward_eps_growth": -10.536032096363424,
+    "forward_revenue_growth": 0.8176304521531064,
+    "eps_revision_30d": -0.47633788246921327,
+    "eps_revision_90d": -4.073963744824893,
+    "eps_surprise_pct": 42.010214469643174,
+    "days_to_earnings": 50.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/financials/",
-      "retrieved_at": "2026-11-09T19:52:46.467276+00:00",
+      "retrieved_at": "2026-12-22T17:26:06.052424+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/key-statistics/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/THC/analysis/",
-      "retrieved_at": "2026-11-09T19:52:35.721424+00:00",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
       "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/THC/calendar/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
     }
   },
   "status": {
@@ -324,56 +303,54 @@
   },
   "news": [
     {
-      "title": "5 Best Stocks to Buy After Democrats\u2019 Midterm Election Victory",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-democrats-135533261.html",
-      "published_at": "2026-11-07T13:55:33+00:00",
+      "title": "Here's Why Investors Should Retain Tenet Healthcare Stock for Now",
+      "url": "https://finance.yahoo.com/healthcare/articles/heres-why-investors-retain-tenet-163000045.html",
+      "published_at": "2026-12-21T16:30:00+00:00",
       "categories": []
     },
     {
-      "title": "ELF Beauty, Palomar Lead Five Stocks Near Buy Points In Ailing, Volatile Market",
-      "url": "https://finance.yahoo.com/m/d5d299a4-e36a-3966-903c-1c6b4a40ac77/elf-beauty%2C-palomar-lead-five.html",
-      "published_at": "2026-11-07T13:07:30+00:00",
+      "title": "RBC Raises Price Target on Tenet Healthcare to $342 From $304, Keeps Outperform Rating",
+      "url": "https://finance.yahoo.com/healthcare/articles/rbc-raises-price-target-tenet-113812654.html",
+      "published_at": "2026-12-21T11:38:12+00:00",
       "categories": []
     },
     {
-      "title": "These Stocks Power Through Rough Week For Stock Market, Trade In Buy Zones",
-      "url": "https://finance.yahoo.com/m/c82f2141-96f3-3e43-8796-59e5e88a42e8/these-stocks-power-through.html",
-      "published_at": "2026-11-06T17:29:04+00:00",
+      "title": "Encompass Health Least Exposed to Deteriorating Payer Mix, BofA Securities Says",
+      "url": "https://finance.yahoo.com/healthcare/articles/encompass-health-least-exposed-deteriorating-172744855.html",
+      "published_at": "2026-12-18T17:27:44+00:00",
       "categories": []
     },
     {
-      "title": "Midterms Send Energy Packing, But These Sectors Gain In IBD 50",
-      "url": "https://finance.yahoo.com/m/b8a5552d-ef6e-3da5-af7c-60df2b0fe0b4/midterms-send-energy-packing%2C.html",
-      "published_at": "2026-11-06T15:01:04+00:00",
+      "title": "Are Options Traders Betting on a Big Move in Tenet Healthcare StocK?",
+      "url": "https://finance.yahoo.com/markets/options/articles/options-traders-betting-big-move-145500780.html",
+      "published_at": "2026-12-18T14:55:00+00:00",
       "categories": []
     },
     {
-      "title": "What Tenet Healthcare Bulls Got Right",
-      "url": "https://finance.yahoo.com/healthcare/articles/tenet-healthcare-bulls-got-042925701.html",
-      "published_at": "2026-11-06T04:29:25+00:00",
+      "title": "Tenet Healthcare (THC) Rises But Trails Market: What Investors Should Know",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tenet-healthcare-thc-rises-trails-220002424.html",
+      "published_at": "2026-12-17T22:00:02+00:00",
       "categories": []
     },
     {
-      "title": "Hospital Stocks Soared as Democrats Took Congress",
-      "url": "https://finance.yahoo.com/healthcare/articles/hospital-stocks-soared-democrats-took-194405225.html",
-      "published_at": "2026-11-05T19:44:05+00:00",
-      "categories": []
-    },
-    {
-      "title": "Hospital Leader Tenet Healthcare Soars Above Buy Point As Earnings Growth Accelerates",
-      "url": "https://finance.yahoo.com/m/3c446153-b45c-3327-850d-b5da895ef7e4/hospital-leader-tenet.html",
-      "published_at": "2026-11-05T16:17:44+00:00",
+      "title": "Tenet Announces Results of Its 2026 Annual General Meeting of Shareholders",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tenet-announces-results-2026-annual-214900204.html",
+      "published_at": "2026-12-17T21:49:00+00:00",
       "categories": [
         "earnings/guidance"
       ]
     },
     {
-      "title": "Oscar Slips As LifeStance, HCA Climb On Earnings, Payment Hike",
-      "url": "https://finance.yahoo.com/m/3bdec1fe-2169-306e-9e60-cd55bc22ffb3/oscar-slips-as-lifestance%2C.html",
-      "published_at": "2026-11-05T14:12:20+00:00",
-      "categories": [
-        "earnings/guidance"
-      ]
+      "title": "If You Invested $1000 in Tenet Healthcare a Decade Ago, This is How Much It'd Be Worth Now",
+      "url": "https://finance.yahoo.com/healthcare/articles/invested-1000-tenet-healthcare-decade-123002798.html",
+      "published_at": "2026-12-17T12:30:02+00:00",
+      "categories": []
+    },
+    {
+      "title": "Tenet Healthcare Insider Sold Shares Worth $1,432,500, According to a Recent SEC Filing",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tenet-healthcare-insider-sold-shares-085540002.html",
+      "published_at": "2026-12-17T08:55:40+00:00",
+      "categories": []
     }
   ],
   "insider_purchases": [],
@@ -382,16 +359,6 @@
       "date": "2026-10-29",
       "type": "10-Q",
       "url": "https://finance.yahoo.com/sec-filing/THC/0000070318-26-000050_70318"
-    },
-    {
-      "date": "2026-09-22",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/THC/0001193125-26-397901_70318"
-    },
-    {
-      "date": "2026-09-08",
-      "type": "8-K",
-      "url": "https://finance.yahoo.com/sec-filing/THC/0000070318-26-000040_70318"
     }
   ],
   "warnings": [],
@@ -400,24 +367,24 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-09T19:52:46.467276+00:00",
+    "fetch_date": "2026-12-22T17:26:06.052424+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 18.68027982605407,
     "revenue_qoq_change": 3.906637973845384,
-    "eps_yoy_change": 221.50259067357516,
-    "eps_qoq_change": 26.117886178861795,
-    "latest_eps": 12.41,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 84.33965270033455,
     "operating_margin": 27.401624980086027,
     "net_margin": 15.931177314003506,
     "inventory_yoy_change": -1.7341040462427793,
     "inventory_qoq_change": 0.591715976331364,
-    "shares_yoy_change": -9.039611781965917,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 3328000000.0,
     "operating_cash_flow_ttm": 4238000000.0,
     "revenue_ttm": 23626000000.0,
     "net_income_ttm": 2899000000.0,
-    "ebitda_ttm": 6441000000.0,
+    "ebitda_ttm": 6634000000.0,
     "total_debt": 13243000000.0,
     "cash": 2674000000.0,
     "total_assets": 31592000000.0,
@@ -431,15 +398,7 @@
       "2026-06-30": 6041000000.0,
       "2026-09-30": 6277000000.0
     },
-    "quarterly_eps": {
-      "2025-03-31": null,
-      "2025-06-30": null,
-      "2025-09-30": 3.86,
-      "2025-12-31": 4.22,
-      "2026-03-31": 8.01,
-      "2026-06-30": 9.84,
-      "2026-09-30": 12.41
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -454,22 +413,24 @@
     "inventory_to_sales_ratio": 0.05416600286761192,
     "fcf_margin": 14.086176246508083,
     "net_debt": 10569000000.0,
-    "net_debt_to_ebitda": 1.6408942710759198,
+    "net_debt_to_ebitda": 1.5931564666867652,
     "debt_to_assets": 41.91884021271208
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-02-10"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/THC/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 14,
+      "prior_observations": 15,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 14,
+      "prior_observations": 15,
       "required": 20
     }
   }

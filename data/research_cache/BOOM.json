@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "ticker": "BOOM",
+  "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+  "metrics": {
+    "revenue_yoy_change": 14.051817437900915,
+    "revenue_qoq_change": 10.112581473434723,
+    "gross_margin": 26.874584116881238,
+    "operating_margin": 8.44669463329958,
+    "net_margin": 7.003037754954433,
+    "inventory_yoy_change": 22.626916645914118,
+    "inventory_qoq_change": 3.010597158550943,
+    "free_cash_flow_ttm": 12440000.0,
+    "operating_cash_flow_ttm": 22364000.0,
+    "revenue_ttm": 608904000.0,
+    "net_income_ttm": -4451000.0,
+    "ebitda_ttm": 38692000.0,
+    "total_debt": 51674000.0,
+    "cash": 37957000.0,
+    "total_assets": 660787000.0,
+    "margin_change": 4.985865838160855,
+    "operating_margin_yoy_change": 7.250907604817148,
+    "inventory_to_sales_ratio": 0.9972284102415738,
+    "fcf_margin": 2.0430149908688398,
+    "net_debt": 13717000.0,
+    "net_debt_to_ebitda": 0.35451772976325857,
+    "debt_to_assets": 7.820069099422355,
+    "market_cap": 184457696.0,
+    "enterprise_value": 423964128.0,
+    "forward_pe": 17.436893,
+    "trailing_pe": null,
+    "ev_ebitda": 10.817,
+    "fcf_yield": 6.744093778553973,
+    "eps_fy0": 0.175,
+    "revenue_fy0": 626250000.0,
+    "analysts_fy0": 2.0,
+    "eps_fy1": 0.515,
+    "revenue_fy1": 663200000.0,
+    "analysts_fy1": 2.0,
+    "forward_eps_growth": 194.2857142857143,
+    "forward_revenue_growth": 5.900199600798395,
+    "eps_revision_30d": 19.76744186046513,
+    "eps_revision_90d": -5.5045871559633035,
+    "eps_surprise_pct": 357.1428571428571,
+    "days_to_earnings": 63.0
+  },
+  "sources": {
+    "revenue_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "gross_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "net_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_qoq_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "free_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_cash_flow_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "revenue_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "net_income_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "ebitda_ttm": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "total_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "cash": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "total_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "margin_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "operating_margin_yoy_change": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "inventory_to_sales_ratio": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "fcf_margin": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "net_debt_to_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "debt_to_assets": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/financials/",
+      "retrieved_at": "2026-12-22T17:26:48.981184+00:00",
+      "period": "2026-09-30"
+    },
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/key-statistics/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/key-statistics/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
+    },
+    "forward_pe": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/key-statistics/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/key-statistics/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
+    },
+    "fcf_yield": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/key-statistics/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "2026-09-30"
+    },
+    "eps_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "0y"
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "0y"
+    },
+    "analysts_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "0y"
+    },
+    "eps_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y"
+    },
+    "analysts_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y"
+    },
+    "forward_eps_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y vs 0y"
+    },
+    "forward_revenue_growth": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y vs 0y"
+    },
+    "eps_revision_30d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y"
+    },
+    "eps_revision_90d": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "+1y"
+    },
+    "eps_surprise_pct": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/analysis/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/BOOM/calendar/",
+      "retrieved_at": "2026-12-22T17:26:05.542729+00:00",
+      "period": null
+    }
+  },
+  "status": {
+    "income": "ok",
+    "balance": "ok",
+    "cashflow": "ok",
+    "info": "ok",
+    "estimates": "ok",
+    "revenue_estimates": "ok",
+    "revisions": "ok",
+    "earnings_history": "ok",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "ok",
+    "filings": "ok"
+  },
+  "news": [
+    {
+      "title": "Are Industrial Products Stocks Lagging  DMC Global (BOOM) This Year?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/industrial-products-stocks-lagging-dmc-134002827.html",
+      "published_at": "2026-12-22T13:40:02+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-10-27",
+      "type": "10-Q",
+      "url": "https://finance.yahoo.com/sec-filing/BOOM/0000034067-26-000053_34067"
+    }
+  ],
+  "warnings": [],
+  "sector": "Industrials",
+  "industry": "Conglomerates",
+  "statements": {
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-22T17:26:48.981184+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 14.051817437900915,
+    "revenue_qoq_change": 10.112581473434723,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": 26.874584116881238,
+    "operating_margin": 8.44669463329958,
+    "net_margin": 7.003037754954433,
+    "inventory_yoy_change": 22.626916645914118,
+    "inventory_qoq_change": 3.010597158550943,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 12440000.0,
+    "operating_cash_flow_ttm": 22364000.0,
+    "revenue_ttm": 608904000.0,
+    "net_income_ttm": -4451000.0,
+    "ebitda_ttm": 38692000.0,
+    "total_debt": 51674000.0,
+    "cash": 37957000.0,
+    "total_assets": 660787000.0,
+    "inventory_breakdown_available": false,
+    "quarterly_revenue": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 151532000.0,
+      "2025-12-31": 143531000.0,
+      "2026-03-31": 135595000.0,
+      "2026-06-30": 156953000.0,
+      "2026-09-30": 172825000.0
+    },
+    "quarterly_eps": {},
+    "quarterly_inventory": {
+      "2025-03-31": null,
+      "2025-06-30": null,
+      "2025-09-30": 140545000.0,
+      "2025-12-31": 144552000.0,
+      "2026-03-31": 167002000.0,
+      "2026-06-30": 167309000.0,
+      "2026-09-30": 172346000.0
+    },
+    "margin_change": 4.985865838160855,
+    "operating_margin_yoy_change": 7.250907604817148,
+    "inventory_to_sales_ratio": 0.9972284102415738,
+    "fcf_margin": 2.0430149908688398,
+    "net_debt": 13717000.0,
+    "net_debt_to_ebitda": 0.35451772976325857,
+    "debt_to_assets": 7.820069099422355
+  },
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [
+    "2027-02-23"
+  ],
+  "earnings_date_status": "provider_estimate",
+  "insider_source": "https://finance.yahoo.com/quote/BOOM/insider-transactions/",
+  "fmp_configured": false,
+  "valuation_history": {
+    "forward_pe": {
+      "prior_observations": 0,
+      "required": 20
+    },
+    "ev_ebitda": {
+      "prior_observations": 0,
+      "required": 20
+    }
+  }
+}

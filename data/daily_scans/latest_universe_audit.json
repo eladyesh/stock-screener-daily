@@ -1,11 +1,11 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-21T17:56:22.951793+00:00",
+  "fetched_at": "2026-12-22T15:53:58.646549+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5586
+      "rows": 5585
     },
     "otherlisted": {
       "status": "ok",
@@ -13,13 +13,13 @@
     }
   },
   "complete": true,
-  "included": 5526,
+  "included": 5525,
   "excluded": 7783,
   "reason_counts": {
-    "exchange_traded_fund": 5884,
-    "common_equity": 5486,
+    "exchange_traded_fund": 5885,
+    "common_equity": 5485,
     "unit": 309,
-    "warrant": 443,
+    "warrant": 442,
     "right": 135,
     "preferred": 457,
     "debt": 184,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 40,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 65,
+    "calls": 0,
+    "cache_hits": 88,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -272,6 +272,15 @@
       "directory_symbol": "AASE",
       "symbol": "AASE",
       "name": "Agassi Sports Entertainment Corp. - Common stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "AATD",
+      "symbol": "AATD",
+      "name": "Serapha Bio, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -1085,15 +1094,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "ADSEW",
-      "symbol": "ADSEW",
-      "name": "ADS-TEC ENERGY PLC - Warrant",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -6866,15 +6866,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "BOLD",
-      "symbol": "BOLD",
-      "name": "Serapha Bio, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "BOLT",
       "symbol": "BOLT",
       "name": "Bolt Biotherapeutics, Inc. - Common Stock",
@@ -9174,7 +9165,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -11279,15 +11270,6 @@
       "included": false,
       "reason": "warrant",
       "directory_reason": "warrant"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "CRIS",
-      "symbol": "CRIS",
-      "name": "Curis, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -14144,6 +14126,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "EGGZ",
+      "symbol": "EGGZ",
+      "name": "NestYield Active Treasury Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "EGHA",
       "symbol": "EGHA",
       "name": "EGH Acquisition Corp. - Class A ordinary shares",
@@ -14579,6 +14570,15 @@
       "directory_symbol": "ENGS",
       "symbol": "ENGS",
       "name": "Energys Group Limited - Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "ENGY",
+      "symbol": "ENGY",
+      "name": "Expion Energy, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -28851,7 +28851,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -47970,7 +47970,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -49406,15 +49406,6 @@
       "directory_symbol": "XPEL",
       "symbol": "XPEL",
       "name": "XPEL, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "XPON",
-      "symbol": "XPON",
-      "name": "Expion Energy, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -60036,7 +60027,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -61977,7 +61968,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65793,7 +65784,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74511,7 +74502,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75912,7 +75903,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79208,15 +79199,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "HBIT",
-      "symbol": "HBIT",
-      "name": "Hedgeye Hedged Bitcoin ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "HBM",
       "symbol": "HBM",
       "name": "Hudbay Minerals Inc. Ordinary Shares (Canada)",
@@ -79536,7 +79518,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -80046,7 +80028,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -86181,7 +86163,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -88104,7 +88086,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -94980,7 +94962,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95823,7 +95805,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -97392,7 +97374,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97551,7 +97533,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97674,7 +97656,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -98249,15 +98231,6 @@
       "included": false,
       "reason": "preferred",
       "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "PCHI",
-      "symbol": "PCHI",
-      "name": "Polen High Income ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -101334,7 +101307,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -105216,7 +105189,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -108567,7 +108540,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -111552,7 +111525,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112428,7 +112401,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -112682,9 +112655,27 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "TMSD",
+      "symbol": "TMSD",
+      "name": "Thornburg Short Municipal Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "TMSL",
       "symbol": "TMSL",
       "name": "T. Rowe Price Small-Mid Cap ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "TMUN",
+      "symbol": "TMUN",
+      "name": "Thornburg Municipal Income ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -116379,7 +116370,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-21T17:55:55.915174+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -121936,6 +121927,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5526,
+  "scan_requested_count": 5525,
   "test_mode": false
 }
