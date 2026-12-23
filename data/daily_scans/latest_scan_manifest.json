@@ -1,41 +1,42 @@
 {
-  "generated_at": "2026-12-22T17:26:53.540352+00:00",
-  "github_run_id": "51101682657",
+  "generated_at": "2026-12-23T17:21:47.655946+00:00",
+  "github_run_id": "51373175353",
   "github_run_attempt": "1",
-  "report_sha256": "5393ff22a17203bf0145c71f1b129b49c8e09f911cd52165cad62ee938c90a02",
-  "universe": 5525,
+  "report_sha256": "54528ac2f45bb9876c84c9df0ec01bfa0e879181233e657afad4a676d7f277d3",
+  "universe": 5524,
   "analyzed": 2712,
   "error_rate": 0.0,
   "buy_signals": 9,
-  "sell_signals": 852,
+  "sell_signals": 853,
   "price_dates": [
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-22T15:53:58.646549+00:00",
+    "fetched_at": "2026-12-23T15:48:54.147448+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5585
+        "rows": 5586
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7723
+        "rows": 7726
       }
     },
     "complete": true,
-    "included": 5525,
-    "excluded": 7783,
+    "included": 5524,
+    "excluded": 7788,
     "reason_counts": {
-      "exchange_traded_fund": 5885,
-      "common_equity": 5485,
+      "exchange_traded_fund": 5891,
+      "common_equity": 5484,
       "unit": 309,
       "warrant": 442,
       "right": 135,
-      "preferred": 457,
+      "preferred": 456,
       "debt": 184,
       "fund_by_name": 278,
       "unspecified_depositary_security": 3,
@@ -50,12 +51,12 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 0,
-      "cache_hits": 88,
+      "calls": 23,
+      "cache_hits": 65,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5525,
+    "scan_requested_count": 5524,
     "test_mode": false
   },
   "research_enriched": 40,
@@ -68,8 +69,8 @@
     ],
     "months_to_18m": [
       "DCTH",
-      "ZIM",
       "CORT",
+      "ZIM",
       "ASND"
     ]
   },
