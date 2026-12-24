@@ -1,28 +1,46 @@
 {
   "data": {
-    "ticker": "RVSB",
-    "fetch_date": "2026-07-22T15:16:27.188898",
+    "schema_version": 2,
+    "data_source": "yahoo_finance",
+    "fetch_date": "2026-12-24T16:54:31.877149+00:00",
+    "report_period": "2026-09-30",
+    "revenue_yoy_change": 13.435136920930923,
+    "revenue_qoq_change": 2.910616757692819,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
+    "gross_margin": null,
+    "operating_margin": null,
+    "net_margin": 12.769400038832437,
+    "inventory_yoy_change": null,
+    "inventory_qoq_change": null,
+    "shares_yoy_change": null,
+    "free_cash_flow_ttm": 2678000.0,
+    "operating_cash_flow_ttm": 3398000.0,
+    "revenue_ttm": 46661000.0,
+    "net_income_ttm": -2998000.0,
+    "ebitda_ttm": null,
+    "total_debt": 45301000.0,
+    "cash": 115803000.0,
+    "total_assets": 1486337000.0,
+    "inventory_breakdown_available": false,
     "quarterly_revenue": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 12900000.0,
-      "2025-06-30 00:00:00": 13267000.0,
-      "2025-09-30 00:00:00": 13621000.0,
-      "2025-12-31 00:00:00": 14049000.0,
-      "2026-03-31 00:00:00": 2147000.0
+      "2025-06-30": null,
+      "2025-09-30": 13621000.0,
+      "2025-12-31": 14049000.0,
+      "2026-03-31": 2147000.0,
+      "2026-06-30": 15014000.0,
+      "2026-09-30": 15451000.0
     },
-    "revenue_qoq_change": -84.71777350701117,
-    "revenue_yoy_change": -83.35658914728683,
-    "quarterly_eps": {
-      "2024-12-31 00:00:00": NaN,
-      "2025-03-31 00:00:00": 0.05,
-      "2025-06-30 00:00:00": 0.06,
-      "2025-09-30 00:00:00": 0.05,
-      "2025-12-31 00:00:00": 0.07,
-      "2026-03-31 00:00:00": -0.39
-    },
-    "eps_qoq_change": -657.1428571428571,
-    "eps_yoy_change": -879.9999999999999,
-    "inventory_breakdown_available": false
+    "quarterly_eps": {},
+    "quarterly_inventory": {},
+    "margin_change": null,
+    "operating_margin_yoy_change": null,
+    "inventory_to_sales_ratio": null,
+    "fcf_margin": 5.739268339726967,
+    "net_debt": -70502000.0,
+    "debt_to_assets": 3.0478283188805766,
+    "ticker": "RVSB"
   },
-  "fetched_at": "2026-07-22T15:16:27.189592"
+  "fetched_at": "2026-12-24T16:54:31.880245"
 }

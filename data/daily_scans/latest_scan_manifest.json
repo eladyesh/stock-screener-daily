@@ -1,42 +1,41 @@
 {
-  "generated_at": "2026-12-23T17:21:47.655946+00:00",
-  "github_run_id": "51373175353",
+  "generated_at": "2026-12-24T17:16:38.722723+00:00",
+  "github_run_id": "51617295943",
   "github_run_attempt": "1",
-  "report_sha256": "54528ac2f45bb9876c84c9df0ec01bfa0e879181233e657afad4a676d7f277d3",
-  "universe": 5524,
-  "analyzed": 2712,
+  "report_sha256": "158806086aab0d1619ae8d4999bdfe744aad06a8e9b635e1f8f7b979b76bb469",
+  "universe": 5521,
+  "analyzed": 2711,
   "error_rate": 0.0,
-  "buy_signals": 9,
-  "sell_signals": 853,
+  "buy_signals": 11,
+  "sell_signals": 855,
   "price_dates": [
-    "2026-12-21",
-    "2026-12-22"
+    "2026-12-23"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-23T15:48:54.147448+00:00",
+    "fetched_at": "2026-12-24T15:43:15.765175+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5586
+        "rows": 5585
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7726
+        "rows": 7718
       }
     },
     "complete": true,
-    "included": 5524,
-    "excluded": 7788,
+    "included": 5521,
+    "excluded": 7782,
     "reason_counts": {
-      "exchange_traded_fund": 5891,
-      "common_equity": 5484,
-      "unit": 309,
+      "exchange_traded_fund": 5885,
+      "common_equity": 5481,
+      "unit": 308,
       "warrant": 442,
       "right": 135,
-      "preferred": 456,
+      "preferred": 457,
       "debt": 184,
       "fund_by_name": 278,
       "unspecified_depositary_security": 3,
@@ -51,26 +50,28 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 23,
-      "cache_hits": 65,
+      "calls": 0,
+      "cache_hits": 88,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5524,
+    "scan_requested_count": 5521,
     "test_mode": false
   },
   "research_enriched": 40,
   "research_rankings": {
     "weeks_to_months": [
       "ZIM",
+      "PUBM",
       "HAE",
-      "ARGX",
-      "THC"
+      "DIS",
+      "CON"
     ],
     "months_to_18m": [
-      "DCTH",
-      "CORT",
       "ZIM",
+      "DCTH",
+      "ECO",
+      "HAE",
       "ASND"
     ]
   },

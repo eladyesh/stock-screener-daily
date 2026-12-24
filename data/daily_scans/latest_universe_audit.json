@@ -1,27 +1,27 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-23T15:48:54.147448+00:00",
+  "fetched_at": "2026-12-24T15:43:15.765175+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5586
+      "rows": 5585
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7726
+      "rows": 7718
     }
   },
   "complete": true,
-  "included": 5524,
-  "excluded": 7788,
+  "included": 5521,
+  "excluded": 7782,
   "reason_counts": {
-    "exchange_traded_fund": 5891,
-    "common_equity": 5484,
-    "unit": 309,
+    "exchange_traded_fund": 5885,
+    "common_equity": 5481,
+    "unit": 308,
     "warrant": 442,
     "right": 135,
-    "preferred": 456,
+    "preferred": 457,
     "debt": 184,
     "fund_by_name": 278,
     "unspecified_depositary_security": 3,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 40,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 65,
+    "calls": 0,
+    "cache_hits": 88,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -5318,33 +5318,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "BCCQ",
-      "symbol": "BCCQ",
-      "name": "Bleichroeder Acquisition Corp. III - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "BCCQU",
-      "symbol": "BCCQU",
-      "name": "Bleichroeder Acquisition Corp. III - Units",
-      "included": false,
-      "reason": "unit",
-      "directory_reason": "unit"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "BCCQW",
-      "symbol": "BCCQW",
-      "name": "Bleichroeder Acquisition Corp. III - Warrant",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "BCDA",
       "symbol": "BCDA",
       "name": "BioCardia, Inc. - Common Stock",
@@ -7034,15 +7007,6 @@
       "included": false,
       "reason": "unit",
       "directory_reason": "unit"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "BRAG",
-      "symbol": "BRAG",
-      "name": "Bragg Gaming Group Inc. - Common Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -9165,7 +9129,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -23657,6 +23621,33 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "IPXX",
+      "symbol": "IPXX",
+      "name": "Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "IPXXU",
+      "symbol": "IPXXU",
+      "name": "Inflection Point Mach X Bleichroeder Corp - Units",
+      "included": false,
+      "reason": "unit",
+      "directory_reason": "unit"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "IPXXW",
+      "symbol": "IPXXW",
+      "name": "Inflection Point Mach X Bleichroeder Corp - Warrant",
+      "included": false,
+      "reason": "warrant",
+      "directory_reason": "warrant"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "IQ",
       "symbol": "IQ",
       "name": "iQIYI, Inc. - American Depositary Shares",
@@ -28842,7 +28833,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -32252,6 +32243,15 @@
       "included": false,
       "reason": "warrant",
       "directory_reason": "warrant"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "OAKH",
+      "symbol": "OAKH",
+      "name": "Oak Hill Bio Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -37505,15 +37505,6 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "RACC",
-      "symbol": "RACC",
-      "name": "Research Alliance Corporation III - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "nasdaqlisted",
@@ -47979,7 +47970,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -52279,7 +52270,7 @@
       "source": "otherlisted",
       "directory_symbol": "AIN",
       "symbol": "AIN",
-      "name": "Albany International Corporation Common Stock",
+      "name": "Albany Innovative Materials, Inc. Class A Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -52994,15 +52985,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "AMKL",
-      "symbol": "AMKL",
-      "name": "Defiance Daily Target 2X Long AMKR ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "AMKX",
       "symbol": "AMKX",
       "name": "Corgi AMKR 2x Daily ETF",
@@ -53069,15 +53051,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "AMPU",
-      "symbol": "AMPU",
-      "name": "Defiance Daily Target 2X Long AMPX ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -54539,15 +54512,6 @@
       "directory_symbol": "ASTX",
       "symbol": "ASTX",
       "name": "Tradr 2X Long ASTS Daily ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "ASTY",
-      "symbol": "ASTY",
-      "name": "Defiance Daily Target 2X Long ASTS ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -56887,28 +56851,19 @@
       "source": "otherlisted",
       "directory_symbol": "BEP",
       "symbol": "BEP",
-      "name": "Brookfield Renewable Partners L.P. Limited Partnership Units",
-      "included": false,
-      "reason": "unit",
-      "directory_reason": "unit"
+      "name": "Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "BEP$A",
-      "symbol": "BEP$A",
+      "directory_symbol": "BEPF$A",
+      "symbol": "BEPF$A",
       "name": "Brookfield Renewable Partners L.P. 5.25% Class A Preferred Limited Partnership Units, Series 17",
       "included": false,
       "reason": "unit",
       "directory_reason": "unit"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "BEPC",
-      "symbol": "BEPC",
-      "name": "Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -60036,7 +59991,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -60347,15 +60302,6 @@
       "directory_symbol": "CAAP",
       "symbol": "CAAP",
       "name": "Corporacion America Airports SA Common Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "CABO",
-      "symbol": "CABO",
-      "name": "Cable One, Inc. Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -61977,7 +61923,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65784,7 +65730,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74493,7 +74439,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75894,7 +75840,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79509,7 +79455,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -80019,7 +79965,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -86154,7 +86100,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -88077,7 +88023,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -89270,15 +89216,6 @@
       "directory_symbol": "LVS",
       "symbol": "LVS",
       "name": "Las Vegas Sands Corp. Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "LVWR",
-      "symbol": "LVWR",
-      "name": "LiveWire Group, Inc. Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -94953,7 +94890,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95796,7 +95733,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -97163,15 +97100,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "OSSL",
-      "symbol": "OSSL",
-      "name": "Defiance Daily Target 2X Long OSS ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "OSTX",
       "symbol": "OSTX",
       "name": "OS Therapies Incorporated Common Stock",
@@ -97365,7 +97293,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97524,7 +97452,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97647,7 +97575,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -101307,7 +101235,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -104735,6 +104663,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "RWT$B",
+      "symbol": "RWT$B",
+      "name": "Redwood Trust, Inc. 12.00% Junior Series B Participating Cumulative Redeemable Preferred Stock",
+      "included": false,
+      "reason": "preferred",
+      "directory_reason": "preferred"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "RWTN",
       "symbol": "RWTN",
       "name": "Redwood Trust, Inc. 9.125% Senior Notes Due 2029",
@@ -105189,7 +105126,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -108540,7 +108477,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -111543,7 +111480,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112419,7 +112356,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -116339,15 +116276,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "VELL",
-      "symbol": "VELL",
-      "name": "Defiance Daily Target 2X Long VELO ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "VEM",
       "symbol": "VEM",
       "name": "Virtus Emerging Markets Dividend ETF",
@@ -116406,7 +116334,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-23T15:48:28.638254+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -119138,15 +119066,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "WYFL",
-      "symbol": "WYFL",
-      "name": "Defiance Daily Target 2X Long WYFI ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -121963,6 +121882,6 @@
       "directory_reason": "test_issue"
     }
   ],
-  "scan_requested_count": 5524,
+  "scan_requested_count": 5521,
   "test_mode": false
 }
