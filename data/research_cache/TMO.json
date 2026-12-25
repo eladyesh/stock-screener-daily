@@ -1,24 +1,20 @@
 {
   "schema_version": 1,
   "ticker": "TMO",
-  "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+  "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
   "metrics": {
     "revenue_yoy_change": 9.126056464664622,
     "revenue_qoq_change": 1.192262798065702,
-    "eps_yoy_change": 8.665105386416872,
-    "eps_qoq_change": -0.8547008547008517,
-    "latest_eps": 4.64,
     "gross_margin": 42.275685919090385,
     "operating_margin": 20.28507868501277,
     "net_margin": 14.179780835461811,
     "inventory_yoy_change": -1.7754569190600478,
     "inventory_qoq_change": 0.2843433445886001,
-    "shares_yoy_change": -1.851851851851849,
     "free_cash_flow_ttm": 7596000000.0,
     "operating_cash_flow_ttm": 9324000000.0,
     "revenue_ttm": 47351000000.0,
     "net_income_ttm": 7072000000.0,
-    "ebitda_ttm": 12542000000.0,
+    "ebitda_ttm": 12921000000.0,
     "total_debt": 41370000000.0,
     "cash": 6061000000.0,
     "total_assets": 114233000000.0,
@@ -27,290 +23,266 @@
     "inventory_to_sales_ratio": 0.46494191315811156,
     "fcf_margin": 16.04189985427974,
     "net_debt": 35309000000.0,
-    "net_debt_to_ebitda": 2.8152607239674694,
+    "net_debt_to_ebitda": 2.732683228852256,
     "debt_to_assets": 36.215454378332005,
-    "market_cap": 260976558080.0,
-    "enterprise_value": 301365952512.0,
-    "forward_pe": 25.352057,
-    "trailing_pe": 37.14979,
-    "ev_ebitda": 24.841,
-    "fcf_yield": 2.9106062459722972,
-    "eps_fy0": 25.28017,
-    "revenue_fy0": 48007607360.0,
-    "analysts_fy0": 27.0,
-    "eps_fy1": 27.78315,
-    "revenue_fy1": 50537751720.0,
-    "analysts_fy1": 27.0,
-    "forward_eps_growth": 9.900961900177109,
-    "forward_revenue_growth": 5.270298811242413,
-    "eps_revision_30d": 0.8526857422885392,
-    "eps_revision_90d": 0.9900849739938211,
+    "market_cap": 269835599872.0,
+    "enterprise_value": 305278582784.0,
+    "forward_pe": 26.209509,
+    "trailing_pe": 38.41087,
+    "ev_ebitda": 25.163,
+    "fcf_yield": 2.8150473857427487,
+    "eps_fy0": 25.27596,
+    "revenue_fy0": 47999084380.0,
+    "analysts_fy0": 30.0,
+    "eps_fy1": 27.78751,
+    "revenue_fy1": 50522608760.0,
+    "analysts_fy1": 30.0,
+    "forward_eps_growth": 9.936516753468517,
+    "forward_revenue_growth": 5.257442746244312,
+    "eps_revision_30d": 0.003706838721573291,
+    "eps_revision_90d": 0.8878856883936859,
     "eps_surprise_pct": 4.3262600753710245,
-    "days_to_earnings": 77.0
+    "days_to_earnings": 34.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/financials/",
-      "retrieved_at": "2026-11-12T18:23:17.407708+00:00",
+      "retrieved_at": "2026-12-25T17:18:25.852518+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/key-statistics/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/analysis/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": "2026-09-30 00:00:00"
     },
     "days_to_earnings": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/TMO/calendar/",
-      "retrieved_at": "2026-11-12T18:22:37.562660+00:00",
+      "retrieved_at": "2026-12-25T17:18:19.587104+00:00",
       "period": null
     }
   },
@@ -331,51 +303,51 @@
   },
   "news": [
     {
-      "title": "What Are Corning Investors Betting On?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/corning-investors-betting-175940584.html",
-      "published_at": "2026-11-12T17:59:40+00:00",
+      "title": "Thermo Fisher (TMO) Stock May Trade At A Premium On Clinical Trial Growth News",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-tmo-stock-may-020758980.html",
+      "published_at": "2026-12-25T02:07:58+00:00",
       "categories": []
     },
     {
-      "title": "Is Thermo Fisher Scientific (TMO) Reasonable After Its $5 Billion Buyback?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-reasonable-161241336.html",
-      "published_at": "2026-11-12T16:12:41+00:00",
+      "title": "Thermo Fisher Scientific (TMO) Index Addition And Bioproduction Growth Put Fair Value Back In Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-index-191151833.html",
+      "published_at": "2026-12-24T19:11:51+00:00",
       "categories": []
     },
     {
-      "title": "Thermo Fisher Scientific (TMO), Why Is It Back In The Spotlight?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-why-151117791.html",
-      "published_at": "2026-11-12T15:11:17+00:00",
+      "title": "Missed Thermo Fisher Scientific (TMO)'s Rally? What Holders Had To Believe",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/missed-thermo-fisher-scientific-tmo-180911183.html",
+      "published_at": "2026-12-24T18:09:11+00:00",
       "categories": []
     },
     {
-      "title": "Cell Culture Protein Surface Coating - Global Strategic Business Report 2026: Capitalize on the $2.1B Market by 2032 as Corning, Merck, Sartorius and Thermo Fisher Accelerate Competition",
-      "url": "https://finance.yahoo.com/healthcare/articles/cell-culture-protein-surface-coating-150100836.html",
-      "published_at": "2026-11-12T15:01:00+00:00",
+      "title": "Here's How Much You'd Have If You Invested $1000 in Thermo Fisher Scientific a Decade Ago",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/heres-much-youd-invested-1000-123002904.html",
+      "published_at": "2026-12-24T12:30:02+00:00",
       "categories": []
     },
     {
-      "title": "Cell Lysis / Cell Fractionation - Global Strategic Business Report 2026: Capture the $4.5 Billion Market by 2032 | Features Competitive Intelligence on Thermo Fisher, Beckman Coulter, Bio-Rad, Qiagen and Merck",
-      "url": "https://finance.yahoo.com/healthcare/articles/cell-lysis-cell-fractionation-global-150000713.html",
-      "published_at": "2026-11-12T15:00:00+00:00",
+      "title": "Thermo Fisher Scientific (TMO) Stock Fair Value Edges Higher After Bullish Analyst Revisions",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/thermo-fisher-scientific-tmo-stock-100835826.html",
+      "published_at": "2026-12-24T10:08:35+00:00",
       "categories": []
     },
     {
-      "title": "Single-Use Bioprocessing - Global Strategic Business Report 2026: Capitalize on 13.4% CAGR to $47.7B by 2032, Featuring Profiles of Danaher, Thermo Fisher Scientific, 3M, and Eppendorf",
-      "url": "https://finance.yahoo.com/healthcare/articles/single-bioprocessing-global-strategic-business-145400617.html",
-      "published_at": "2026-11-12T14:54:00+00:00",
+      "title": "How One Lab Order Can Lead to Years of Sales for Thermo Fisher (TMO)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/one-lab-order-lead-years-233226936.html",
+      "published_at": "2026-12-23T23:32:26+00:00",
       "categories": []
     },
     {
-      "title": "Biomatter Raises $18M Series A to Scale Its AI-Powered Enzyme Design for Global Industry Leaders",
-      "url": "https://finance.yahoo.com/technology/ai/articles/biomatter-raises-18m-series-scale-050000709.html",
-      "published_at": "2026-11-12T05:00:00+00:00",
+      "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html",
+      "published_at": "2026-12-23T23:32:01+00:00",
       "categories": []
     },
     {
-      "title": "Could You Have Seen The Run In Guardant Health Stock Coming?",
-      "url": "https://finance.yahoo.com/healthcare/articles/could-seen-run-guardant-health-213416623.html",
-      "published_at": "2026-11-11T21:34:16+00:00",
+      "title": "Clinical Trials Optimization Market Forecast to Grow from $2.54 Billion (2026) to $6.53 Billion by 2031, Profiling IQVIA, ICON, Thermo Fisher Scientific & 17 Other Key Players",
+      "url": "https://finance.yahoo.com/healthcare/articles/clinical-trials-optimization-market-forecast-155700619.html",
+      "published_at": "2026-12-23T15:57:00+00:00",
       "categories": []
     }
   ],
@@ -398,24 +370,24 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-12T18:23:17.407708+00:00",
+    "fetch_date": "2026-12-25T17:18:25.852518+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 9.126056464664622,
     "revenue_qoq_change": 1.192262798065702,
-    "eps_yoy_change": 8.665105386416872,
-    "eps_qoq_change": -0.8547008547008517,
-    "latest_eps": 4.64,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 42.275685919090385,
     "operating_margin": 20.28507868501277,
     "net_margin": 14.179780835461811,
     "inventory_yoy_change": -1.7754569190600478,
     "inventory_qoq_change": 0.2843433445886001,
-    "shares_yoy_change": -1.851851851851849,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 7596000000.0,
     "operating_cash_flow_ttm": 9324000000.0,
     "revenue_ttm": 47351000000.0,
     "net_income_ttm": 7072000000.0,
-    "ebitda_ttm": 12542000000.0,
+    "ebitda_ttm": 12921000000.0,
     "total_debt": 41370000000.0,
     "cash": 6061000000.0,
     "total_assets": 114233000000.0,
@@ -427,13 +399,7 @@
       "2026-06-30": 11994000000.0,
       "2026-09-30": 12137000000.0
     },
-    "quarterly_eps": {
-      "2025-09-30": 4.27,
-      "2025-12-31": 5.21,
-      "2026-03-31": 4.43,
-      "2026-06-30": 4.68,
-      "2026-09-30": 4.64
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-03-31": null,
       "2025-06-30": null,
@@ -448,7 +414,7 @@
     "inventory_to_sales_ratio": 0.46494191315811156,
     "fcf_margin": 16.04189985427974,
     "net_debt": 35309000000.0,
-    "net_debt_to_ebitda": 2.8152607239674694,
+    "net_debt_to_ebitda": 2.732683228852256,
     "debt_to_assets": 36.215454378332005
   },
   "currency": "USD",
@@ -461,11 +427,11 @@
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 1,
+      "prior_observations": 2,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 1,
+      "prior_observations": 2,
       "required": 20
     }
   }
