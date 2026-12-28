@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T16:55:20.134239+00:00",
-  "github_run_id": "52129378367",
+  "generated_at": "2026-12-28T20:36:25.288234+00:00",
+  "github_run_id": "52364172994",
   "github_run_attempt": "1",
-  "report_sha256": "bd1f9f7620baf2860eae4355a744519746d4e6a81b013518c1c6b1d9e80dd817",
+  "report_sha256": "fb5946e6e75d6e0b85c8da02e6a8497df560757388abbcd0a634127853b6e4ad",
   "universe": 5521,
-  "analyzed": 2703,
+  "analyzed": 2705,
   "error_rate": 0.0,
   "buy_signals": 16,
   "sell_signals": 836,
@@ -15,25 +15,25 @@
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-27T15:22:21.465455+00:00",
+    "fetched_at": "2026-12-28T19:03:23.780755+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5585
+        "rows": 5584
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7718
+        "rows": 7716
       }
     },
     "complete": true,
     "included": 5521,
-    "excluded": 7782,
+    "excluded": 7779,
     "reason_counts": {
-      "exchange_traded_fund": 5885,
+      "exchange_traded_fund": 5884,
       "common_equity": 5481,
-      "unit": 308,
-      "warrant": 442,
+      "unit": 307,
+      "warrant": 441,
       "right": 135,
       "preferred": 457,
       "debt": 184,
@@ -73,8 +73,8 @@
     ],
     "months_to_18m": [
       "SEZL",
-      "ZIM",
       "DCTH",
+      "ZIM",
       "CORT",
       "ASND",
       "HAE"
