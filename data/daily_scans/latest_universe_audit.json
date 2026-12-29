@@ -1,28 +1,28 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-28T19:03:23.780755+00:00",
+  "fetched_at": "2026-12-29T16:32:59.456619+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5584
+      "rows": 5580
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7716
+      "rows": 7719
     }
   },
   "complete": true,
   "included": 5521,
-  "excluded": 7779,
+  "excluded": 7778,
   "reason_counts": {
-    "exchange_traded_fund": 5884,
+    "exchange_traded_fund": 5886,
     "common_equity": 5481,
-    "unit": 307,
-    "warrant": 441,
+    "unit": 306,
+    "warrant": 440,
     "right": 135,
     "preferred": 457,
-    "debt": 184,
+    "debt": 183,
     "fund_by_name": 278,
     "unspecified_depositary_security": 3,
     "profile_supported_equity": 40,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 40,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 65,
+    "calls": 0,
+    "cache_hits": 88,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -2621,6 +2621,15 @@
       "directory_symbol": "AMBR",
       "symbol": "AMBR",
       "name": "Amber International Holding Limited - American Depositary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "AMBX",
+      "symbol": "AMBX",
+      "name": "Ambros Therapeutics, Inc.  - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -9138,7 +9147,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -14180,6 +14189,24 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "EIGQ",
+      "symbol": "EIGQ",
+      "name": "EigenQ Holdings, Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "EIGQW",
+      "symbol": "EIGQW",
+      "name": "EigenQ Holdings, Inc. - Warrants",
+      "included": false,
+      "reason": "warrant",
+      "directory_reason": "warrant"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "EIKN",
       "symbol": "EIKN",
       "name": "Eikon Therapeutics, Inc. - Common Stock",
@@ -15776,15 +15803,6 @@
       "directory_symbol": "FBLA",
       "symbol": "FBLA",
       "name": "FB Bancorp, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "FBLG",
-      "symbol": "FBLG",
-      "name": "FibroBiologics, Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -19202,6 +19220,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "GLTK",
+      "symbol": "GLTK",
+      "name": "GlobalTech Corporation - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "GLUE",
       "symbol": "GLUE",
       "name": "Monte Rosa Therapeutics, Inc. - Common Stock",
@@ -21227,15 +21254,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "HOWL",
-      "symbol": "HOWL",
-      "name": "Werewolf Therapeutics, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "HOYY",
       "symbol": "HOYY",
       "name": "GraniteShares YieldBOOST HOOD ETF",
@@ -21425,15 +21443,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "HTCO",
-      "symbol": "HTCO",
-      "name": "High-Trend International Group - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "HTCR",
       "symbol": "HTCR",
       "name": "Heartcore Enterprises, Inc. - Common Stock",
@@ -21455,6 +21464,15 @@
       "directory_symbol": "HTHT",
       "symbol": "HTHT",
       "name": "H World Group Limited - American Depositary Shares",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
+      "directory_symbol": "HTI",
+      "symbol": "HTI",
+      "name": "High-Trend International Group - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -28842,7 +28860,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -39290,15 +39308,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "RWAYL",
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. - 7.50% Notes due 2027",
-      "included": false,
-      "reason": "debt",
-      "directory_reason": "debt"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "RWAYM",
       "symbol": "RWAYM",
       "name": "Runway Growth Finance Corp. - 7.75% Notes Due 2031",
@@ -40984,7 +40993,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "SLBT",
       "symbol": "SLBT",
-      "name": "SL Science Holding Limited - Ordinary Shares",
+      "name": "SL Science Holding Limited - Class A Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -41345,15 +41354,6 @@
       "directory_symbol": "SMTC",
       "symbol": "SMTC",
       "name": "Semtech Corporation - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "SMTI",
-      "symbol": "SMTI",
-      "name": "Sanara MedTech Inc. - Common Stock",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -42797,33 +42797,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "SVAQ",
-      "symbol": "SVAQ",
-      "name": "Silicon Valley Acquisition Corp. - Class A Ordinary Shares",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "SVAQU",
-      "symbol": "SVAQU",
-      "name": "Silicon Valley Acquisition Corp. - Units",
-      "included": false,
-      "reason": "unit",
-      "directory_reason": "unit"
-    },
-    {
-      "source": "nasdaqlisted",
-      "directory_symbol": "SVAQW",
-      "symbol": "SVAQW",
-      "name": "Silicon Valley Acquisition Corp. - Warrants",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
     },
     {
       "source": "nasdaqlisted",
@@ -47579,15 +47552,6 @@
     },
     {
       "source": "nasdaqlisted",
-      "directory_symbol": "VRNS",
-      "symbol": "VRNS",
-      "name": "Varonis Systems, Inc. - Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
-    },
-    {
-      "source": "nasdaqlisted",
       "directory_symbol": "VRRM",
       "symbol": "VRRM",
       "name": "Verra Mobility Corporation - Class A Common Stock",
@@ -47961,7 +47925,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -59982,7 +59946,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -60656,6 +60620,15 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "CBIF",
+      "symbol": "CBIF",
+      "name": "Manning & Napier Callodine BDC Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -61914,7 +61887,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65712,7 +65685,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74412,7 +74385,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75813,7 +75786,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79428,7 +79401,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -79938,7 +79911,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -86073,7 +86046,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -86141,6 +86114,15 @@
       "directory_symbol": "KBR",
       "symbol": "KBR",
       "name": "KBR, Inc. Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "KBR.V",
+      "symbol": "KBR-V",
+      "name": "KBR, Inc. Common Stock When-Issued",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -87996,7 +87978,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -94863,7 +94845,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -95706,7 +95688,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -97266,7 +97248,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97425,7 +97407,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97548,7 +97530,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -101208,7 +101190,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -104420,15 +104402,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "RTAI",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "RTO",
       "symbol": "RTO",
       "name": "Rentokil Initial plc American Depositary Shares (each representing five (5) Ordinary Shares)",
@@ -105099,7 +105072,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -107492,15 +107465,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "SLND.W",
-      "symbol": "SLND-W",
-      "name": "Southland Holdings, Inc. Warrants",
-      "included": false,
-      "reason": "warrant",
-      "directory_reason": "warrant"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "SLNZ",
       "symbol": "SLNZ",
       "name": "TCW Senior Loan ETF",
@@ -108450,7 +108414,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -108725,6 +108689,15 @@
       "directory_symbol": "SPDG",
       "symbol": "SPDG",
       "name": "State Street SPDR Portfolio S&P Sector Neutral Dividend ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SPDI",
+      "symbol": "SPDI",
+      "name": "SP Funds Equity Income ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -109157,6 +109130,15 @@
       "directory_symbol": "SPUC",
       "symbol": "SPUC",
       "name": "Simplify US Equity Income ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "SPUR",
+      "symbol": "SPUR",
+      "name": "SP Funds S&P U.S. Small Cap ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
@@ -111453,7 +111435,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112329,7 +112311,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -114314,6 +114296,15 @@
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "TZIC.V",
+      "symbol": "TZIC-V",
+      "name": "Trinzic, Inc. Common Stock When-Issued",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -116307,7 +116298,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-28T19:02:56.715673+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",

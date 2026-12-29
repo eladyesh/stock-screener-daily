@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-28T20:36:25.288234+00:00",
-  "github_run_id": "52364172994",
+  "generated_at": "2026-12-29T18:06:28.089126+00:00",
+  "github_run_id": "52564666224",
   "github_run_attempt": "1",
-  "report_sha256": "fb5946e6e75d6e0b85c8da02e6a8497df560757388abbcd0a634127853b6e4ad",
+  "report_sha256": "1924b7e530caaa3560a4cfde413f55966366bfb5cba60da652f0f1e9b5e9e1e8",
   "universe": 5521,
   "analyzed": 2705,
   "error_rate": 0.0,
-  "buy_signals": 16,
-  "sell_signals": 836,
+  "buy_signals": 15,
+  "sell_signals": 878,
   "price_dates": [
-    "2026-12-24"
+    "2026-12-28"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-28T19:03:23.780755+00:00",
+    "fetched_at": "2026-12-29T16:32:59.456619+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5584
+        "rows": 5580
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7716
+        "rows": 7719
       }
     },
     "complete": true,
     "included": 5521,
-    "excluded": 7779,
+    "excluded": 7778,
     "reason_counts": {
-      "exchange_traded_fund": 5884,
+      "exchange_traded_fund": 5886,
       "common_equity": 5481,
-      "unit": 307,
-      "warrant": 441,
+      "unit": 306,
+      "warrant": 440,
       "right": 135,
       "preferred": 457,
-      "debt": 184,
+      "debt": 183,
       "fund_by_name": 278,
       "unspecified_depositary_security": 3,
       "profile_supported_equity": 40,
@@ -50,8 +50,8 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 23,
-      "cache_hits": 65,
+      "calls": 0,
+      "cache_hits": 88,
       "deferred": 0,
       "provider_blocked": false
     },
@@ -62,19 +62,15 @@
   "research_rankings": {
     "weeks_to_months": [
       "ZIM",
-      "SEZL",
       "HAE",
-      "PLMR",
       "TKO",
       "DIS",
-      "CON",
       "V",
-      "MA"
+      "GKOS"
     ],
     "months_to_18m": [
-      "SEZL",
-      "DCTH",
       "ZIM",
+      "DCTH",
       "CORT",
       "ASND",
       "HAE"
