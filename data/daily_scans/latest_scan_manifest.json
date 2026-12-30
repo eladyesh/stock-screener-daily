@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T18:06:28.089126+00:00",
-  "github_run_id": "52564666224",
+  "generated_at": "2026-12-30T18:29:01.303852+00:00",
+  "github_run_id": "52787817408",
   "github_run_attempt": "1",
-  "report_sha256": "1924b7e530caaa3560a4cfde413f55966366bfb5cba60da652f0f1e9b5e9e1e8",
-  "universe": 5521,
-  "analyzed": 2705,
+  "report_sha256": "39f5d6ed4dd8086799f9285fa570d4900bcba23b2c89c8c87628f7c4a17368c2",
+  "universe": 5520,
+  "analyzed": 2699,
   "error_rate": 0.0,
   "buy_signals": 15,
-  "sell_signals": 878,
+  "sell_signals": 903,
   "price_dates": [
-    "2026-12-28"
+    "2026-12-29"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-29T16:32:59.456619+00:00",
+    "fetched_at": "2026-12-30T16:56:12.658999+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5580
+        "rows": 5576
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7719
+        "rows": 7718
       }
     },
     "complete": true,
-    "included": 5521,
-    "excluded": 7778,
+    "included": 5520,
+    "excluded": 7774,
     "reason_counts": {
-      "exchange_traded_fund": 5886,
-      "common_equity": 5481,
+      "exchange_traded_fund": 5887,
+      "common_equity": 5480,
       "unit": 306,
       "warrant": 440,
       "right": 135,
-      "preferred": 457,
-      "debt": 183,
+      "preferred": 456,
+      "debt": 179,
       "fund_by_name": 278,
       "unspecified_depositary_security": 3,
       "profile_supported_equity": 40,
@@ -50,12 +50,12 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 0,
-      "cache_hits": 88,
+      "calls": 23,
+      "cache_hits": 65,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5521,
+    "scan_requested_count": 5520,
     "test_mode": false
   },
   "research_enriched": 40,
@@ -63,17 +63,18 @@
     "weeks_to_months": [
       "ZIM",
       "HAE",
-      "TKO",
       "DIS",
+      "AXGN",
       "V",
-      "GKOS"
+      "MA",
+      "PBA"
     ],
     "months_to_18m": [
       "ZIM",
       "DCTH",
       "CORT",
-      "ASND",
-      "HAE"
+      "HAE",
+      "ASND"
     ]
   },
   "strategy_version": "multifactor-v3"
