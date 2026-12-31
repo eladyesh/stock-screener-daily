@@ -1,15 +1,15 @@
 {
   "policy_version": "common-equity-v3",
   "mode": "exchange_directories",
-  "fetched_at": "2026-12-30T16:56:12.658999+00:00",
+  "fetched_at": "2026-12-31T16:26:00.627063+00:00",
   "sources": {
     "nasdaqlisted": {
       "status": "ok",
-      "rows": 5576
+      "rows": 5577
     },
     "otherlisted": {
       "status": "ok",
-      "rows": 7718
+      "rows": 7717
     }
   },
   "complete": true,
@@ -36,8 +36,8 @@
   "resolved_by_profile": 40,
   "unresolved_security_types": 23,
   "profile_resolution": {
-    "calls": 23,
-    "cache_hits": 65,
+    "calls": 0,
+    "cache_hits": 88,
     "deferred": 0,
     "provider_blocked": false
   },
@@ -9147,7 +9147,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CDZIP",
           "quoteType": "EQUITY",
@@ -26177,6 +26177,15 @@
     },
     {
       "source": "nasdaqlisted",
+      "directory_symbol": "LGCY",
+      "symbol": "LGCY",
+      "name": "Legacy Education Inc. - Common Stock",
+      "included": true,
+      "reason": "common_equity",
+      "directory_reason": "common_equity"
+    },
+    {
+      "source": "nasdaqlisted",
       "directory_symbol": "LGDS",
       "symbol": "LGDS",
       "name": "JPMorgan Fundamental Data Science Large Growth ETF",
@@ -28851,7 +28860,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "MNSBP",
           "quoteType": "EQUITY",
@@ -41002,7 +41011,7 @@
       "source": "nasdaqlisted",
       "directory_symbol": "SLGL",
       "symbol": "SLGL",
-      "name": "Sol-Gel Technologies Ltd. - Ordinary Shares",
+      "name": "Sol-Gel Therapeutics Ltd. - Ordinary Shares",
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
@@ -47889,7 +47898,7 @@
         "reason": "unspecified_depositary_security",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "WAFDP",
           "quoteType": "EQUITY",
@@ -52106,6 +52115,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "AIDI",
+      "symbol": "AIDI",
+      "name": "Vident International Equity Strategy ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "AIED",
       "symbol": "AIED",
       "name": "Defiance LLM Catalyst Momentum ETF",
@@ -53900,6 +53918,15 @@
     },
     {
       "source": "otherlisted",
+      "directory_symbol": "ARKH",
+      "symbol": "ARKH",
+      "name": "ARK Biotech Innovation ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
       "directory_symbol": "ARKI",
       "symbol": "ARKI",
       "name": "ARK DIET Q2 Buffer ETF",
@@ -54749,6 +54776,24 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "AUSB",
+      "symbol": "AUSB",
+      "name": "Vident U.S. Bond Strategy ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
+    },
+    {
+      "source": "otherlisted",
+      "directory_symbol": "AUSE",
+      "symbol": "AUSE",
+      "name": "Vident U.S. Equity Strategy ETF",
+      "included": false,
+      "reason": "exchange_traded_fund",
+      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -59901,7 +59946,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "BVN",
           "quoteType": "EQUITY",
@@ -61842,7 +61887,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "CHT",
           "quoteType": "EQUITY",
@@ -65640,7 +65685,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "DDT",
           "quoteType": "EQUITY",
@@ -74340,7 +74385,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "FNV",
           "quoteType": "EQUITY",
@@ -75741,7 +75786,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "GAU",
           "quoteType": "EQUITY",
@@ -79356,7 +79401,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HESM",
           "quoteType": "EQUITY",
@@ -79866,7 +79911,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "HMY",
           "quoteType": "EQUITY",
@@ -86001,7 +86046,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "KB",
           "quoteType": "EQUITY",
@@ -87933,7 +87978,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "LEN-B",
           "quoteType": "EQUITY",
@@ -88076,15 +88121,6 @@
       "included": false,
       "reason": "preferred",
       "directory_reason": "preferred"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "LGCY",
-      "symbol": "LGCY",
-      "name": "Legacy Education Inc. Common Stock",
-      "included": true,
-      "reason": "common_equity",
-      "directory_reason": "common_equity"
     },
     {
       "source": "otherlisted",
@@ -94791,7 +94827,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NRP",
           "quoteType": "EQUITY",
@@ -94943,15 +94979,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "NTEN",
-      "symbol": "NTEN",
-      "name": "ALPS N10 Growth Momentum & Profitability ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -95643,7 +95670,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "NXB",
           "quoteType": "EQUITY",
@@ -97203,7 +97230,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "OVV",
           "quoteType": "EQUITY",
@@ -97362,7 +97389,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAC",
           "quoteType": "EQUITY",
@@ -97485,7 +97512,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PAM",
           "quoteType": "EQUITY",
@@ -101145,7 +101172,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "PYT",
           "quoteType": "EQUITY",
@@ -105027,7 +105054,7 @@
         "reason": "profile_incomplete",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SAR",
           "quoteType": "EQUITY",
@@ -108360,7 +108387,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "SOR",
           "quoteType": "EQUITY",
@@ -111390,7 +111417,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TEO",
           "quoteType": "EQUITY",
@@ -112266,7 +112293,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "TLK",
           "quoteType": "EQUITY",
@@ -115961,15 +115988,6 @@
     },
     {
       "source": "otherlisted",
-      "directory_symbol": "VBND",
-      "symbol": "VBND",
-      "name": "Vident U.S. Bond Strategy ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
       "directory_symbol": "VBR",
       "symbol": "VBR",
       "name": "Vanguard Morningstar Small-Cap Value ETF",
@@ -116253,7 +116271,7 @@
         "reason": "profile_name_mismatch",
         "status": "ok",
         "fetched_at": "2026-12-30T16:55:46.573498+00:00",
-        "cached": false,
+        "cached": true,
         "evidence": {
           "symbol": "VET",
           "quoteType": "EQUITY",
@@ -116522,15 +116540,6 @@
       "included": true,
       "reason": "common_equity",
       "directory_reason": "common_equity"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "VIDI",
-      "symbol": "VIDI",
-      "name": "Vident International Equity Strategy ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
     },
     {
       "source": "otherlisted",
@@ -117452,15 +117461,6 @@
       "directory_symbol": "VUSB",
       "symbol": "VUSB",
       "name": "Vanguard Ultra-Short Bond ETF",
-      "included": false,
-      "reason": "exchange_traded_fund",
-      "directory_reason": "exchange_traded_fund"
-    },
-    {
-      "source": "otherlisted",
-      "directory_symbol": "VUSE",
-      "symbol": "VUSE",
-      "name": "Vident U.S. Equity Strategy ETF",
       "included": false,
       "reason": "exchange_traded_fund",
       "directory_reason": "exchange_traded_fund"

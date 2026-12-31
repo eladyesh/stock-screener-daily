@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-30T18:29:01.303852+00:00",
-  "github_run_id": "52787817408",
+  "generated_at": "2026-12-31T17:59:27.331793+00:00",
+  "github_run_id": "52999225657",
   "github_run_attempt": "1",
-  "report_sha256": "39f5d6ed4dd8086799f9285fa570d4900bcba23b2c89c8c87628f7c4a17368c2",
+  "report_sha256": "5617d506ed49fab0b4cb929862c7f77fdcbcad9073e9c5ba594781e7f893b4a4",
   "universe": 5520,
-  "analyzed": 2699,
+  "analyzed": 2688,
   "error_rate": 0.0,
-  "buy_signals": 15,
-  "sell_signals": 903,
+  "buy_signals": 8,
+  "sell_signals": 1006,
   "price_dates": [
-    "2026-12-29"
+    "2026-12-30"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-30T16:56:12.658999+00:00",
+    "fetched_at": "2026-12-31T16:26:00.627063+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
-        "rows": 5576
+        "rows": 5577
       },
       "otherlisted": {
         "status": "ok",
-        "rows": 7718
+        "rows": 7717
       }
     },
     "complete": true,
@@ -50,8 +50,8 @@
     "resolved_by_profile": 40,
     "unresolved_security_types": 23,
     "profile_resolution": {
-      "calls": 23,
-      "cache_hits": 65,
+      "calls": 0,
+      "cache_hits": 88,
       "deferred": 0,
       "provider_blocked": false
     },
@@ -62,18 +62,14 @@
   "research_rankings": {
     "weeks_to_months": [
       "ZIM",
-      "HAE",
-      "DIS",
       "AXGN",
-      "V",
-      "MA",
       "PBA"
     ],
     "months_to_18m": [
       "ZIM",
       "DCTH",
+      "ECO",
       "CORT",
-      "HAE",
       "ASND"
     ]
   },
