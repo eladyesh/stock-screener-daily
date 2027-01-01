@@ -1,19 +1,15 @@
 {
   "schema_version": 1,
   "ticker": "CRCT",
-  "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+  "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
   "metrics": {
     "revenue_yoy_change": 10.669631594078744,
     "revenue_qoq_change": 20.69104520587388,
-    "eps_yoy_change": 30.000000000000004,
-    "eps_qoq_change": -31.57894736842105,
-    "latest_eps": 0.13,
     "gross_margin": 57.72285311363468,
     "operating_margin": 17.966090911982697,
     "net_margin": 14.760738408032998,
     "inventory_yoy_change": 8.899991845751277,
     "inventory_qoq_change": 38.79650800249428,
-    "shares_yoy_change": -1.1511477878563547,
     "free_cash_flow_ttm": 147612000.0,
     "operating_cash_flow_ttm": 183310000.0,
     "revenue_ttm": 707975000.0,
@@ -29,282 +25,265 @@
     "net_debt": -263263000.0,
     "net_debt_to_ebitda": -1.7258733832003619,
     "debt_to_assets": 1.4508748441758266,
-    "market_cap": 1820509184.0,
-    "enterprise_value": 1476010752.0,
-    "forward_pe": 30.524218,
-    "trailing_pe": 19.863636,
-    "ev_ebitda": 12.882,
-    "fcf_yield": 8.108280985194964,
-    "eps_fy0": 0.454,
-    "revenue_fy0": 714001000.0,
-    "analysts_fy0": 2.0,
-    "eps_fy1": 0.28633,
-    "revenue_fy1": 713911380.0,
+    "market_cap": 2103792256.0,
+    "enterprise_value": 1840529280.0,
+    "forward_pe": 32.97098,
+    "trailing_pe": 22.954546,
+    "ev_ebitda": 17.6,
+    "fcf_yield": 7.016472257610591,
+    "eps_fy0": 0.45267,
+    "revenue_fy0": 713501520.0,
+    "analysts_fy0": 3.0,
+    "eps_fy1": 0.30633,
+    "revenue_fy1": 725100240.0,
     "analysts_fy1": 3.0,
-    "forward_eps_growth": -36.93171806167401,
-    "forward_revenue_growth": -0.01255180314873039,
-    "eps_revision_30d": 21.15685693733338,
-    "eps_revision_90d": 26.509963327884044,
-    "eps_surprise_pct": 186.78579307302007
+    "forward_eps_growth": -32.3281860958314,
+    "forward_revenue_growth": 1.6256055067689346,
+    "eps_revision_30d": 6.984947438270539,
+    "eps_revision_90d": 29.61959971226673,
+    "eps_surprise_pct": 186.78579307302007,
+    "days_to_earnings": 60.0
   },
   "sources": {
     "revenue_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "revenue_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
-      "period": "2026-09-30"
-    },
-    "eps_qoq_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
-      "period": "2026-09-30"
-    },
-    "latest_eps": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "gross_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "operating_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "net_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "inventory_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "inventory_qoq_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
-      "period": "2026-09-30"
-    },
-    "shares_yoy_change": {
-      "provider": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "free_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "operating_cash_flow_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "revenue_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "net_income_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "ebitda_ttm": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "total_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "cash": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "total_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "margin_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "operating_margin_yoy_change": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "inventory_to_sales_ratio": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "fcf_margin": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "net_debt": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "net_debt_to_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "debt_to_assets": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/financials/",
-      "retrieved_at": "2026-11-23T21:49:17.502980+00:00",
+      "retrieved_at": "2027-01-01T18:17:29.636813+00:00",
       "period": "2026-09-30"
     },
     "market_cap": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": null
     },
     "enterprise_value": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": null
     },
     "forward_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": null
     },
     "trailing_pe": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": null
     },
     "ev_ebitda": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": null
     },
     "fcf_yield": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/key-statistics/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "2026-09-30"
     },
     "eps_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "0y"
     },
     "revenue_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "0y"
     },
     "analysts_fy0": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "0y"
     },
     "eps_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y"
     },
     "revenue_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y"
     },
     "analysts_fy1": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y"
     },
     "forward_eps_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y vs 0y"
     },
     "forward_revenue_growth": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y vs 0y"
     },
     "eps_revision_30d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y"
     },
     "eps_revision_90d": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "+1y"
     },
     "eps_surprise_pct": {
       "provider": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CRCT/analysis/",
-      "retrieved_at": "2026-11-23T21:48:33.497285+00:00",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
       "period": "2026-09-30 00:00:00"
+    },
+    "days_to_earnings": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/CRCT/calendar/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": null
     }
   },
   "status": {
@@ -324,15 +303,9 @@
   },
   "news": [
     {
-      "title": "Cricut Insider Sold Shares Worth $1,763,510, According to a Recent SEC Filing",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cricut-insider-sold-shares-worth-230213954.html",
-      "published_at": "2026-11-20T23:02:13+00:00",
-      "categories": []
-    },
-    {
-      "title": "CRCT Stock Rises 58% in 3 Months: Here's What Investors Should Know",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/crct-stock-rises-58-3-150900442.html",
-      "published_at": "2026-11-19T15:09:00+00:00",
+      "title": "Cricut (CRCT) is an Incredible Growth Stock: 3 Reasons Why",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cricut-crct-incredible-growth-stock-164502168.html",
+      "published_at": "2026-12-28T16:45:02+00:00",
       "categories": []
     }
   ],
@@ -360,19 +333,19 @@
   "statements": {
     "schema_version": 2,
     "data_source": "yahoo_finance",
-    "fetch_date": "2026-11-23T21:49:17.502980+00:00",
+    "fetch_date": "2027-01-01T18:17:29.636813+00:00",
     "report_period": "2026-09-30",
     "revenue_yoy_change": 10.669631594078744,
     "revenue_qoq_change": 20.69104520587388,
-    "eps_yoy_change": 30.000000000000004,
-    "eps_qoq_change": -31.57894736842105,
-    "latest_eps": 0.13,
+    "eps_yoy_change": null,
+    "eps_qoq_change": null,
+    "latest_eps": null,
     "gross_margin": 57.72285311363468,
     "operating_margin": 17.966090911982697,
     "net_margin": 14.760738408032998,
     "inventory_yoy_change": 8.899991845751277,
     "inventory_qoq_change": 38.79650800249428,
-    "shares_yoy_change": -1.1511477878563547,
+    "shares_yoy_change": null,
     "free_cash_flow_ttm": 147612000.0,
     "operating_cash_flow_ttm": 183310000.0,
     "revenue_ttm": 707975000.0,
@@ -389,13 +362,7 @@
       "2026-06-30": 156285000.0,
       "2026-09-30": 188622000.0
     },
-    "quarterly_eps": {
-      "2025-09-30": 0.1,
-      "2025-12-31": 0.04,
-      "2026-03-31": 0.1,
-      "2026-06-30": 0.19,
-      "2026-09-30": 0.13
-    },
+    "quarterly_eps": {},
     "quarterly_inventory": {
       "2025-06-30": null,
       "2025-09-30": 134899000.0,
@@ -414,17 +381,19 @@
   },
   "currency": "USD",
   "financial_currency": "USD",
-  "earnings_dates": [],
-  "earnings_date_status": "unknown",
+  "earnings_dates": [
+    "2027-03-02"
+  ],
+  "earnings_date_status": "provider_estimate",
   "insider_source": "https://finance.yahoo.com/quote/CRCT/insider-transactions/",
   "fmp_configured": false,
   "valuation_history": {
     "forward_pe": {
-      "prior_observations": 3,
+      "prior_observations": 4,
       "required": 20
     },
     "ev_ebitda": {
-      "prior_observations": 3,
+      "prior_observations": 4,
       "required": 20
     }
   }

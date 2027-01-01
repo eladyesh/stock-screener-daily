@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "ticker": "EGG",
+  "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+  "metrics": {
+    "market_cap": 384791456.0,
+    "enterprise_value": 372408672.0,
+    "forward_pe": null,
+    "trailing_pe": null,
+    "ev_ebitda": -127.744,
+    "eps_fy0": null,
+    "revenue_fy0": 0.0,
+    "analysts_fy0": null,
+    "eps_fy1": null,
+    "revenue_fy1": 0.0,
+    "analysts_fy1": null,
+    "forward_eps_growth": null,
+    "forward_revenue_growth": null,
+    "eps_revision_30d": null,
+    "eps_revision_90d": null
+  },
+  "sources": {
+    "market_cap": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EGG/key-statistics/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": null
+    },
+    "enterprise_value": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EGG/key-statistics/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": null
+    },
+    "ev_ebitda": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EGG/key-statistics/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": null
+    },
+    "revenue_fy0": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EGG/analysis/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": "0y"
+    },
+    "revenue_fy1": {
+      "provider": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/EGG/analysis/",
+      "retrieved_at": "2027-01-01T18:16:47.137097+00:00",
+      "period": "+1y"
+    }
+  },
+  "status": {
+    "income": "missing",
+    "balance": "ok",
+    "cashflow": "missing",
+    "info": "ok",
+    "estimates": "missing",
+    "revenue_estimates": "ok",
+    "revisions": "missing",
+    "earnings_history": "missing",
+    "calendar": "ok",
+    "news": "unavailable",
+    "news_search": "ok",
+    "insiders": "missing",
+    "filings": "ok",
+    "fmp_estimates": "not_configured"
+  },
+  "news": [
+    {
+      "title": "Enigmatig Bridges Singapore and Thailand With Inaugural NUS Internship Program",
+      "url": "https://finance.yahoo.com/small-business/articles/enigmatig-bridges-singapore-thailand-inaugural-100500380.html",
+      "published_at": "2026-12-22T10:05:00+00:00",
+      "categories": []
+    }
+  ],
+  "insider_purchases": [],
+  "filings": [
+    {
+      "date": "2026-12-22",
+      "type": "6-K",
+      "url": "https://finance.yahoo.com/sec-filing/EGG/0001493152-26-057756_1982961"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "6-K",
+      "url": "https://finance.yahoo.com/sec-filing/EGG/0001493152-26-055338_1982961"
+    }
+  ],
+  "warnings": [
+    "Fresh statements unavailable; fallback statement dates retained"
+  ],
+  "sector": "Industrials",
+  "industry": "Consulting Services",
+  "statements": {},
+  "currency": "USD",
+  "financial_currency": "USD",
+  "earnings_dates": [],
+  "earnings_date_status": "unknown",
+  "insider_source": "https://finance.yahoo.com/quote/EGG/insider-transactions/",
+  "fmp_configured": false
+}

@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-31T17:59:27.331793+00:00",
-  "github_run_id": "52999225657",
+  "generated_at": "2027-01-01T18:17:43.872101+00:00",
+  "github_run_id": "53167712460",
   "github_run_attempt": "1",
-  "report_sha256": "5617d506ed49fab0b4cb929862c7f77fdcbcad9073e9c5ba594781e7f893b4a4",
-  "universe": 5520,
-  "analyzed": 2688,
+  "report_sha256": "5c8a39cb293a9736dd4bea1b404ff74dba0bde1705042e9e052473742a2f3ffb",
+  "universe": 5519,
+  "analyzed": 2682,
   "error_rate": 0.0,
-  "buy_signals": 8,
-  "sell_signals": 1006,
+  "buy_signals": 0,
+  "sell_signals": 1060,
   "price_dates": [
-    "2026-12-30"
+    "2026-12-31"
   ],
   "signal_policy_version": "observed-risk-v2",
   "universe_selection": {
     "policy_version": "common-equity-v3",
     "mode": "exchange_directories",
-    "fetched_at": "2026-12-31T16:26:00.627063+00:00",
+    "fetched_at": "2027-01-01T16:44:46.710549+00:00",
     "sources": {
       "nasdaqlisted": {
         "status": "ok",
@@ -27,8 +27,8 @@
       }
     },
     "complete": true,
-    "included": 5520,
-    "excluded": 7774,
+    "included": 5519,
+    "excluded": 7775,
     "reason_counts": {
       "exchange_traded_fund": 5887,
       "common_equity": 5480,
@@ -39,39 +39,29 @@
       "debt": 179,
       "fund_by_name": 278,
       "unspecified_depositary_security": 3,
-      "profile_supported_equity": 40,
+      "profile_supported_equity": 39,
       "test_issue": 38,
       "profile_fund": 15,
       "profile_name_mismatch": 13,
       "profile_non_common_instrument": 10,
-      "profile_incomplete": 7,
+      "profile_incomplete": 8,
       "unsupported_symbol": 7
     },
-    "resolved_by_profile": 40,
-    "unresolved_security_types": 23,
+    "resolved_by_profile": 39,
+    "unresolved_security_types": 24,
     "profile_resolution": {
-      "calls": 0,
-      "cache_hits": 88,
+      "calls": 88,
+      "cache_hits": 0,
       "deferred": 0,
       "provider_blocked": false
     },
-    "scan_requested_count": 5520,
+    "scan_requested_count": 5519,
     "test_mode": false
   },
   "research_enriched": 40,
   "research_rankings": {
-    "weeks_to_months": [
-      "ZIM",
-      "AXGN",
-      "PBA"
-    ],
-    "months_to_18m": [
-      "ZIM",
-      "DCTH",
-      "ECO",
-      "CORT",
-      "ASND"
-    ]
+    "weeks_to_months": [],
+    "months_to_18m": []
   },
   "strategy_version": "multifactor-v3"
 }
